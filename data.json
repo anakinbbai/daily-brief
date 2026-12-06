@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-05T20:02:43.635Z",
+  "generatedAt": "2026-12-06T02:09:01.480Z",
   "categories": [
     {
       "id": "ai",
       "label": "What's new in AI 🤖",
       "items": [
+        {
+          "title": "Alibaba is testing Wan 4.0 video model under &quot;Black Falcon&quot;",
+          "summary": "A locked video model called Black Falcon leads Higgsfield Arena, and leakers say it is Alibaba's Wan 4.0. Alibaba has not confirmed it.",
+          "link": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/",
+          "date": "2026-12-05T23:57:24.000Z",
+          "src": "Testing Catalog"
+        },
+        {
+          "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
+          "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model mistral.ai",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+          "date": "2026-12-05T21:56:12.000Z",
+          "src": "mistral.ai"
+        },
         {
           "title": "Google tests new Flow Agent with long video creation support",
           "summary": "Google Flow is getting a more powerful agent with full-screen chat and long video creation, alongside Omni 1.3 and Nano Banana rumors.",
@@ -347,13 +361,6 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
           "date": "2026-12-03T14:50:23.000Z",
           "src": "Reuters"
-        },
-        {
-          "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
-          "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model mistral.ai",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-          "date": "2026-12-03T14:38:19.000Z",
-          "src": "mistral.ai"
         },
         {
           "title": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model - WSJ",
@@ -1742,13 +1749,6 @@
           "src": "Testing Catalog"
         },
         {
-          "title": "Grok 4.7’s 80% Discount Squeezes Coding Rivals [2026] - shattered.io",
-          "summary": "Grok 4.7’s 80% Discount Squeezes Coding Rivals [2026] shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWVaYlhRNUlfWVNnME1hMTNqWVlHSmJOeDZYdFBGc3ZkbEZib2w4TEU2UElNOUV1M3hzRHJUdWVtSTNZNzVxWXQtdy1hZmJHaHVFdHB0SmFkeWdodWFaOHN0MERmR1pUZGhV?oc=5",
-          "date": "2026-11-23T08:00:00.000Z",
-          "src": "shattered.io"
-        },
-        {
           "title": "Richpanel helps companies automate 50% of support in 30 days",
           "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
           "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
@@ -1859,13 +1859,6 @@
           "link": "https://openai.com/index/perplexity-and-intelligence",
           "date": "2026-11-22T00:00:00.000Z",
           "src": "OpenAI"
-        },
-        {
-          "title": "Lean groups certify Claude-assisted Riemann hypothesis proof from Anthropic - Startup Fortune",
-          "summary": "Lean groups certify Claude-assisted Riemann hypothesis proof from Anthropic Startup Fortune",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlA3YmE1SENKMHdqY2MwSEVFRFQ3eW9URjRhTW83QjNCN0U3SUhweC1vTGhfYml6SG9Sc19wVHVhY1VobG9NLVM4V29Ca2QzMnByUjh0clFFOGhFSE9XcVVfNUxlVTdnRTE3ak5oYzd0alQ4QkV3NUYydFIxYXBOWEhtblhQM25NRDY4czBDMHE5VUQxc1B6N3Q3eXNoazk0TE9PbG13?oc=5",
-          "date": "2026-11-21T22:23:08.000Z",
-          "src": "Startup Fortune"
         },
         {
           "title": "Hackers swapped a hosted DeepSeek model for 53 hours and stripped away its safety protections - CryptoSlate",
@@ -2204,13 +2197,6 @@
           "src": "Yahoo Finance"
         },
         {
-          "title": "xAI brings Grok Bot into video meetings to take notes and answer in chat - Superpower Daily",
-          "summary": "xAI brings Grok Bot into video meetings to take notes and answer in chat Superpower Daily",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXJxVUpGeXZnMGxEMnhrb1JPWkVXWnlaSFNMcjJ2cHpNbDA4ZmYwSDA5MFVkbmVXRzNGUndxTlVRWllUeC1ReHdjbUhmdGNuQVdpX3ZISUNVaEdQQ3JMT1NLTVNnUkNoVmh0MEtYWldNV2dUMUxkV0Z6dzNMQ3hkaXBUVnRfMi14NDdDX3pkWXdXVmgyRnNFQUluYmxVYnFVMUNaaDdnNjVlUQ?oc=5",
-          "date": "2026-11-11T08:00:00.000Z",
-          "src": "Superpower Daily"
-        },
-        {
           "title": "Gemini Intelligence: New features, on more devices",
           "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
           "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
@@ -2512,6 +2498,13 @@
           "src": "Mistral"
         },
         {
+          "title": "Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud - Nebius",
+          "summary": "Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud Nebius",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnN2Sm5xSDE3ek9nWWFlWnZaTFZDcWlBZFBZbEpHamIwMG5vYldNWU5ld0pnV1M5REpNVncySG4zZEVsb01DaTI0bzVtVTNqck8xVGwtOWpaTUhOQ05WTWRDalh5MEx4VWxXbEptNzBfamdrUlJCQ1FWZDQ2a3hYRjhLcHBIQmxTaG84MW9xQ1EtTXNGMWRNenpmRklkWG15VGEtQWZnMzQ4YjFZZUVDVkE3amM?oc=5",
+          "date": "2026-10-21T07:00:00.000Z",
+          "src": "Nebius"
+        },
+        {
           "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
           "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observatio…",
           "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
@@ -2769,6 +2762,13 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sbk1fQ0R1VWxqUEVPbHBnUE9aamV0Zmd3c0VwbjdNZ0lkNUZUdmR0XzhUMTRCNjhxTVZVZjNOMjZ2cjdiZ09pajFDZ2JSaGZQNHpPeE0zWW5Edw?oc=5",
           "date": "2026-10-01T07:00:00.000Z",
           "src": "Nebius"
+        },
+        {
+          "title": "GLM-5.3 and the spread of advanced cyber capabilities - Anthropic",
+          "summary": "GLM-5.3 and the spread of advanced cyber capabilities Anthropic",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX212WWhHNWgzWkdtSlZTV3hiU3ZVdmJoUnJPMl92MVlMd1VadHJrbXJ3RjFvdXJib3dueWk0eUFwY25DallZUTJGd1J2MWRTRkFZcWNoa1g3YVBzaEdKbmF5TE1HakN0cnI5emUwdVlKeTZPY2o5R3RheG54R0E2ODVVZXpVUGZ3MDFVQ0h3bDh0UQ?oc=5",
+          "date": "2026-09-29T07:00:00.000Z",
+          "src": "Anthropic"
         },
         {
           "title": "Mistral CEO says U.S. AI safety debate masks competitors’ 'negligence' - CNBC",
@@ -3380,6 +3380,13 @@
           "src": "xAI"
         },
         {
+          "title": "xAI launches Grok 4.3 at an aggressively low price and a new, fast, powerful voice cloning suite - VentureBeat",
+          "summary": "xAI launches Grok 4.3 at an aggressively low price and a new, fast, powerful voice cloning suite VentureBeat",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcjFtc3NHSEpDTmdJcUY3MVRzbzNkMWQ4Rk5tVGZPODRfbktQWWlqTUstdUowVmhBNEMzYTVJMDB4eXhwVE5VclVJVVlkVVBKeWZKdnFsVHVCVTNITFE5Ul9HSXFSNWVSLXoxelhXWXBKeWZIM25pbXpMUTNrYnlMam9CN2lJZXNYNWVkN3R4RXpvbjM4R3JtdFJaUjFmX2ZhZGt5NXhyY2FtUE1MOE9RcklNR21KMWpLQko3NjVCcDA1ZjFTMVpRQQ?oc=5",
+          "date": "2026-05-01T07:00:00.000Z",
+          "src": "VentureBeat"
+        },
+        {
           "title": "Nebius agrees to acquire Eigen AI, strengthening Nebius Token Factory as a frontier inference platform - Nebius",
           "summary": "Nebius agrees to acquire Eigen AI, strengthening Nebius Token Factory as a frontier inference platform Nebius",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWDBmTkMxUWhYQVYxaTMxd0xLdmhpWkRDWm5nSHB0U3VqajBySjBGcFBGRmhGQmIxTGVUaWpkZTZtcW9kdEh5bUNjd2FEYlJUek8wVzRyUG83Vmh1aW92dkotVktrc1M0Nzltc0VicS1wUjB5Ykd2NGlYTzZvSHY5Y0JjSmQ2TEM4R0pGWnFFcU5pQW9JSm85WnRySFJyenE2STM0Ylp5NGU2Y1F6VUQwYWxrT3Z4M0h0eHJ5aEYwS0pMbThnaGJ6Yg?oc=5",
@@ -3764,11 +3771,11 @@
           "src": "Built In"
         },
         {
-          "title": "Databricks in talks for funding round at $232B valuation - Bloomberg - Seeking Alpha",
-          "summary": "Databricks in talks for funding round at $232B valuation - Bloomberg Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0RkN2phR0lKcGlYWW5SQ2xVcW5fR1FjOUxhZm9xdGQwWmtWVVVnZk50cW1JU2F1YU5GT1RvSUhKUXBISVpPMU5ZNVlyeGNzbWw5SHF6a09tNUpBQVpMbTdELXMzaldFV1lLYkpBRHN2SF9lZmY4bmtwN0FsaGNUaGxiMFJZU0s4RXpuWVJYVzRudFRWNWV5ZDRGLWFQNzFOZ1A1YXdtRl8?oc=5",
+          "title": "Databricks in talks for funding round at $232B valuation - Bloomberg - TradingView",
+          "summary": "Databricks in talks for funding round at $232B valuation - Bloomberg TradingView",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUlkZnFTX1dIa3hIdnRUNEJrY1NlYWdUSm9IQU54Y090dkYwU1pEYmdhUnBzTWlacllWOE9uSW1vNUJhNF9vNVRPV0NuVFY5cnRLUnJ6R3RPZGJFM0ZEUUstQVdNeG9NQUlTamlIQXdleXJXQzFEZThRai1JUDVqZVVlZjV3cVhRNXdjOVNXU3RnanpDenpFTVNEVjdxZ25mYjJSUWdFemVfWGxGOXNnNUxYQmpidmUtYy1EejkyMDdpNkl1Q2w0?oc=5",
           "date": "2026-12-02T22:03:14.000Z",
-          "src": "Seeking Alpha"
+          "src": "TradingView"
         },
         {
           "title": "Databricks reportedly in talks to raise $3B at $232B valuation - Yahoo Finance",
@@ -3946,18 +3953,18 @@
           "src": "MarkTechPost"
         },
         {
-          "title": "How To Get The AI Voice Local Language Right - Forbes",
-          "summary": "How To Get The AI Voice Local Language Right Forbes",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNHEybjhsaWVnaFEzZEJxWGpNV1R2MElJc21qUkVMS1BjZDlPQ09fNlFzMU5TUnFnVlZTaXAxeXZWWm1xUHdYaDVYVTZVNWFrWWZDZ2d1YTlYYzZzZldqNWN6MzZWNFZtNzJNYS00WGxXeDI2dUI3ZVJ2cllaMEZJTVBlWXRXMVVYQ0hxNF9yLWtGSnFVdGZrNWFKQ2VFV1FM?oc=5",
-          "date": "2026-11-27T03:07:14.000Z",
-          "src": "Forbes"
-        },
-        {
           "title": "Nov 26, 2026",
           "summary": "",
           "link": "https://docs.lovable.dev/changelog#nov-26-2026",
           "date": "2026-11-26T15:58:58.000Z",
           "src": "Lovable Changelog"
+        },
+        {
+          "title": "How To Get The AI Voice Local Language Right - Yahoo Tech",
+          "summary": "How To Get The AI Voice Local Language Right Yahoo Tech",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1NwTGtXRTZhQ1MxaHF5a1BuUWhPVkpnT19GLUtRb1dhdUFXazhsaDVnRFZtSDIzVmhxUWxKbmJ1aUtldHV1U3VCV3BIMnNHMFFyX3U4ZTVKSVRkVjdVUHhNWkJLc04tRGtsaWpxS3VVYS1BaThtSTlwQS1vMF9NY2Nwb3pwNzlM?oc=5",
+          "date": "2026-11-26T08:00:00.000Z",
+          "src": "Yahoo Tech"
         },
         {
           "title": "Nov 25, 2026",
@@ -4226,6 +4233,13 @@
           "src": "Databricks"
         },
         {
+          "title": "Is funding for legal tech startups losing steam? - Business Insider",
+          "summary": "Is funding for legal tech startups losing steam? Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcVBNeDhiR0dURHI1Q3dpWnRRWVBRMGZHV2Q3X3JPLUlPSHpreGMxX3RYdXRUR0FRLVdjQUdSRi16bnFMcjJwLW44dzJvZzAtU056aDVRNnBhakhna1BJMzRvUWt5T0U4R0hMYTRQNHhOdDVWMWIyem9vZTZjSVBhSF9hekNwRkVwYTh5NXRWdHpGU3c?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
+          "src": "Business Insider"
+        },
+        {
           "title": "Nov 12, 2026",
           "summary": "",
           "link": "https://docs.lovable.dev/changelog#nov-12-2026",
@@ -4422,6 +4436,13 @@
           "src": "Glean Changelog"
         },
         {
+          "title": "Harvey Brings Intake to Claude for Legal Artifacts Launch - Harvey",
+          "summary": "Harvey Brings Intake to Claude for Legal Artifacts Launch Harvey",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85VXpnQVZzMmMxS3M4NWJMeHF4OGVhcHJhVXNHT3lEQ0puSl9ScGlOQ1I3c0VLXzh1U1ZRMmt6RjVsRTUxLXdNNHlNMlc4QXdMOUJlTkZRcVhvS29BX09Rem9FRk5NWVFBb0kyTVNxX2lGTnRT?oc=5",
+          "date": "2026-10-28T07:00:00.000Z",
+          "src": "Harvey"
+        },
+        {
           "title": "Samsung Elevates the Everyday Smartphone Experience with the New Galaxy A18 and Galaxy A08 - samsung.com",
           "summary": "Samsung Elevates the Everyday Smartphone Experience with the New Galaxy A18 and Galaxy A08 samsung.com",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFU5eE11MjFNUTg5MTh1Qmw2Tzd6b1RFMVZJZzNKNEtWOW5PdTI3RWI2eHl1S2hfeHlKLUxvUlFuSVlsWWt0WEZqX0VyX2JnMXliZmRpZVZscVJpTVVQeFVIQWJZeW4xT0xKc3VJQ0NmVEZpdFpKSmp1V2NLeTh6Y2Ryd2k0aUNMWk9kbFpHRmUzalBMeXpabVlVZW5nZnJuZ3hHVWRUU0JPN1dGbDloYTJZcmJhTGQ3ZFE?oc=5",
@@ -4492,6 +4513,13 @@
           "src": "Cohere Changelog"
         },
         {
+          "title": "Key facts: MSFT cloud $59.3B; Maia 300 multi‑GW 2027; Exits 50MW UK - TradingView",
+          "summary": "Key facts: MSFT cloud $59.3B; Maia 300 multi‑GW 2027; Exits 50MW UK TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFlwTVRjQmhicjUtbEF6Ml9lLWtYSmJ6X1dBRXVLa1NKaXViZk90ZXBhbzNSZ0FHcWduZTVlM1F3UnhCWWh2d0otU0J1YTU4VUkzV3RadzlyeVJHMHFzd0w2TUxEWlhVa3J6cDFjN3lvZGkyU3dhQzhsd0tlakEyYWhIbEJUZTAtaVU3WVItVGdTbFloaHZMQm1ZS1Frc0JheUJFOFdiRXdVM1lCVlJfYUs5MFBxZktMWl9zS2FNMllJclU?oc=5",
+          "date": "2026-10-20T07:00:00.000Z",
+          "src": "TradingView"
+        },
+        {
           "title": "Top 8 Rogo Competitors for Finance Teams [2027] - Hebbia",
           "summary": "Top 8 Rogo Competitors for Finance Teams [2027] Hebbia",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSSjZOMUVzNFpCUVdfZGN2VnVEYnNTRUFGVzFvR01QaFJWaUdjb0hadWVscFdwX3RsNnhGeThRaHhVX0U0eFZ1dFoxZjFVQnZSX2pFWXlWLVBZRG9rQ1E?oc=5",
@@ -4506,11 +4534,11 @@
           "src": "Cyber Magazine"
         },
         {
-          "title": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking - polytechnique.edu",
-          "summary": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking polytechnique.edu",
+          "title": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking - www.polytechnique.edu",
+          "summary": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking www.polytechnique.edu",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVFyLVNkcDVDMFJBdm1PZDh6aFJLTGh5ZUFfNG5FXzVkS3F5THg3ZVBvbG9OSmlkcmd3S0liWWlYNE81Uk5zNC1Qd0FzbGl0dkQ4Zl91N1lNR0lGSE1UVm9KTGxzaWd2SG1nc09HSV92VDA1YllLcG56c0VkajFKb3RsZ1RuenBvTHdQSjlKOVJpbHlCQUNTX2RJWlc0MHh3ODNvaE1Md2FwdjNGaUExdkVSLUtKUQ?oc=5",
           "date": "2026-10-16T07:00:00.000Z",
-          "src": "polytechnique.edu"
+          "src": "www.polytechnique.edu"
         },
         {
           "title": "Sinequa Announces Ulf Zetterberg as Co-CEO to Support Accelerated Growth in AI Search - HPCwire",
@@ -4821,6 +4849,13 @@
           "src": "Forkast News"
         },
         {
+          "title": "Legaltech giant Harvey raises $550m in funding round to hit $15.5bn valuation - The Global Legal Post",
+          "summary": "Legaltech giant Harvey raises $550m in funding round to hit $15.5bn valuation The Global Legal Post",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDg1Uy1EeV9SU0VmQTJyNHBlSEZ4aEh5bVJKMGJVRlJ5cjVfOENZVWtRX24ycmxHZFdLcllXM2ZsZk9qQ0VXVVdESktZVmpuaDJOejdWd1RKMHB1ZVBpQlZWU0s5VVVUMGF6RVUyY0JaZVZYeUZzODdnLTlwLV9ySHZlU3hfd1JhZElyeXdWNUZ5NnFqS3FhcWRYbjczelVyeTN6NENNdlFobzRidjFqVG9ZQ09EclpXa21FNTlJRQ?oc=5",
+          "date": "2026-09-11T07:00:00.000Z",
+          "src": "The Global Legal Post"
+        },
+        {
           "title": "AI Startup Cohere Targets $20 Billion Valuation in Funding Round - PYMNTS.com",
           "summary": "AI Startup Cohere Targets $20 Billion Valuation in Funding Round PYMNTS.com",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVowTmFXM1JYTG83VmkxRUxHWnVyWTlpRThGTTRJOGZzSTIweFRsVkgzRWFfbFRna19sLUtpT19zeG5RcUdYcjB1eHBaQ0NneE5mMXlVcHVYRXF1RlFLWk5xQ0xnZk43aDVPUlFkc2VnNkxPR3lLeG9VTXhWMThBQlBPQUJ5elp3TmsxdXk4djRNNWdzMFFFZ1haU1plMjV4YnRaMHY2aXM?oc=5",
@@ -4973,6 +5008,13 @@
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzN6ZGFINWpYUDZ6bU85UExxdUpkSnVOVVI1d1ZFbkdnX1VVaGRWWWRuUE9Hb0ZYd3VtdEJGWVVobVd3XzhONkcwZkxiZHJ1RTN5M2xiekZwbW5Fa29NbWU1d2tSQmcyNkhnbGhiU0NPOFpCcEJ0TWszdWppb2xWUUo4MHZpZG8ycjdUc0tuUGhUZGRCdjI0dGxPVWczMjlSVW9DYXM0U2YyYlk?oc=5",
           "date": "2026-08-26T07:00:00.000Z",
           "src": "SiliconANGLE"
+        },
+        {
+          "title": "Memory is Here: Harvey, Personalized - Harvey",
+          "summary": "Memory is Here: Harvey, Personalized Harvey",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12R1Y5Q1Q2RFZHVmhJWVVrMDJTaXhFc2FqU0M3SWc4MnkwX3ppZ1JHY19VSkVyV0F0MjRZaXM4OEJNQVkwZDJSM1JfV255ZkItZUFZbTFHbHg0eFdTUGxiTHpHLUVpUTltTkZ1a0Vn?oc=5",
+          "date": "2026-08-26T07:00:00.000Z",
+          "src": "Harvey"
         },
         {
           "title": "ETIH Weekly Roundup: 70% of US teens use AI for schoolwork, GCSE gaps and Lovable’s $400m raise - EdTech Innovation Hub",
@@ -5199,6 +5241,13 @@
           "src": "Electronics For You BUSINESS"
         },
         {
+          "title": "Utho to Acquire 10,000 GPUs for India AI Compute Expansion - ET Datacenters",
+          "summary": "Utho to Acquire 10,000 GPUs for India AI Compute Expansion ET Datacenters",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd3pUWTBXcGxHYndMQ2xuYWVUR3pvanRCdkREdVF5eXR4REJtamluQTlVb255cExYLUlUZ0ZXdDA3NkhmMlJfWmxUS0RoYU9zYW1YeEdHOXNhbWdINUtETGtWcWFIbUs4aE01ZnM3Q3ZYOGtOQkNKWGduemtLZmtXaGhPYWljMmJwcVFsblVQWjRKYXBiTEdpMVFucDBtcE5naHFrS2NkNUd1UUxpM1Q4TVpJaTZtZWxpcDNqVVlxQWtfN1pwOHk0bnBvZnp2ZExaQnM5bEVfOVFXTm1wNUpqbNIB5gFBVV95cUxPcTRuVFhGZGhzNWRHOHBTbE5IT3dlLXg3dVVCYkRQNTZWV1dEYlNFMjR3bDhRYlhwM2pjZE9iamVyUTlfX3NjWUFJM1k3TWY1ME83Mm5iN0xINzBJZE9pVXVENW9UUk5YNlBnWGFIcXkzakNZRUtBNGh4VG4tWkczTTR5WDRVZEJOT0xNWENkekt6dU9KaDlKbVNWYUItZEUtejNnYkVGUzIxSklNLTFRR05XdVlYdlVWUW9GTGdpTExoUHR2Z1cweEE0dlpKU0I0dGlCLXBQTURfQXU1UE83SGhvLTNqQQ?oc=5",
+          "date": "2026-08-11T07:00:00.000Z",
+          "src": "ET Datacenters"
+        },
+        {
           "title": "River AI Raises $1.1 Billion in Funding - FinSMEs",
           "summary": "River AI Raises $1.1 Billion in Funding FinSMEs",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd29BQk5xejZUTS02R0FIQnM2SDhMN3Zjb2hVTEJJSDkzRkl1amE1SkxRVk5ITzFDQXdBMWtNaC1TUGttWUR2TUNGZGhjVTIxTFFVdDJLVllNYVFXeXdaWmI4NFBhcDdCdW42UTFrMmc1X05yR0ROS3F5NmFwX0ZCRg?oc=5",
@@ -5227,6 +5276,13 @@
           "src": "Startup Fortune"
         },
         {
+          "title": "Microsoft is ordering 300,000+ Maia 300 AI chips from TSMC as it races to reduce its dependence on Nvidia - The Next Web",
+          "summary": "Microsoft is ordering 300,000+ Maia 300 AI chips from TSMC as it races to reduce its dependence on Nvidia The Next Web",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVkg4RlJoZmJzZklkcmhyZ0J0MWpUWXhjLWNZN0FxNVJ1Nm1yaFpHTG9vWmtkR2FUcTNhOHk5RGc0V3NZQ2lzSmpEWDIxM3NwUURtcXFPcXFlTkxnNVRYMXBCTVd1c0NSZDFIdGtZY0ItMTlJYVU3WENMRWFKLTBlOUZjeFhXOWc?oc=5",
+          "date": "2026-08-10T07:00:00.000Z",
+          "src": "The Next Web"
+        },
+        {
           "title": "Microsoft to Unveil Maia 300 AI Chip in September, Eyes TSMC Expansion - Global Banking & Finance Review",
           "summary": "Microsoft to Unveil Maia 300 AI Chip in September, Eyes TSMC Expansion Global Banking & Finance Review",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUhVNEVhU3FoVloyYl84ZTZneXZBZ2pYeU5MMTlreFc2UFRsVUVkOGUxMEpOdzZXdnBna3VnUHJWU21ldWJpdnZtS3V1ejlQbWlGOG40clMtaUs1bnMwVTBlRDNpZGlybDR2VWx2Z09QNzMwUC1fYzBIWmkycjFhTk5TQXlmUGdsMW1ZYnJEV3d2NFZCb2RWTy1EVFF4Tnd3aEI0?oc=5",
@@ -5246,6 +5302,13 @@
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGJHMEpPU1ZGVTdTNTNmNVR6SlhOSWFjQmNGczRFbkgwaEU4THdpaEItZVdPVnpPQUVOdVBtYjJldDRDMzNHOGRMbzR1N2VpUk9vSUxTYWNUMmtldmZGcG8yNlhrOENpZl93WGhUVFRYMnk2VGp4UEFMQV9jUjlwLTh6VlhScXZNSG5Yb1VwdVVaYTA?oc=5",
           "date": "2026-08-07T07:00:00.000Z",
           "src": "The Information"
+        },
+        {
+          "title": "Legal AI startup Harvey reportedly raising $500M at $15.5B valuation - SiliconANGLE",
+          "summary": "Legal AI startup Harvey reportedly raising $500M at $15.5B valuation SiliconANGLE",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemdSS3lCX0t1RTdsS2M2VjE1RTFhenNnZlVVVnVlUXFSaXpHbWdILUlpV2R2dXZxcDQteFIxUGxKa0QyMDRMb2NmU0NxSGdFYnU2VW4zUWU2QWRNNDVKcXdCTTJnMjdOU2hWb01JSzN1S2FRQlF4QXlwUFluSzhlZHBSc09GNFRKVUZ6dzhtM0NpTWoxSlJBTFNPeG9FNkVhNXc?oc=5",
+          "date": "2026-08-07T07:00:00.000Z",
+          "src": "SiliconANGLE"
         },
         {
           "title": "Indosat, Ooredoo Group, Nokia, and NVIDIA launch Zankore by Indosat, ready to serve the region with full stack AI infra platform - Nokia",
@@ -5731,6 +5794,13 @@
           "src": "BetaKit"
         },
         {
+          "title": "The custom AI ASIC state of play (May 2026) — Broadcom deals, Google TPUs, Meta MTIA & beyond - Tom's Hardware",
+          "summary": "The custom AI ASIC state of play (May 2026) — Broadcom deals, Google TPUs, Meta MTIA & beyond Tom's Hardware",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUZxOS1wWjlTTmh3M00tdi1rNFQ3UHRjRmRNaTk1by01dDhlTTVNbFVZX1lEWFdtX2tYSFJzTUdKc0ZpTWNpbWdjdjdqMFpUVzJwX3RuQ2UtM0RjbVlLUUZDTENKVU5GVzViQkJ1OEVFMzEzUU4zM0lEX1NzUEhWcUw4QVhtcmg5SUgwZjB3QkM2MXhMRXVSYnhlUGZMMzZBWnJxdUl4dw?oc=5",
+          "date": "2026-05-21T07:00:00.000Z",
+          "src": "Tom's Hardware"
+        },
+        {
           "title": "Best AI Lead Generation Tools in 2026: Tested & Compared by Experts - Cybernews",
           "summary": "Best AI Lead Generation Tools in 2026: Tested & Compared by Experts Cybernews",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5USjJfWXVJRFRncXR5VWZsbzkzNHR1T1B4U1RDY0VlZEdBcWU1Nk1vYzZaMDljbkdYRWVHU0lmT0ZYZ3VWUXJIYzdaZEJnQmxveUlRQk50UjJaT18xRHV6S0xLcHBtYkVMeEQwbXZR?oc=5",
@@ -5892,13 +5962,6 @@
           "src": "The AI Economy | Ken Yeung"
         },
         {
-          "title": "Aalto University, Sitra, and Lovable launch AI summer program pairing students with Finnish public sector - EdTech Innovation Hub",
-          "summary": "Aalto University, Sitra, and Lovable launch AI summer program pairing students with Finnish public sector EdTech Innovation Hub",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHQ3LTBWTEgyQTVnSXB5ZnQtQWwtR1dHMWJrNWxTRWlhT2RIcTM3U3JSanQ0dWlUMjFvVFhVUFp4bEZyNzVXZG1UX2JhR1Zndk1BWW5hZml2YUs0RjQ5V0JCMGp6cU13THJ5SEcteExkb21FMDJ6WkMxdDg2WENZOS00TGd4NEtxYml5aVFHTGdUZ2ZMNENmdDNjV3k2VWlTX2VyVklwcUc5eXZjekpRNE5xM1hPel9XamxFMk44ZzRBUFJvUWFBYlV2eGh4TjVBV0FmMEpiTlljWmJS?oc=5",
-          "date": "2026-05-08T07:00:00.000Z",
-          "src": "EdTech Innovation Hub"
-        },
-        {
           "title": "White & Case advises Legora on acquisition of Graceview - White & Case LLP",
           "summary": "White & Case advises Legora on acquisition of Graceview White & Case LLP",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNklod2VqSlQ0Z2pwY0JHTURGNTFtVENYZjdVblNBQkZBMVlicmdxVm85Z2lNOXNqTlRnd1Y3YzJ0Mlp3QnlOYmYtUzgxMjFLdmJxQ2VlTS0xR2d5NG9IX0xZa3lyMmRFVm53ZW9zY0Zmc21QbkQySkFXTHE1cHlVWUU1RGxHd0M2UUdNb3NOWWw4ZzdVdDM4?oc=5",
@@ -6053,13 +6116,6 @@
           "src": "Letem světem Applem"
         },
         {
-          "title": "Google, Cohere launch new audio AI models - SiliconANGLE",
-          "summary": "Google, Cohere launch new audio AI models SiliconANGLE",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KX3hMazFENW5QU3Jwb0RRSjdMdFFSUU5EMDlXODV2bnhzWnB0NmZlc2tDVUpNNDUwdERYMjdVeTN3dWJZWnltYUNVXzFDa2Y5Z283R2gxSS1CTDRMU2U1b0I0SFR2TllPMy1WY3UteURMeXJvLU5kTnNoUGZES2M?oc=5",
-          "date": "2026-03-26T07:00:00.000Z",
-          "src": "SiliconANGLE"
-        },
-        {
           "title": "Announcing the Cohere Transcribe model",
           "summary": "This announcement covers the release of Cohere Transcribe, Cohere's first transcription model.",
           "link": "https://docs.cohere.com/changelog/cohere-transcribe-03-2026",
@@ -6186,6 +6242,13 @@
           "src": "Harvey"
         },
         {
+          "title": "COMMENTARY: Maybe the global economy isn't all about AI - Reuters",
+          "summary": "COMMENTARY: Maybe the global economy isn't all about AI Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUlIdUZfQ2s1T2pVS1lMUGtTenRpUk9neDVGVXNIaHVhRzVxazJRZlhFbS1CVVN1dTZ2Y3FpMFlkMVpITUJldDROdGh3Wkl0NTlYQlpKOWdXcWFJQnBFZkFFeDJnSXhQcUlUZEZvZzRSNVI3N3hSSVQtM3pSR190cXpZWlFMdFNNVUE?oc=5",
+          "date": "2026-02-25T08:00:00.000Z",
+          "src": "Reuters"
+        },
+        {
           "title": "The enterprise AI land grab is on — Glean is building the layer beneath the interface - TechCrunch",
           "summary": "The enterprise AI land grab is on — Glean is building the layer beneath the interface TechCrunch",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2xNQkJFRUdrRU1pNzhrMlpwUWFRUWx2cmFENi1fQ04zRzZHYzFwU0EyeTU2NzFvbVlVZ1N2R2lacWI4LUhGTlNPUWV5ejdqLTZfcTlDRFV3cVRiZ3NnRzc2RV9rR081eXRpdnBRQVFsYXV6V2puUDBBX2kxblN1c09aYnVUNWc5ZGF6TjlLT3lEMzJFMlJGd3U2bFhOU0RNYjBDTXJZM0wxZDh6YlBxbGZBOTA0WnpqUmc?oc=5",
@@ -6261,13 +6324,6 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMW1MRE5hdXUyd0hGSzJyZEpuYXZIeEVmdHlteEw2WEEwSnVrbjd1RnJPWUJwMVdlOHJXMWRzd3RaOFdkVDgwNUUtcEVjRXhzZXkwRDdvZk9XT1h2WFlTdnV0Z0tqbTVjdUp5RHRwaWdmeUtsZW5LSk02b21qZWlVZldrcjh6QV9rMHc?oc=5",
           "date": "2026-01-28T08:00:00.000Z",
           "src": "CFOtech Australia"
-        },
-        {
-          "title": "SK hynix emerges as sole HBM supplier for MS next-gen AI chip - 매일경제",
-          "summary": "SK hynix emerges as sole HBM supplier for MS next-gen AI chip 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lT1A5TXd6RFp1NTBUSkowR0JUaE1fLTFqUnNCMXBoX0F0anZ5aS1zNC1iaXRucnVwbzhiX1g1VGRKejY4bzFUQVpyRllLbTNFYzlVaUc2Zw?oc=5",
-          "date": "2026-01-28T08:00:00.000Z",
-          "src": "매일경제"
         },
         {
           "title": "Microsoft reveals Maia 200 & network architecture pushing scale-up inference efficiency - SDxCentral",
@@ -7634,6 +7690,13 @@
           "src": "ET Entrepreneur"
         },
         {
+          "title": "Israeli startup secures €10 million in European backing to stop hackers from harvesting data for future quantum attacks - CTech",
+          "summary": "Israeli startup secures €10 million in European backing to stop hackers from harvesting data for future quantum attacks CTech",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lakJuUXp4UGk1d3RtRTZNdkdkQ3hIZHRSamxvM01zR1MyWHpDLWctSXEwam5Pa1BhSGJDc1VxdUp6cUxxV003ZDJTM0c0NEptQlRsMU92cE9iMzhRZ3c5dlZDV2F0WE9L?oc=5",
+          "date": "2026-11-18T08:00:00.000Z",
+          "src": "CTech"
+        },
+        {
           "title": "Former City lawyer raises $2.2m for AI startup to speed up private capital deals - Non-Billable",
           "summary": "Former City lawyer raises $2.2m for AI startup to speed up private capital deals Non-Billable",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeG5wZ04tMXdsdlJKQUVhUEU4eF9KTzJXLUw0U0J3eWtvRm0wOWtXRjc2blZBS0xQY1dfVGliN2VQZ05LVDlLSlM4YlhGRnhRSE16dlZoYzNXb3NUQmF3by1pdVZzS2wtcmJ6OFJXX2RLWGdzZV9KcExpUmtZSkJucnpZVQ?oc=5",
@@ -7662,18 +7725,18 @@
           "src": "Tech in Asia"
         },
         {
+          "title": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico - Tech.eu",
+          "summary": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico Tech.eu",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWF0TDRLNWFUc3dhdmJYcUROMi0xanpXRjJTU2d6LS1YRE4xUTg5RC1BRFVWSm5KVFBjLU15cDlFdGZueE9iVExSWFhyRGZZWHJkLThKU3RSUmVfU091RGw0R1Y0ZVctSzRZYTEzM1pzRzQxLUdxYlV4YkZHeUxyY01yc2NxaGNZNEFWTXdieUxWZjFjU3ZfWWNRM3ZnT005VkU1Y0lSblN4VmdrRm1Dczg1QkFBN1g2T1FXQ0NkN3B4U2VmanVzX0dQanJkX3phTkhtM3dvQUE?oc=5",
+          "date": "2026-11-18T08:00:00.000Z",
+          "src": "Tech.eu"
+        },
+        {
           "title": "Start-up-Finanzierung in Deutschland fast verdoppelt - it-daily.net",
           "summary": "Start-up-Finanzierung in Deutschland fast verdoppelt it-daily.net",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WNHdVY09PODgxUWQ0Rnp6NlRyWVRlQ2ZRN0p6QzVMeTdTQVZ5bE1RYTFxeThaajZHY1ZxazJXOUVaQnNjNjJhdlU5eU5SbmRJMGN0STVKTkE4TDF5U2lzQ3NTNWdFcVBCTmNKVk9MSEo4bjUyU2c?oc=5",
           "date": "2026-11-18T08:00:00.000Z",
           "src": "it-daily.net"
-        },
-        {
-          "title": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico - Tech.eu",
-          "summary": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico Tech.eu",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWF0TDRLNWFUc3dhdmJYcUROMi0xanpXRjJTU2d6LS1YRE4xUTg5RC1BRFVWSm5KVFBjLU15cDlFdGZueE9iVExSWFhyRGZZWHJkLThKU3RSUmVfU091RGw0R1Y0ZVctSzRZYTEzM1pzRzQxLUdxYlV4YkZHeUxyY01yc2NxaGNZNEFWTXdieUxWZjFjU3ZfWWNRM3ZnT005VkU1Y0lSblN4VmdrRm1Dczg1QkFBN1g2T1FXQ0NkN3B4U2VmanVzX0dQanJkX3phTkhtM3dvQUE?oc=5",
-          "date": "2026-11-18T07:01:36.000Z",
-          "src": "Tech.eu"
         },
         {
           "title": "CloudBackend raises €6.6M in round led by Carl-Henric Svanberg’s family office",
@@ -8397,6 +8460,13 @@
           "src": "SiliconANGLE"
         },
         {
+          "title": "KI-Start-up Heidi Health sichert sich 340 Millionen Dollar von Investoren - kma Online",
+          "summary": "KI-Start-up Heidi Health sichert sich 340 Millionen Dollar von Investoren kma Online",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUN3UldiYk9rTGJrNUlpV3VGdUY0cnYydTBfZXp1YzdKaEVVYjBaU2M2aFN3NGwyTElmVHNVTEVLUzJOU2R2TXFsM0pEb0lsXzM3MFdtNTZxMDJPMW5aalhobUlmSzRIM2d1OE5pci1halEwOWFWNjRxVWhraVVwY0FBSGdqZTNTUE1lVEpSamI0dzRuMnpRZEtaZEs4ZXc3djB2ODhzVTd5NXo0bmhFdEk2YnpENXdQUGFERHlQQ3ZmUi1nWmJhSTB4aXFjS1pzSklQX1cwaw?oc=5",
+          "date": "2026-09-23T07:00:00.000Z",
+          "src": "kma Online"
+        },
+        {
           "title": "Project Ventures launches £5M fund for Imperial-rooted deeptech and AI startups - Tech.eu",
           "summary": "Project Ventures launches £5M fund for Imperial-rooted deeptech and AI startups Tech.eu",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOclU1d0R0TC1GbTYxWElyRTFWYXh3bFFrTlFhR28tclF5M2NjVlAydl9PSExYSVdLeWZ4YldGUVNIci1qRTFJRXVNd1ExZy1LcEJuY3k5RHVPOVg5Xy1KVC1FUkhJUmlnRi15ekJscjlHeWpVTnY0UkcweExvX2NoV2hNWjU0aGtkWk0yMG1aV29pNkFlTERTdlNVRVFWaTNBVzFWWUxTRFNEbWdP?oc=5",
@@ -8614,13 +8684,6 @@
           "src": "entARABI"
         },
         {
-          "title": "UK startup AI Score raises $5.4M to scale its enterprise AI governance platform - Tech.eu",
-          "summary": "UK startup AI Score raises $5.4M to scale its enterprise AI governance platform Tech.eu",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHUtQ1Y1d2RHU0tXUTgydUp5YUhrUlR4MktQbFBESElmdm1lalNFWXFFNldXSjE4ZUpic3luUWZhR3BNNnhKSE9GdHVzMnBRWUVTUzV2MHh4MTlJeGdZSzVkdEJCRDh0NE5FSWVHU2FTT2RwREdYWXlSdWs3dWs4SVl2MVg1Ujl4YzhnOFBWaW1NX3pZTjFjUzNGMHNMMjFnb3NqZWNnYUU?oc=5",
-          "date": "2026-09-04T07:00:00.000Z",
-          "src": "Tech.eu"
-        },
-        {
           "title": "KI-Startups: Warum Millionen-ARR plötzlich weg sein kann - Gründerszene - Business Insider Deutschland",
           "summary": "KI-Startups: Warum Millionen-ARR plötzlich weg sein kann - Gründerszene Business Insider Deutschland",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3lLLUxGY2UxY2t6NnFqNVczRFRXVFNjamhjMTY5Ymw3UUhWakR6bUhQaEhxcTgwa29KYkQzcmwzVkMwRUVmZXU2NG4tQVpMd0JtYzVUYlhKeExnTHo5VWNDaEVwRWVuaFRBUmlURFVwWmxtZi12Y1NIYVRqOG5pbGxXN2VKZVU1ZXFYOUZScjczUXZIQjBsUGxSb1Y2eXR0UFNFWg?oc=5",
@@ -8810,6 +8873,13 @@
           "src": "EU-Startups"
         },
         {
+          "title": "Techstars Tokyo Accelerator Announces Class of 2026 - Techstars",
+          "summary": "Techstars Tokyo Accelerator Announces Class of 2026 Techstars",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWE1mdU1HT3NsUGNmM0cycUVhdFZ3dUNDQk9PRFg2U0JscHRpSzNLaXlVSlRtLTNoNmFSVEVsU0Z2SUFVNFRuM1Jja2tHNFBobXppSzA0T05EUmxMTkdwcU5PT05FTS14STVpZEpQZEVvZlJ1QXhVTGRnWFIxTG55RlJXV2pDUmlEVWJDdjZhUQ?oc=5",
+          "date": "2026-08-18T07:00:00.000Z",
+          "src": "Techstars"
+        },
+        {
           "title": "Wispr: KI-Diktat-Startup erhält 280 Millionen Dollar - Trending Topics",
           "summary": "Wispr: KI-Diktat-Startup erhält 280 Millionen Dollar Trending Topics",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcy1paU9Cd0VZemFOZ0Z5Nzg1U0M1cUlhTDRSSkFNTW1wY3ptbzFSdVJjRVgtRXR4Q0VRNmZRTWFfYUkxNGZlQVJERzhtNGdfeHA1WERVMXdrSEczazdjVXlFTkNkNU41YzJfd2RDYnJGRjVNMnpjT1o3eDRvV3lObzBEMjdnVTd1Q2FF?oc=5",
@@ -8990,6 +9060,13 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1ZjVWVUbklncTRWUS1Ma2ZxN2J2NEE3RlprX1dEdzNMcGJFS0ZMRE5XcW4yRUQ3d090X0YxY2JYSzl3eWM5M3ZNSlF0eEl3Uk9oTmdEbVBSQmxJU1o2M0hSSkVlbksyNU5HYTVzalhEdjl6YVRfUXJRcVdCenB6Q0poYkdjdkRFQS1ldzM3TkFOQlk1a05qd1MzTEhHNjA?oc=5",
           "date": "2026-07-29T07:00:00.000Z",
           "src": "brutkasten"
+        },
+        {
+          "title": "Antler India bets on AI, climate tech, and deeptech with new startup cohort - YourStory.com",
+          "summary": "Antler India bets on AI, climate tech, and deeptech with new startup cohort YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzdYclB4M1loM01nZEQzSkhiNjRZMlNsRUIyVGxla2M1cWZkbTNidmRrX3hBaU42RjBzd0ZUMi1RT2hoTkp5OXNvUzBXS1JjalZRbFE4VV8ycGY5aEtiNlgtRUQ2eldaYjJiNjBoM3V3OXpqck1uWk5pVlhfRlJVLWNKSWpBSjBzZFAxSUV3NTZaR1ZGTm9iYXNn?oc=5",
+          "date": "2026-07-28T07:00:00.000Z",
+          "src": "YourStory.com"
         },
         {
           "title": "AI Nation startet neue Bewerbungsrunde - Munich Startup",
@@ -9221,6 +9298,20 @@
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQclhndGVJbXZ2UHMtVGR0dWJvd200MFdXVHFRVVczbUhNckpnM2lCMzNZeU9TeThwWElSWE5jbVh0amQxVnRPUlpjam4xSXJZM0QteWVhMGFmenhkQm9Bd3VDWUZWZ3N6TTVlY2xxS19xaEd3RDJHQVI4RWF6MGpkaHJuSV8wdTVSQmd1M1N2elFCRzhONGxvN3pRbktNc2VITk9rek9iVWJnMVBRLWQ0M2Yyc0RlWUx5OHc?oc=5",
           "date": "2026-06-29T07:00:00.000Z",
           "src": "Business Insider Deutschland"
+        },
+        {
+          "title": "Backed by Lakestar, Seedcamp and EWOR, SE3 unveils spatial AI platform for autonomous systems - Tech.eu",
+          "summary": "Backed by Lakestar, Seedcamp and EWOR, SE3 unveils spatial AI platform for autonomous systems Tech.eu",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXzVNbWFlZ2lwRmRXcXVNb1ZBbmFVMk5FQ0Z6aFRTb2QxTWk0c0kxQWtDUnFSTEVBNy1rQ0JvaEU0NHZzbVlRSFVsSzJpbHRJVV9QckFwSHV0RXY1S2FlNEhXaThkc1lXdHc0Zm1OdVpub1ZSemFac1hoZUk2RmdjRHJ0d2liRTNPNTR6TUh3bzJyRDFod3FJVmdQR2p2QmVlMkNVendYUEJLcE9BR0JydmpqTjc4UjRmSnJz?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "src": "Tech.eu"
+        },
+        {
+          "title": "KI-Start-up Almetra sichert sich 16,3 Mio. Euro - StartingUp",
+          "summary": "KI-Start-up Almetra sichert sich 16,3 Mio. Euro StartingUp",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXRDZ0c1eUsxQzF6VXN0VHJnT0EzM0FkRXhjTVNKUTJ0X2t2RWZScVp1TnFTODRQOWNwRFFBd3hGcDFCZloteW5UN1JveUFvSVBYai1fVzRzZ05jYzBGT0NBMVE2TTgtXzFqakJZd2lFeEtFV3RTclZEY2tjVXZWNnVrQWNXRDJIbUtNd293Q0Y3Nl83dUIxQ1pRNTBDRi1a?oc=5",
+          "date": "2026-06-25T08:23:19.000Z",
+          "src": "StartingUp"
         },
         {
           "title": "15 innovative Kölner Projekte, die jetzt durchstarten können - deutsche-startups.de",
@@ -9608,6 +9699,13 @@
           "src": "DIE ZEIT"
         },
         {
+          "title": "DeepMind alumni start dozens of European startups in last 18 months, new data shows - Tech.eu",
+          "summary": "DeepMind alumni start dozens of European startups in last 18 months, new data shows Tech.eu",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKVkQ4THRQVUVCNHJtN0Q1Tkl3cHB0V3l2LVNRMnREYVJZbjR3S2tFc3pMSFc0aUVBZFBfRlpiRnlKbTVfY2Jn?oc=5",
+          "date": "2026-05-01T07:00:00.000Z",
+          "src": "Tech.eu"
+        },
+        {
           "title": "WIN-Initiative investiert 2,64 Milliarden Euro – Fortschritte bei Startup-Finanzierung, aber Kritik bleibt - Business Insider Deutschland",
           "summary": "WIN-Initiative investiert 2,64 Milliarden Euro – Fortschritte bei Startup-Finanzierung, aber Kritik bleibt Business Insider Deutschland",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzBNSGt0dGd2Y0N0dnA4dXZObk9XLWFIcFVPSENyVHhWaFJkdnVqeklBXzZGQjdlMlZFNHdsN0JhT3d1Rkg3R1pCWkxUMlQ0ZVVJNTFwMWlwb3RYNlpMb3ZhOFRIOFRGUU5zeUxBTnVkN0hBVFR6ZDcyaTZwbWdYS181dUI4OEs1QmlNR2RCVjdkbDdaNWtaX0dBbUNrQ3ZPQnlyWXJjZlBsVS1hRk81RlVDN2prLWh2ZWVlQXFXVHdSdw?oc=5",
@@ -9734,6 +9832,13 @@
           "src": "Bpifrance | Presse"
         },
         {
+          "title": "Antler India launches 3rd cohort of US market entry programme for startups - YourStory.com",
+          "summary": "Antler India launches 3rd cohort of US market entry programme for startups YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHNDOXVCc1d2Nnk4VnB4a2ZIaWtmbm1rLXlvN0lOY29zZzdTUGQ3a2tpdFE4Y3l1MUotdnJHQ1ptT2NFcjR4Q21ISlB4Zi10ZlFYT18yaGUtd0pRNGFEZV9FNzN3X2puN0pxMU9RSHRacC0zbEdZNWxJSTczVFNyZHpoM1NhYi1pS1Nwdm02dVdZRDBmazVR?oc=5",
+          "date": "2026-03-27T07:00:00.000Z",
+          "src": "YourStory.com"
+        },
+        {
           "title": "AI NATION startet Wachstumsphase mit Dr. Tina Klüwer an der Spitze - Presseportal",
           "summary": "AI NATION startet Wachstumsphase mit Dr. Tina Klüwer an der Spitze Presseportal",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oRkdLeE1KcERIVFZuWjZuOEFRMGgxY0lJVlA4MUVhZlk3d1FYM0JfMmt4bWQwN1BQMkQtYWVBejZQMVdhcnUzbzFSRWVxLWc1dk9oNDNZNDg?oc=5",
@@ -9746,6 +9851,13 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdkl5cXIyVFdsalFfdHFfVHA4cTkwaW5PaVg5XzB6M1FCQ3pKSkpXb3I0UjJxU0dBT1dnVlNZdEd1UUR2RE1LVDZ4enNsTXEzRWJud1NoUDNfTTFSSFp1VXlsdGZGSWs2b3BOMGtmRFo3QXhMWTIzLUdGSTlQa0RkZnB2dGwydEhuQjJDeHU3X1VURkJxQW9oU21YclJhNXhRZFRIS1dacUc?oc=5",
           "date": "2026-03-26T07:00:00.000Z",
           "src": "Handelsblatt Live"
+        },
+        {
+          "title": "Techstars Announces the Spring 2026 Founder Catalyst Global Cohort: 30 Founders. 6 Communities. 1 Program. - Techstars",
+          "summary": "Techstars Announces the Spring 2026 Founder Catalyst Global Cohort: 30 Founders. 6 Communities. 1 Program. Techstars",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1NwN0JyTDVpR19oWjRXRk12cXZBcmpwTi04aVp3X3JxRkNHeXp2LXhXSk1iQkhPU2JZMkN2OXFiNlhycEs2eTA4TVlHMUtqekNQSjZyRDM5c1BtTlUtVEZjVWR3S3hWVlAtbHYyb1BLMWc3VmdiSFRSdG95X2NKTko0N2dFcUlkTERaUXNoNGNONklGajdDbWlqOWQ?oc=5",
+          "date": "2026-03-25T07:00:00.000Z",
+          "src": "Techstars"
         },
         {
           "title": "Vuelo secures €64 million in Seed funding to build an AI-native travel booking experience - EU-Startups",
@@ -10021,6 +10133,13 @@
           "src": "StartupValley"
         },
         {
+          "title": "Antler is doubling its checks and speed amidst the flurry of AI companies in India - YourStory.com",
+          "summary": "Antler is doubling its checks and speed amidst the flurry of AI companies in India YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejIxSmlCaGl1YUFja2syZ3FYZ19weDFBdzNhWDZiVmpia1M0NUVmelQzX1dCcnNkbjZNajVOVElpSjJDa2d5VDlsVjh0QnlyWkdNLWRVT1JxREp0Z2M0bmxzWUN1OHhqRUJhU1JOX0hrOTFqZjNGWnByN3cwRjI3eExWSDdLazBwcFJwQlVKdG5rdnBKanc?oc=5",
+          "date": "2026-01-29T08:00:00.000Z",
+          "src": "YourStory.com"
+        },
+        {
           "title": "AI power play: Can Europe catch up with the US and China? - Euronews.com",
           "summary": "AI power play: Can Europe catch up with the US and China? Euronews.com",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQallEeXJrTjNyRm1IR1kzcU9fWmZtbGNZMVNvc1I5cEpYR0tLVXFyelRoQjhZWjJwSWJET2tVcjExVlR1TXhHU21kRUF4TEE4eUQyMW01YTZoSDMyVzhGcndIb0NDYVNNODB6bHo0c0VjYjdTTUZDVEpqdmhLN1dERXJoSF9ZYzZOSU9MNXdmeHo?oc=5",
@@ -10154,6 +10273,13 @@
           "src": "Business Insider Deutschland"
         },
         {
+          "title": "Antler backs 14 AI startups with early commercial traction - TNGlobal",
+          "summary": "Antler backs 14 AI startups with early commercial traction TNGlobal",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmxOa1RQVTB2R2Z0UGpIT0FVNnpzTUkwSTFoUVZFRlRUQ1dnTWdqMEJDMVc2ajUtVUVZelVpMi1ySUlZSTU5aml3bHFnUi1fc1plXzBYaWp5RHFnVkJXVlVHZ3p6cXZtdFdHTGdfZGtIYkhZS0s1NUJjNjZPWno3aGFjaGNBRVdZd1ZJOFFacVRxa2YtbHc?oc=5",
+          "date": "2025-12-17T08:00:00.000Z",
+          "src": "TNGlobal"
+        },
+        {
           "title": "EU unveils €14bn Horizon Europe work programme to drive AI, decarbonisation and attract global talent - Innovation News Network",
           "summary": "EU unveils €14bn Horizon Europe work programme to drive AI, decarbonisation and attract global talent Innovation News Network",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY0hlVlRkMVJnQW5fYktSbG9qd1FKX244U0lVUlU3R0d1Y0UtUUExemtDenNrLXRoWW92N0Nic1FMWGtDb1dFN3FJMDNxMHRFUURUUG03MnFxakh0Q0drR3NQZVNZVHFTaVpiR2NQN1MzWnRGUHg3UTR6TkJWOHhaZjh2aW1KdU9ETnRDLVJXSTVDcWtJNG9NQk9xTktxSWR5a0tSQk1LdVBqbW1SZUpVNkFxX09wdGs5NzNwb3dLbUFrZ1Y2U3pHUVQ5MmtBR1FHN216c05pOFNJWFJ5Rnc?oc=5",
@@ -10195,6 +10321,104 @@
       "label": "More on AI 🪩",
       "items": [
         {
+          "title": "White House Sets Dec. 31 AI Safety Deadline for 6 Firms - shattered.io",
+          "summary": "White House Sets Dec. 31 AI Safety Deadline for 6 Firms shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnlVdHppQmNNQVNMSTBxekxpVHlkZXNVTlVMc1g1aEUyZFlfZEJzVkoycEE1cVNfUVFUZ2V5S3ZEQ1EySjVJVlR6dW03b3dCU2VnclA0bXY2a3NNWlpzcGxRWnJxZXNGZl9zd2p0NExEallQTnp2Yzd1eFgzbzk0VXVVMjZOQ0E3UEE?oc=5",
+          "date": "2026-12-06T01:48:56.000Z",
+          "src": "shattered.io"
+        },
+        {
+          "title": "Chinese companies spend billions to access top AI chips in U.S. data centers, experts say - NBC News",
+          "summary": "Chinese companies spend billions to access top AI chips in U.S. data centers, experts say NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHFvdDFWVC1WNXUwR2hxMzA1MDFJMXQ5MDUyeTk1aHMzMnc5Um1hSDR0RjFPQTZScWpRaEw2Tms0YU9VenZMZzRxcC0yRVdlc1RtVkoxcnVpMV9wMXM3bVZOaVU5Zlp6cWV6ZE0zUUNUdEJiQ1ozSGM3LTNSR3NGblFYNkI2Wjk2QUFjU3F4ZmF1bHR6MVhLY2p6V0N2QnVGM3dYMFU5TTJuYU5XWTFBNy1TYUM4MnVOWWc?oc=5",
+          "date": "2026-12-06T00:43:00.000Z",
+          "src": "NBC News"
+        },
+        {
+          "title": "I let an AI agent organise my life and it became weirdly protective of me - Yahoo News Singapore",
+          "summary": "I let an AI agent organise my life and it became weirdly protective of me Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TdzdVQ1BMWXY3bkRHVDUyWE9YR19fWW8wQVcxSzdtdmNXSnQ2VWw5QkxJT1FWT0FZSUJ2dFFfaS1fTW1mVEY4cEluZjR5X05YUjhHNHplTXFCQ1BrTDYxLVRPR19uTUlKaVJzMFVsSWZRSzlyZ1E?oc=5",
+          "date": "2026-12-06T00:28:00.000Z",
+          "src": "Yahoo News Singapore"
+        },
+        {
+          "title": "Fortune: Anthropic's $1.5T IPO Reframes Frontier AI as Two-Horse Race Between Anthropic and Google - AI Weekly",
+          "summary": "Fortune: Anthropic's $1.5T IPO Reframes Frontier AI as Two-Horse Race Between Anthropic and Google AI Weekly",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUQxdGxtUEdjLVptQUhZcFNYSUZKRHhjMXpjTjY1NWdWUFMwYVVpNlZHZzNTU19oQ0V3eW16ZE9mdWI0bXd6UWJpUVVLNE0xVXR6RjNPa3hTeTdHQlkxNjFaN19yUmcyQUR4b3NCUnVZS1FnMDVuN2dJanA2bXdSYktUWFpwQ2xBaUdtRWFZSk1aU1pqbm50QXhmZWJXOXAzMXc?oc=5",
+          "date": "2026-12-05T23:03:41.000Z",
+          "src": "AI Weekly"
+        },
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "date": "2026-12-05T22:46:47.000Z",
+          "src": "The Verge AI"
+        },
+        {
+          "title": "What Is an Insurance AI Policy and Why Does Your Carrier Need One? - Carrier Management",
+          "summary": "What Is an Insurance AI Policy and Why Does Your Carrier Need One? Carrier Management",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tWTFjeFhuN0U4S0ZFc3AwYnR0SjZUWHRHWDItMDlUUk80SEdTVGhLRTRCcDhvbnJrV0F1YnloM3d0NzM3T1gxTjBJc2ZmN2w3Q2JGRkRUQks4UC1pckZGNEFGYkFYbzFaWV95YmdjM2dYQQ?oc=5",
+          "date": "2026-12-05T22:19:38.000Z",
+          "src": "Carrier Management"
+        },
+        {
+          "title": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? - Council on Foreign Relations",
+          "summary": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? Council on Foreign Relations",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
+          "date": "2026-12-05T22:12:57.000Z",
+          "src": "Council on Foreign Relations"
+        },
+        {
+          "title": "KI von Anthropic und OpenAI findet Kryptografie-Schwachstellen - Golem.de",
+          "summary": "KI von Anthropic und OpenAI findet Kryptografie-Schwachstellen Golem.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEhnVDdIa2tsZUZramF6Q1pvTE44TzdoQW5JQmlZUmxXb3JHUmxRZGFpTHJVczl4Q3VqZk5HeDNJcFhkc2RNWGNTT2hCRmNrdzJ1QVN3RndueWJHUF8tUm1kUlA4ZWJWWmI4a0hwSzZRTk1CWkVROTh1RnNmVkVVOHU1enVONUp0V3RNLXdzZWltMmlBR0RIY1lyYnpPbEFWeEhLMEFVR0JCZ0gxTU02SQ?oc=5",
+          "date": "2026-12-05T22:09:01.000Z",
+          "src": "Golem.de"
+        },
+        {
+          "title": "The Sorcerer’s Apprentice: A Lesson in AI Safety - The Times of Israel",
+          "summary": "The Sorcerer’s Apprentice: A Lesson in AI Safety The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVEVnZzNPdEZ1NmJiNEFEU0VLbXBqMkJqUHEyLW4xNmVXcHFtVWVkeFkzSlJ5ajloUGl3VXhLQllSb0FCejRya0ZFOWVvZ0p0cEplTlpiWjZVOHktaHF1cTAwNS1SVEVUaWFZTmhITU9nR2xmN2ZWSXFEcjdsUHhpQWNCOXpydw?oc=5",
+          "date": "2026-12-05T22:07:00.000Z",
+          "src": "The Times of Israel"
+        },
+        {
+          "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+          "summary": "My open letter to Congress about AI | Bill Gates Gates Notes",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmJIWHdlMnI2Q29VT2paLW83NC1fWVdSeHhwQlp2MWltcnM1YWZ3U3NqUTJvSjlmTlY5QWRMTXN4SGxqOS1OVi1RVU8yd3pLbWVqLXZKMHJPVURrZWx6dUJzc0EyQmk5TjQxNEJyeGQ3MWt0SkJfZnRKaHp0a0tuS0lOaFVxTzJF?oc=5",
+          "date": "2026-12-05T21:16:49.000Z",
+          "src": "Gates Notes"
+        },
+        {
+          "title": "Banana chips and AI chips - Inquirer.net",
+          "summary": "Banana chips and AI chips Inquirer.net",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53NnpvcGYwcDh6Sy1hVm9KUzN4amNPQ0ozeFZqM0JuR2lsUnFQUU42U0pkWXpHeGpJTFVNVFRESzllMG9Gbm1PMWJrVjFTZVRlYUZwXzJnbE1xaE5aQ3ZIaUxTYjFIX1NHRHpZN2JR0gFzQVVfeXFMTXZXWUM5LVA5UW9LbE9uZHM0U0pyMU5hME5qcHRxeFh4VkQtdjIwS19HbDNwdTQ3QXkxRHRJbW84Skloa1dpaEtwQTlCMU5hMVB1SHQ5VllFT3draktKOHRBdXhWT2EzV2w5Q0Q2eWs4b3RhZw?oc=5",
+          "date": "2026-12-05T21:13:00.000Z",
+          "src": "Inquirer.net"
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "date": "2026-12-05T20:22:40.000Z",
+          "src": "TechCrunch AI"
+        },
+        {
+          "title": "MIOU: Trojanized MCP Servers That Run Before Approval Prompts - Cloud Security Alliance (CSA)",
+          "summary": "MIOU: Trojanized MCP Servers That Run Before Approval Prompts Cloud Security Alliance (CSA)",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWdPa0xpNHFoMmF5MVlFVkZFSXF6b1Z2dllzbjJSV2FfY0FjekhJNEV0TUpJejB3Z2M2TG5CSnFOZS1RWV9SM1BCY1ZLZUtwam1ZMmlYdkJRWUhxQlVMU2FKV25acUYxeDEyb19NREVQWmlYUHdRNGZHRmtJaU1jN0RvSkFKWmFMSTJMT1Ewa0k4SDhBV1BkcjIzWjFzalV5VVNNQXk3UTI3UTZMSVE?oc=5",
+          "date": "2026-12-05T20:15:38.000Z",
+          "src": "Cloud Security Alliance (CSA)"
+        },
+        {
+          "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+          "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to…",
+          "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+          "date": "2026-12-05T20:04:56.000Z",
+          "src": "The Decoder"
+        },
+        {
           "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
           "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half th…",
           "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
@@ -10207,6 +10431,13 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
           "date": "2026-12-05T19:49:32.000Z",
           "src": "The Verge AI"
+        },
+        {
+          "title": "KI lernt Autoblech falten: Wie Mistral das Prinzip der Sprachmodelle in die Fahrzeugentwicklung bringt",
+          "summary": "Bevor ein neues Auto erstmals gegen eine Mauer rollt, durchläuft es auf Großrechnern bereits Tausende Unfälle. Doch die digitale Fehlersuche wird zum Nadelöhr, weil schon ein einziger Durchlauf Hunderte Prozessoren stund…",
+          "link": "https://t3n.de/news/mistral-crashtral-ki-crashtest-simulation-1777141/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "date": "2026-12-05T19:33:16.000Z",
+          "src": "t3n"
         },
         {
           "title": "America’s surveillance system is bad — and it’s about to get much worse - The Hill",
@@ -10228,13 +10459,6 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
           "date": "2026-12-05T18:45:00.000Z",
           "src": "The Guardian"
-        },
-        {
-          "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-          "summary": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-          "date": "2026-12-05T17:53:31.000Z",
-          "src": "Reuters"
         },
         {
           "title": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle - heise online",
@@ -10326,13 +10550,6 @@
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcno0MG5CX1VmUVBsR20xRkFWaDItZGdlbnE0dktyWFpHcUU1WEkyWVM1WG52WklWbDNoc0JTRTJPdzhyOHBoa2pVSmVBSHY0azVkbUtiUXVzcTZkakZYeTRoeU5DSm9qWmhxR0lXZzVLTUZLZVRjX2RkNjdYWG9lWlJnbnI4eDFhS21aZmNCZmVINDlNOWNYc1FiQjJSd2RGcEwwTW9R?oc=5",
           "date": "2026-12-05T15:28:00.000Z",
           "src": "24/7 Wall St."
-        },
-        {
-          "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
-          "summary": "My open letter to Congress about AI | Bill Gates Gates Notes",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmJIWHdlMnI2Q29VT2paLW83NC1fWVdSeHhwQlp2MWltcnM1YWZ3U3NqUTJvSjlmTlY5QWRMTXN4SGxqOS1OVi1RVU8yd3pLbWVqLXZKMHJPVURrZWx6dUJzc0EyQmk5TjQxNEJyeGQ3MWt0SkJfZnRKaHp0a0tuS0lOaFVxTzJF?oc=5",
-          "date": "2026-12-05T15:11:31.000Z",
-          "src": "Gates Notes"
         },
         {
           "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -10825,6 +11042,13 @@
           "src": "Reuters"
         },
         {
+          "title": "Few clients report cost savings from law firms' AI use - Reuters",
+          "summary": "Few clients report cost savings from law firms' AI use Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+          "date": "2026-12-04T20:30:10.000Z",
+          "src": "Reuters"
+        },
+        {
           "title": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips - Reuters",
           "summary": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips Reuters",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZE92NkhuNmtEY0Ryc0Rjd1lXbmhvTlpGRXRfdmEyWXhPaGVJcWJZUUZtY3JKTTNmcG9jbzNfSG5VcWQ4eXlNR2FwelJjLVR1OVI4SzRhMjZYWHVGTk9MOHdCOFdDY2Z2WXloeUc0YUhWdmNlbVRLam1hSnlldVZ1QmNtSTNpaTl5YkdVSks5S0pBS2UzVHJUTlR2clZlaGVrWklWVFpjc050UWVleGljNXZ3?oc=5",
@@ -10837,6 +11061,13 @@
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSERIS0NkUU1GRE9scDRFUHBKYjdQYVJla0ZHNjVpTTdnNDFqYm5Dc1ROMEZPR29uSHhCY01nWWNFWGROMnFWeG05WktULTBxdGp5SFNfZTRKbkN4TlItYmxaQUV1RFpUUmpPN3M1VmRlQlFGOUZ4eFY3SkFQY2NZNzIwelhvWmlKOV9SNDRxdUFRaG5ZYVU0UTJYUGN4bEZ1MFE?oc=5",
           "date": "2026-12-04T20:19:06.000Z",
           "src": "Security Today"
+        },
+        {
+          "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+          "summary": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+          "date": "2026-12-04T20:11:00.000Z",
+          "src": "Reuters"
         },
         {
           "title": "NY RAISE Act Takes Effect Jan. 1: Who It Covers - Best Lawyers",
@@ -11033,6 +11264,13 @@
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNzdqRXRfUXBxby1Wa1lSWnhOY3ZKc1RyNUtBaTkwZlg1cF9QQjZhVlo0Qy15a013dzVhUHhYYzNKejQwUXVkRDJJZzRHQXRVX25DMkxDMUtJMkxibkRLaUIzOWFlTk5NVXJXTXNWZGtGSkVkVFZOTGEwMWd2clNteA?oc=5",
           "date": "2026-12-04T18:12:15.000Z",
           "src": "Sebastian Barros Newsletter"
+        },
+        {
+          "title": "Chips and AI: EU Backs Eight Projects with Eight Companies - Brief IA",
+          "summary": "Chips and AI: EU Backs Eight Projects with Eight Companies Brief IA",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUllqS2E3cXc1TS1vd1NlXzdzZW9WUVo3OElBaWZwd3ZqUTRxMC1ZYmgzS20xUExJa2k4bnNnYTBDUkNBU2tCcEFFbGxFX29RZmkxOFdwR0VlSkVNMkd0VkpUSjRGYV8wVW1rSjBESGFFQzd2UkRPcER6TGJSTDh6dG9oYW5MUkdwNXRoa2dabmp5RW0zaFE?oc=5",
+          "date": "2026-12-04T18:08:55.000Z",
+          "src": "Brief IA"
         },
         {
           "title": "How Perplexity Fought Off An AI Agent Attack With A Defensive Swarm - Forbes",
@@ -11875,13 +12113,6 @@
           "src": "Dealroom"
         },
         {
-          "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters",
-          "summary": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
-          "date": "2026-12-04T07:08:45.000Z",
-          "src": "Reuters"
-        },
-        {
           "title": "Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck",
           "summary": "Nvidia-Chef Jensen Huang bekommt im US-Senat überaus kritische Fragen gestellt – und macht dabei keine gute Figur. Selbst US-Präsident Donald Trump rückt nun etwas von ihm ab.weiterlesen auf t3n.de",
           "link": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -11950,6 +12181,13 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUI0M0NwMEM0VHZPUVZseU1vX1paaUZ3cUgzdC1yeHlpeV9QbkdhVkJ5Y0lOLWFOYW8wMWlsck5pb0pZOWJpLURYY3pYQWwwN2M3QTlqcjVGQmZTNjIxaVU4NVU4WXJGWTZxZnNrYk5xaUZXOUcyX2pTbnlUWUhHWjNOVk5XZ1gzM3FVOFk4dEVUUWJOMXAyZE5jbWE1UTFSRFM0T3l4VGlkMFQ1UFo5cm44X0w?oc=5",
           "date": "2026-12-04T05:52:00.000Z",
           "src": "heise online"
+        },
+        {
+          "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters",
+          "summary": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
+          "date": "2026-12-04T05:39:00.000Z",
+          "src": "Reuters"
         },
         {
           "title": "„Dieses SPD-Bashing ist völlig fehl am Platz“: Lauterbach und Jarzombek streiten bei Illner über KI - Frankfurter Rundschau",
@@ -12041,6 +12279,13 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGZmQTlsUVU4LUl4dE01UWN0TS03dEhrZzhtTEc4QmV2RWlfM1djLXJlNnBzeS0ya2ZMUUJKV1EyNU5CX2tLMDRQTW9xWXRiMndDVW1KNklpalZTRk0yVGwxWnFBSjdualJBQTRqbG5GTEw5SEVVcERlWFN3Tm1VTHpSMmxYUXFQcmVwZGtjaW94MWJQMHRuV2d4SGJNU3dUbFdmU3I5OU9RS0RMazZvZA?oc=5",
           "date": "2026-12-04T03:33:37.000Z",
           "src": "CNBC"
+        },
+        {
+          "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+          "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+          "date": "2026-12-04T03:33:04.000Z",
+          "src": "Reuters"
         },
         {
           "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
@@ -13212,6 +13457,13 @@
           "src": "Golem.de"
         },
         {
+          "title": "Port ohne Lizenz: Wie Modder GTA 6 von der Xbox auf den PC holen wollen - heise online",
+          "summary": "Port ohne Lizenz: Wie Modder GTA 6 von der Xbox auf den PC holen wollen heise online",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXhlRU1QRXhGSEpRLWlsejJXUGlxSmIydWlPQi13ZGIxck53U1VYbzB1TjNHMENQNkJ0QVV2d3RHei1QRmc5N1JBUTZpeWpRVjB3M2E1dEtqUV9aMUk4YWkyeGpRNXBweURxOGFvRnFUUFZWOWRJUnRmUWRuWWQ4OU4wMEkzOHVQczhNeE1DUlVHTDlEaG5PbXdFVW00YmRFRjd0VjhTMXZjcDViSHlXVDRiWE5EMTVl?oc=5",
+          "date": "2026-12-03T10:44:00.000Z",
+          "src": "heise online"
+        },
+        {
           "title": "AI agent that failed to breach Perplexity compromised two other companies - Help Net Security",
           "summary": "AI agent that failed to breach Perplexity compromised two other companies Help Net Security",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVpNlpmcm5XU0l6aDFQdVJYdlUwckhzSWJiZ0ZhN1RkRTRnOTd3TDVUbjVRWmZrMU1lbE1XRWNlYnIyN25XNjJ1SUpWd2tmWTQtNXVrZGRTSXNHRlVldldSZjlZWk9ubGhxczBRTENQTmNZT3IyV3dTa0hLSVhpR0FtbWVoX0xD?oc=5",
@@ -13441,13 +13693,6 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPel9JeVNLSEFiZVhtdHg0NGF5d0RHdUVacjVXRnJpMVdCY29IaWNLaFN3eHVRam13VnVDWVdXT3BmX0JveGFySzkzM2c5Mm9BUzV2eGEyRGZ4dlpWRkJqdXh4SlZQOVJ2U25zem94bGFZT0lpUkNpcHZKMXlaZWx5Q05BY3lVVU5RdUJBYWoyWUhoSjV1WDM4eVAtcVdZNjRaM3BjVXBjNA?oc=5",
           "date": "2026-12-03T07:38:45.000Z",
           "src": "Broadband Breakfast"
-        },
-        {
-          "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-          "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-          "date": "2026-12-03T07:36:00.000Z",
-          "src": "Reuters"
         },
         {
           "title": "Nvidia-Affäre: Chefjurist widerspricht Firmenchef Huang",
@@ -19610,13 +19855,6 @@
           "src": "t3n"
         },
         {
-          "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining - The Register",
-          "summary": "Europe's AI sovereignty push: Lots of cloud, not much silver lining The Register",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWtnSGRuVnZnSjVMc2dHVUI3VE8wM2c4N2RzdzFMcFpyLVlLTk1Cd00xMTNTb1FoaXl6VTY4S1FUVXM4eDZZYnhJSFRyLTVmaVJBdGpTLUFQakUwTS15RV9takJtaHFseUtCLUFYSEo1bGtCY3FwZGZwOEpXUHhvWGhkbURLQkp1UXhxZnhDQkE5S21kbUR1cU04TWRLZW9uaHJXbWhfd1VrQ2JBV0RWbkxQQmVXUmJxZUt1dXlB?oc=5",
-          "date": "2026-11-27T11:32:00.000Z",
-          "src": "The Register"
-        },
-        {
           "title": "Bewusstseins-Debatte über Anthropics KI: Warum dieser Philosoph einem Trugschluss aufsitzt",
           "summary": "Es ist eigentlich ein Drahtseilakt, den Anthropic vollführt: Das KI-Unternehmen warnt Investoren vor Sprachmodellen mit Bewusstsein, treibt diese Entwicklung abweiterlesen auf t3n.de",
           "link": "https://t3n.de/news/bewusstseins-debatte-ueber-anthropics-ki-warum-dieser-philosoph-einem-trugschluss-aufsitzt-1775582/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -19874,6 +20112,13 @@
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFVQWXBmRWpuQzhEOU5EYmthM2p4dFE2SVhQRDhEaHVDZHkxb2VRQ3dkeHlyVU9UQkQweDZmdTIydDFDRERfeE94SXYzSFdmd2psR3RDcUF2UXRFZlB3eFFaSGhwMnNGOFRkejY5Y1cxclhJR2xBenhDcHZEb0ZlNFBzTUtZM2FVcmVGTzFSbEdnWUNMLVJmVDE5ZGZxTS1Gbk9oM2tUYTRoZWg0dVJN?oc=5",
           "date": "2026-11-27T08:00:00.000Z",
           "src": "Dealroom"
+        },
+        {
+          "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining - The Register",
+          "summary": "Europe's AI sovereignty push: Lots of cloud, not much silver lining The Register",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWtnSGRuVnZnSjVMc2dHVUI3VE8wM2c4N2RzdzFMcFpyLVlLTk1Cd00xMTNTb1FoaXl6VTY4S1FUVXM4eDZZYnhJSFRyLTVmaVJBdGpTLUFQakUwTS15RV9takJtaHFseUtCLUFYSEo1bGtCY3FwZGZwOEpXUHhvWGhkbURLQkp1UXhxZnhDQkE5S21kbUR1cU04TWRLZW9uaHJXbWhfd1VrQ2JBV0RWbkxQQmVXUmJxZUt1dXlB?oc=5",
+          "date": "2026-11-27T08:00:00.000Z",
+          "src": "The Register"
         },
         {
           "title": "Sycophancy: Warum schmeichelnde Chatbots ein Problem sind - heise online",
@@ -26757,111 +27002,6 @@
           "src": "WSJ"
         },
         {
-          "title": "Google employees protest AI in schools policy - NPR",
-          "summary": "Google employees protest AI in schools policy NPR",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGtQWTJuRnF5bjhxcVFiQzJVaE9fSGtFTktHYzVDOTQ4Rkljem5XYklPdlR6cHdOeXMxd1BPNUhBXzlrWm1BcFBJdVFiMl9vYkRIVTNlTjVnTWhQOUwwTWI0X2pUSVRxenpYZUhkV1dobVhwRHJLVGFtVUdISURFNTNycFd0MmZnZllWcXZQNlpQeGlv?oc=5",
-          "date": "2026-11-21T22:01:40.000Z",
-          "src": "NPR"
-        },
-        {
-          "title": "Sovereign AI factory in Germany wins startups with no lock-in - SiliconANGLE",
-          "summary": "Sovereign AI factory in Germany wins startups with no lock-in SiliconANGLE",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1FDOUxrN005cXhyWUlIdmxfZk91ZjRPQ3QzQ2hGQ3JKUktmTnRwVmFESVlVLWdDb1QtQ2JvdFJxTFlvWXJpSE9ZQXJOaFNvVGl1bU13Z05keWZIbnhqVWJuRXpLU3E0Wi1Oc3J1Qlo0RGo1MjFORXFfVDBIMVlmMVFUNkdiOUFqQjF2NDZWSmM5dlpJbFFIQkdocWlpX1d3?oc=5",
-          "date": "2026-11-21T21:48:00.000Z",
-          "src": "SiliconANGLE"
-        },
-        {
-          "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-          "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-          "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-          "date": "2026-11-21T21:37:10.000Z",
-          "src": "TechCrunch AI"
-        },
-        {
-          "title": "A tale of two Nvidias",
-          "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-          "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-          "date": "2026-11-21T21:07:42.000Z",
-          "src": "TechCrunch AI"
-        },
-        {
-          "title": "KI-Förderung: Lauterbach fordert mehr Geld für Deutschland - ad-hoc-news.de",
-          "summary": "KI-Förderung: Lauterbach fordert mehr Geld für Deutschland ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmtWaHh3R3pwbDU0b2pKMVNwSmxTbk0yWkpJT2JoeWNaa2Zmc2JIV1ZfTVU5VkpwQUFwS3RhSl9tQWhQalg3SVA3Q2VsVk9MRUJ4V3puRUp6ZGF3NDRrcmJXbVNQaHpfYjdCOHJWR0FNUGVSc1lvMlNQVFdmUzNLNmozMEhJdEpaVjFObUgzTmFsME5rMUtuTUd2NlVNS3dKeE40Y1RR?oc=5",
-          "date": "2026-11-21T20:46:18.000Z",
-          "src": "ad-hoc-news.de"
-        },
-        {
-          "title": "The UN fails to agree on rules regulating ‘killer robots’",
-          "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings a…",
-          "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-          "date": "2026-11-21T20:03:37.000Z",
-          "src": "The Verge AI"
-        },
-        {
-          "title": "London protest calls for stricter AI regulation amid growing safety concerns - Anadolu Ajansı",
-          "summary": "London protest calls for stricter AI regulation amid growing safety concerns Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXJGWmlxTm5pOVR0NnJ6QkRqWFdabTR5N2dWQWhMNUFSdEJrOWtPMWtDLWs1bS1LcWNFQVQ5ems5cm5lXzc3RHRua21HZHFQd095LUpvYlQ0U0IxTzNvZ29WMzVoemt0OVNGYUFHSDZwZ2ZOX21WNXoyQl9ReGJHakJZV2VUOWtKRjUtX0d2TERCTktVaElCemVKVVRlc0JkUkhET3U4WTItV1lJQVp6U1hB?oc=5",
-          "date": "2026-11-21T20:00:18.000Z",
-          "src": "Anadolu Ajansı"
-        },
-        {
-          "title": "Etsy faces backlash over including AI model training in new policy update - CBC",
-          "summary": "Etsy faces backlash over including AI model training in new policy update CBC",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0RFdlkwMTVtaVJvQ1J2bzBIOUtEWWFYZWsxbnkxaThuM2VKc0Nxd0p4VzA0bHEwZ0QydVF6S2FHaWtKRno1aEYtYXlSdkptWWpZTFU5VmxDVDdRQXhGYkEwQ3RZbTc5SEkwMGNYcFNjLW9lN1M4aURUSWVLZmxzNTJkdVVFS1NNSmUxZm51SVNlUW8?oc=5",
-          "date": "2026-11-21T19:43:13.000Z",
-          "src": "CBC"
-        },
-        {
-          "title": "How to Build a Golden Dataset for AI Agent Evaluation From Your Logs - Startup Fortune",
-          "summary": "How to Build a Golden Dataset for AI Agent Evaluation From Your Logs Startup Fortune",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUEg2dnRtcUszcmZiVWc0RXZZb1VlcGtzODNoRVM2VW0yVnV5M0FoclBFWHB0aVVfZHc4YkFEcVBjMnJJQXkyTmVFdWxXaW9teFFtQUdVTWdvX0pjd2czVTI3SXRIZnZSMjEzbjlNeGJSd2hZdU5ESlY0d1hLWkVKRWlTNjhjY2YtbUxzb2RxVWlpSGZvZmJTQ21LMFc?oc=5",
-          "date": "2026-11-21T19:26:58.000Z",
-          "src": "Startup Fortune"
-        },
-        {
-          "title": "Microshifting im Homeoffice: Mit diesen 2 Regeln wird der Arbeitstrend auch für Arbeitgeber zum Gewinn",
-          "summary": "Microshifting setzt sich seit einiger Zeit als Arbeitstrend bei Angestellten durch, die im Homeoffice arbeiten können. Dadurch können sie sich ihre Arbeitszeit flexibler einteilen. Wie das funktioniert und welche Nachtei…",
-          "link": "https://t3n.de/news/microshifting-homeoffice-regeln-arbeitgeber-1772835/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "date": "2026-11-21T19:15:00.000Z",
-          "src": "t3n"
-        },
-        {
-          "title": "GEO oder SEO? Was Daten von 1.200 B2B-Unternehmen über den wahren Wert von KI-Traffic verraten",
-          "summary": "Eine neue Studie zeigt: KI-Assistenten wie ChatGPT bringen zwar mehr Besucher als je zuvor – doch Google schickt immer noch 50-mal so viele. Wer sein Budget jetweiterlesen auf t3n.de",
-          "link": "https://t3n.de/news/geo-seo-ki-traffic-studie-b2b-1773367/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "date": "2026-11-21T18:40:00.000Z",
-          "src": "t3n"
-        },
-        {
-          "title": "Inference now drives two-thirds of AI workloads, changing where chips get deployed - SiliconANGLE",
-          "summary": "Inference now drives two-thirds of AI workloads, changing where chips get deployed SiliconANGLE",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWkVRcWdCQzBDME0wd2RVQkxwQzdUa2M5LWVSd0pZYnVqTmlXWU9zUDRSb1NURi1rQ1puWjNVZmRpaUxfbnh4MGhnUVdkZy1nNjBOaFJTWEdvbUE5Vk1KVVdVQjhiOWRFS2RvYUtkWlFUaUxNYWpyVnBCNnh5ZzVvbHlxVFlwckZFNHJNdGIwYXk1ZV9SeTNhTVJGaFFQMmp0WGc?oc=5",
-          "date": "2026-11-21T18:28:00.000Z",
-          "src": "SiliconANGLE"
-        },
-        {
-          "title": "Bessent says no further restrictions are needed for Nvidia chip exports to China - PBS",
-          "summary": "Bessent says no further restrictions are needed for Nvidia chip exports to China PBS",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGhFLVdNQVNlbl9tSXFrRmI4LS1VQmhxamhUS0F0WjhFMmoydGtBbG5Lc1AzbklUekQ0NDdvWDM0Q2Nfd2dOUTZEdE9MVnZCUVJtc1p3M0R4M2VjVS1zNUdXWWF1R2ZnNmpQU2lJSXNQQlM5WUk3cF92bDB3c3F5N3d6ZEEySktWeVRmSkE4SXR3R3JUaXhObmhjdmgzSEgxNTV6d3N0M2k5UU9uSDBsRXZiNzIxRWJsQmfSAb8BQVVfeXFMUElMcEVVRXcweUZhTloxWGJFdlN0UWx2ZDBBSm5DRzhiejNJZlgtWWV2eUpiQ0diajZlZ3BrbmZEMTJRZnU2eVBJWkwxdGNzTkprSElzTk05VXhKREVDcnYwN0t4aXl2V2VFbHZ4SWNuWEVvUXA5bEE1dm94UWU3aTBQT0phSEEydHdEMWYzSkNvbWtlbHVlajJRblRfUUc3eFBXTFZmd2VYQWh2RjMwZzM3N2ZYQ0l3OWhqS29mQm8?oc=5",
-          "date": "2026-11-21T16:28:20.000Z",
-          "src": "PBS"
-        },
-        {
-          "title": "China's access to American AI chips - CBS News",
-          "summary": "China's access to American AI chips CBS News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jaTJKX1RmZ1EtcWxXdDJ1LUhTUng1ano1LUZwd3pOUGtpSHhBRWdUd2hfRWp3UVBvM1dyN0xQY01LWm5aeXd5aVM0SFVHQzdiNGgyWFJPZ2FLVVd3M2V0TzgxOC1NWWtQOU02TTVrRGhjSEh2YlRlR29ZRVlVdw?oc=5",
-          "date": "2026-11-21T12:13:00.000Z",
-          "src": "CBS News"
-        },
-        {
-          "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day - SecurityWeek",
-          "summary": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day SecurityWeek",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0RzYnRJVzA5MjhlSWJfODFMNDRMdDl3Zk81UkxlbklPbE8tQ2xMYWdzSElBdlF6eTJaeWRSdm9aa3JkYU5xbUZIUjUtc3VxZzlYUXhCOWplcHBDb1AzcEMzWXd1eTdndHdIVWlrUnVSMExWQnZaakd4Y3JYRkFZeE9POGNKTE5tRlhwTTJnWUs4QVBjM1l6OFpaYmVqNVZWa0ZIUU5R?oc=5",
-          "date": "2026-11-21T12:08:50.000Z",
-          "src": "SecurityWeek"
-        },
-        {
           "title": "Rockstar Games: GTA 6 verkauft 32,5 Millionen Stück und bricht alle Rekorde - Golem",
           "summary": "Rockstar Games: GTA 6 verkauft 32,5 Millionen Stück und bricht alle Rekorde Golem",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc19LTHVLQlFHWFpZMVVxakVUaUFIUGdFSU5GazdMUGpLc0ZFQlpRR1hGSWxXbEd5TFhZaDZFQmZVakNGRmcxZ1hVYzdidUd3LVBwRmxoSVNOS0I5Nml6aFA0RHJocXltaEhjajNIR1hnb0EzVjg1MW5RaHJXcmkwMUxrRnJtR1VZaWF0XzRxRDRGRldOOWxVcTVDRnI1bGl4TEhxNE1yYzVVbkxhdmdIWDQzNGtoNUl0TEE?oc=5",
@@ -27247,13 +27387,6 @@
           "src": "Tech.eu"
         },
         {
-          "title": "French frugal AI infrastructure startup MountAIn raises €7.3 million to bring advanced AI to sub-€9 chips - EU-Startups",
-          "summary": "French frugal AI infrastructure startup MountAIn raises €7.3 million to bring advanced AI to sub-€9 chips EU-Startups",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlQxZGNLVkx4b0IwcjRQUEpJNmpMNVQ3ckZBcms0cy1NbkJCRHZUaDhSLTdvWEp3SDlhckZyNzNSVEotanprdmJtcWdUVGRzWUd3eExLLU9FTmRLWUwwTDZmNW1QaXV2VWQ4UV9HeXFPTW1jVGxpX20tVEw5Z3ZPMXJFMlFHdDB5RFdHdDMtTW5UOTkzZG43bktWUTNmNzF4Ym1xeDJlblZzblh3bFJuaHNiV25COGV2andreUtTUkgxVDVXZVB3eUljbVN4VnM3RlRYUTg2clU1UQ?oc=5",
-          "date": "2026-11-18T08:23:07.000Z",
-          "src": "EU-Startups"
-        },
-        {
           "title": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight - California State Portal | CA.gov",
           "summary": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight California State Portal | CA.gov",
           "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSTExb21JRlBpZTFvNUlRZFhncGQzNzdSYUR5WWdpSmFzbTlYMnp3M25qVGhjUk1nTXJJdThUMmVpMmpLVWdmZ296R2xxckVlYTJoRjY5ZHBRUXNybGxaN2xTWVA4X2FIZGh4cTB6NTlieHBMb3gwbGh6b2xLbHRmamJZcnlDZmxsRGgtcDB0dzJpRGRYdXVRVGhnSzN5Rlg1TU5FRjJFbTJtbTZMTFlpSXE5MjVOSkJhSXE3MHVaOTFtMFV1ZVNaT2hHSjg1ZlIzbF9hbDNlYkpFSDZVOTdnY0pVeXF1OTdRWFItdGdSTUJKTTVudjVRcGtCakxraFJxbWFWRGlqZi0tbjg4TnZmU0EzX0pZQTc1?oc=5",
@@ -27357,13 +27490,6 @@
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTM1VUdpQmhjYmpRTDExckRjSnRQNExpc0ZNblFta1I4TWZGNW9Ia01KRXN6WXk3V1FjU01WbjdTNjVBcFVpTzVGbEtRWGhtX2JUbTZHeHcySnJOSjJIWkFUU0ZxYVZzVzhkTlh4OG9vZEd6UXRHbUEtMFppU2ozNUtPTlVmTU5SV1lFNVc5Q2c4bExUcF8zb1J3VlJ3b1hYOUE?oc=5",
           "date": "2026-11-17T08:00:00.000Z",
           "src": "Google Cloud"
-        },
-        {
-          "title": "GDC 2027 - Golem.de",
-          "summary": "GDC 2027 Golem.de",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaS3BRWFVrdkVVLWFHVFVtbm83c0ZBX2JIU1ByRG43dEZ5V25MTHVyYUR1R1FXZl91ZHozQ2liZ3hndmQzZWx4WGdUQUVTQzY4?oc=5",
-          "date": "2026-11-16T10:52:01.000Z",
-          "src": "Golem.de"
         },
         {
           "title": "Uber’s Legal AI Agent Cuts Contract Review Time by 20% with Rules and RAG - infoq.com",
@@ -27721,13 +27847,6 @@
           "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV3BBMEotazRyRGk0bHMxVVMwMmhHV2Uzbi1fQ3NlQWlEZmEzMHJpdFN0eGNUQmdxWkRNVFIxbmdHQU1wT0ktOHpsVXJmYkE5WVVNMEpTbmtVNjBvR3UwZ2JvbHg1RUNxbVktNnFaekVrRnU5ck9nd2h4bWVQRk03TW1EOTBJYVVtU3hteC1iNDF6WjJ1ZzhVSFQ5OFZBcy11SzNsNk05a2ZwRlJzSExfOGR5R2YxUDZYSFlDNWtpUk1JR1BCMDd2OE9qd1BzYkpodzRxYXVycGxNN2xFYkpBd2phUEJCVUhKbDdpQmZVcUxSLXV1WGZfWnB1Y2FaVVNhNlFEMUQxM1BYN0NiN1FlaENB?oc=5",
           "date": "2026-10-22T07:00:00.000Z",
           "src": "Via TT"
-        },
-        {
-          "title": "NVIDIA Cloud Partners Scale Across Europe — Sovereign, Open and Built for Safe AI Agents - NVIDIA Blog",
-          "summary": "NVIDIA Cloud Partners Scale Across Europe — Sovereign, Open and Built for Safe AI Agents NVIDIA Blog",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMzc3ZkVrM1VNUndSTEE5NGl6UmRQVGdzUS1yck5nT094Y2ktNW5IZ2J1TjI3S3J6dFNqOXRacUxwR29TY19CeHpmaUFaX1RPaTNVQ0RRY3FoVjFKYVhVbWJ2Smd0TnozRWcyV2hqelBmdFRqeVFYbDBUWGNIcTMyTTQ0TEtvMnJZ?oc=5",
-          "date": "2026-10-21T07:00:00.000Z",
-          "src": "NVIDIA Blog"
         },
         {
           "title": "The EU is facing Big Tech pressure to revamp its AI law - POLITICO.eu",
@@ -33224,6 +33343,13 @@
           "src": "Anthropic Frontier Red Team"
         },
         {
+          "title": "Bringing foundational models to the front lines of TB screening",
+          "summary": "Generative AI",
+          "link": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+          "date": "2026-10-23T18:51:33.000Z",
+          "src": "Google Research"
+        },
+        {
           "title": "An alignment assessment of the UK AISI cybertesting incident",
           "summary": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the…",
           "link": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
@@ -33637,6 +33763,24 @@
       "id": "ai",
       "label": "What's new in AI 🤖",
       "items": [
+        {
+          "title": "Alibaba is testing Wan 4.0 video model under &quot;Black Falcon&quot;",
+          "summary": "A locked video model called Black Falcon leads Higgsfield Arena, and leakers say it is Alibaba's Wan 4.0. Alibaba has not confirmed it.",
+          "link": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/",
+          "date": "2026-12-05T23:57:24.000Z",
+          "src": "Testing Catalog",
+          "via": "rss",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
+          "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model mistral.ai",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+          "date": "2026-12-05T21:56:12.000Z",
+          "src": "mistral.ai",
+          "via": "googlenews",
+          "firstSeen": "2026-12-04T09:31:53.917Z"
+        },
         {
           "title": "Google tests new Flow Agent with long video creation support",
           "summary": "Google Flow is getting a more powerful agent with full-screen chat and long video creation, alongside Omni 1.3 and Nano Banana rumors.",
@@ -34077,15 +34221,6 @@
           "src": "Reuters",
           "via": "googlenews",
           "firstSeen": "2026-12-03T17:04:47.418Z"
-        },
-        {
-          "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
-          "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model mistral.ai",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-          "date": "2026-12-03T14:38:19.000Z",
-          "src": "mistral.ai",
-          "via": "googlenews",
-          "firstSeen": "2026-12-04T09:31:53.917Z"
         },
         {
           "title": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model - WSJ",
@@ -35870,15 +36005,6 @@
           "firstSeen": "2026-11-23T11:58:05.365Z"
         },
         {
-          "title": "Grok 4.7’s 80% Discount Squeezes Coding Rivals [2026] - shattered.io",
-          "summary": "Grok 4.7’s 80% Discount Squeezes Coding Rivals [2026] shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWVaYlhRNUlfWVNnME1hMTNqWVlHSmJOeDZYdFBGc3ZkbEZib2w4TEU2UElNOUV1M3hzRHJUdWVtSTNZNzVxWXQtdy1hZmJHaHVFdHB0SmFkeWdodWFaOHN0MERmR1pUZGhV?oc=5",
-          "date": "2026-11-23T08:00:00.000Z",
-          "src": "shattered.io",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
           "title": "Richpanel helps companies automate 50% of support in 30 days",
           "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
           "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
@@ -36021,15 +36147,6 @@
           "src": "OpenAI",
           "via": "rss",
           "firstSeen": "2026-11-22T19:12:33.891Z"
-        },
-        {
-          "title": "Lean groups certify Claude-assisted Riemann hypothesis proof from Anthropic - Startup Fortune",
-          "summary": "Lean groups certify Claude-assisted Riemann hypothesis proof from Anthropic Startup Fortune",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlA3YmE1SENKMHdqY2MwSEVFRFQ3eW9URjRhTW83QjNCN0U3SUhweC1vTGhfYml6SG9Sc19wVHVhY1VobG9NLVM4V29Ca2QzMnByUjh0clFFOGhFSE9XcVVfNUxlVTdnRTE3ak5oYzd0alQ4QkV3NUYydFIxYXBOWEhtblhQM25NRDY4czBDMHE5VUQxc1B6N3Q3eXNoazk0TE9PbG13?oc=5",
-          "date": "2026-11-21T22:23:08.000Z",
-          "src": "Startup Fortune",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
         },
         {
           "title": "Hackers swapped a hosted DeepSeek model for 53 hours and stripped away its safety protections - CryptoSlate",
@@ -36464,15 +36581,6 @@
           "firstSeen": "2026-11-26T23:32:37.624Z"
         },
         {
-          "title": "xAI brings Grok Bot into video meetings to take notes and answer in chat - Superpower Daily",
-          "summary": "xAI brings Grok Bot into video meetings to take notes and answer in chat Superpower Daily",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXJxVUpGeXZnMGxEMnhrb1JPWkVXWnlaSFNMcjJ2cHpNbDA4ZmYwSDA5MFVkbmVXRzNGUndxTlVRWllUeC1ReHdjbUhmdGNuQVdpX3ZISUNVaEdQQ3JMT1NLTVNnUkNoVmh0MEtYWldNV2dUMUxkV0Z6dzNMQ3hkaXBUVnRfMi14NDdDX3pkWXdXVmgyRnNFQUluYmxVYnFVMUNaaDdnNjVlUQ?oc=5",
-          "date": "2026-11-11T08:00:00.000Z",
-          "src": "Superpower Daily",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
           "title": "Gemini Intelligence: New features, on more devices",
           "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
           "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
@@ -36860,6 +36968,15 @@
           "firstSeen": "2026-12-04T09:31:53.917Z"
         },
         {
+          "title": "Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud - Nebius",
+          "summary": "Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud Nebius",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnN2Sm5xSDE3ek9nWWFlWnZaTFZDcWlBZFBZbEpHamIwMG5vYldNWU5ld0pnV1M5REpNVncySG4zZEVsb01DaTI0bzVtVTNqck8xVGwtOWpaTUhOQ05WTWRDalh5MEx4VWxXbEptNzBfamdrUlJCQ1FWZDQ2a3hYRjhLcHBIQmxTaG84MW9xQ1EtTXNGMWRNenpmRklkWG15VGEtQWZnMzQ4YjFZZUVDVkE3amM?oc=5",
+          "date": "2026-10-21T07:00:00.000Z",
+          "src": "Nebius",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
           "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observatio…",
           "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
@@ -37191,6 +37308,15 @@
           "src": "Nebius",
           "via": "googlenews",
           "firstSeen": "2026-12-01T14:59:08.162Z"
+        },
+        {
+          "title": "GLM-5.3 and the spread of advanced cyber capabilities - Anthropic",
+          "summary": "GLM-5.3 and the spread of advanced cyber capabilities Anthropic",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX212WWhHNWgzWkdtSlZTV3hiU3ZVdmJoUnJPMl92MVlMd1VadHJrbXJ3RjFvdXJib3dueWk0eUFwY25DallZUTJGd1J2MWRTRkFZcWNoa1g3YVBzaEdKbmF5TE1HakN0cnI5emUwdVlKeTZPY2o5R3RheG54R0E2ODVVZXpVUGZ3MDFVQ0h3bDh0UQ?oc=5",
+          "date": "2026-09-29T07:00:00.000Z",
+          "src": "Anthropic",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "Mistral CEO says U.S. AI safety debate masks competitors’ 'negligence' - CNBC",
@@ -37976,6 +38102,15 @@
           "firstSeen": "2026-11-29T17:28:57.343Z"
         },
         {
+          "title": "xAI launches Grok 4.3 at an aggressively low price and a new, fast, powerful voice cloning suite - VentureBeat",
+          "summary": "xAI launches Grok 4.3 at an aggressively low price and a new, fast, powerful voice cloning suite VentureBeat",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcjFtc3NHSEpDTmdJcUY3MVRzbzNkMWQ4Rk5tVGZPODRfbktQWWlqTUstdUowVmhBNEMzYTVJMDB4eXhwVE5VclVJVVlkVVBKeWZKdnFsVHVCVTNITFE5Ul9HSXFSNWVSLXoxelhXWXBKeWZIM25pbXpMUTNrYnlMam9CN2lJZXNYNWVkN3R4RXpvbjM4R3JtdFJaUjFmX2ZhZGt5NXhyY2FtUE1MOE9RcklNR21KMWpLQko3NjVCcDA1ZjFTMVpRQQ?oc=5",
+          "date": "2026-05-01T07:00:00.000Z",
+          "src": "VentureBeat",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Nebius agrees to acquire Eigen AI, strengthening Nebius Token Factory as a frontier inference platform - Nebius",
           "summary": "Nebius agrees to acquire Eigen AI, strengthening Nebius Token Factory as a frontier inference platform Nebius",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWDBmTkMxUWhYQVYxaTMxd0xLdmhpWkRDWm5nSHB0U3VqajBySjBGcFBGRmhGQmIxTGVUaWpkZTZtcW9kdEh5bUNjd2FEYlJUek8wVzRyUG83Vmh1aW92dkotVktrc1M0Nzltc0VicS1wUjB5Ykd2NGlYTzZvSHY5Y0JjSmQ2TEM4R0pGWnFFcU5pQW9JSm85WnRySFJyenE2STM0Ylp5NGU2Y1F6VUQwYWxrT3Z4M0h0eHJ5aEYwS0pMbThnaGJ6Yg?oc=5",
@@ -38468,11 +38603,11 @@
           "firstSeen": "2026-12-03T17:04:47.418Z"
         },
         {
-          "title": "Databricks in talks for funding round at $232B valuation - Bloomberg - Seeking Alpha",
-          "summary": "Databricks in talks for funding round at $232B valuation - Bloomberg Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0RkN2phR0lKcGlYWW5SQ2xVcW5fR1FjOUxhZm9xdGQwWmtWVVVnZk50cW1JU2F1YU5GT1RvSUhKUXBISVpPMU5ZNVlyeGNzbWw5SHF6a09tNUpBQVpMbTdELXMzaldFV1lLYkpBRHN2SF9lZmY4bmtwN0FsaGNUaGxiMFJZU0s4RXpuWVJYVzRudFRWNWV5ZDRGLWFQNzFOZ1A1YXdtRl8?oc=5",
+          "title": "Databricks in talks for funding round at $232B valuation - Bloomberg - TradingView",
+          "summary": "Databricks in talks for funding round at $232B valuation - Bloomberg TradingView",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUlkZnFTX1dIa3hIdnRUNEJrY1NlYWdUSm9IQU54Y090dkYwU1pEYmdhUnBzTWlacllWOE9uSW1vNUJhNF9vNVRPV0NuVFY5cnRLUnJ6R3RPZGJFM0ZEUUstQVdNeG9NQUlTamlIQXdleXJXQzFEZThRai1JUDVqZVVlZjV3cVhRNXdjOVNXU3RnanpDenpFTVNEVjdxZ25mYjJSUWdFemVfWGxGOXNnNUxYQmpidmUtYy1EejkyMDdpNkl1Q2w0?oc=5",
           "date": "2026-12-02T22:03:14.000Z",
-          "src": "Seeking Alpha",
+          "src": "TradingView",
           "via": "googlenews",
           "firstSeen": "2026-12-03T17:04:47.418Z"
         },
@@ -38702,15 +38837,6 @@
           "firstSeen": "2026-11-28T03:08:53.481Z"
         },
         {
-          "title": "How To Get The AI Voice Local Language Right - Forbes",
-          "summary": "How To Get The AI Voice Local Language Right Forbes",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNHEybjhsaWVnaFEzZEJxWGpNV1R2MElJc21qUkVMS1BjZDlPQ09fNlFzMU5TUnFnVlZTaXAxeXZWWm1xUHdYaDVYVTZVNWFrWWZDZ2d1YTlYYzZzZldqNWN6MzZWNFZtNzJNYS00WGxXeDI2dUI3ZVJ2cllaMEZJTVBlWXRXMVVYQ0hxNF9yLWtGSnFVdGZrNWFKQ2VFV1FM?oc=5",
-          "date": "2026-11-27T03:07:14.000Z",
-          "src": "Forbes",
-          "via": "googlenews",
-          "firstSeen": "2026-11-27T07:24:13.853Z"
-        },
-        {
           "title": "Nov 26, 2026",
           "summary": "",
           "link": "https://docs.lovable.dev/changelog#nov-26-2026",
@@ -38718,6 +38844,15 @@
           "src": "Lovable Changelog",
           "via": "rss",
           "firstSeen": "2026-11-26T23:32:37.624Z"
+        },
+        {
+          "title": "How To Get The AI Voice Local Language Right - Yahoo Tech",
+          "summary": "How To Get The AI Voice Local Language Right Yahoo Tech",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1NwTGtXRTZhQ1MxaHF5a1BuUWhPVkpnT19GLUtRb1dhdUFXazhsaDVnRFZtSDIzVmhxUWxKbmJ1aUtldHV1U3VCV3BIMnNHMFFyX3U4ZTVKSVRkVjdVUHhNWkJLc04tRGtsaWpxS3VVYS1BaThtSTlwQS1vMF9NY2Nwb3pwNzlM?oc=5",
+          "date": "2026-11-26T08:00:00.000Z",
+          "src": "Yahoo Tech",
+          "via": "googlenews",
+          "firstSeen": "2026-11-27T07:24:13.853Z"
         },
         {
           "title": "Nov 25, 2026",
@@ -39062,6 +39197,15 @@
           "firstSeen": "2026-12-01T14:59:08.162Z"
         },
         {
+          "title": "Is funding for legal tech startups losing steam? - Business Insider",
+          "summary": "Is funding for legal tech startups losing steam? Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcVBNeDhiR0dURHI1Q3dpWnRRWVBRMGZHV2Q3X3JPLUlPSHpreGMxX3RYdXRUR0FRLVdjQUdSRi16bnFMcjJwLW44dzJvZzAtU056aDVRNnBhakhna1BJMzRvUWt5T0U4R0hMYTRQNHhOdDVWMWIyem9vZTZjSVBhSF9hekNwRkVwYTh5NXRWdHpGU3c?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
+          "src": "Business Insider",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Nov 12, 2026",
           "summary": "",
           "link": "https://docs.lovable.dev/changelog#nov-12-2026",
@@ -39314,6 +39458,15 @@
           "firstSeen": "2026-11-28T03:08:53.481Z"
         },
         {
+          "title": "Harvey Brings Intake to Claude for Legal Artifacts Launch - Harvey",
+          "summary": "Harvey Brings Intake to Claude for Legal Artifacts Launch Harvey",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85VXpnQVZzMmMxS3M4NWJMeHF4OGVhcHJhVXNHT3lEQ0puSl9ScGlOQ1I3c0VLXzh1U1ZRMmt6RjVsRTUxLXdNNHlNMlc4QXdMOUJlTkZRcVhvS29BX09Rem9FRk5NWVFBb0kyTVNxX2lGTnRT?oc=5",
+          "date": "2026-10-28T07:00:00.000Z",
+          "src": "Harvey",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Samsung Elevates the Everyday Smartphone Experience with the New Galaxy A18 and Galaxy A08 - samsung.com",
           "summary": "Samsung Elevates the Everyday Smartphone Experience with the New Galaxy A18 and Galaxy A08 samsung.com",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFU5eE11MjFNUTg5MTh1Qmw2Tzd6b1RFMVZJZzNKNEtWOW5PdTI3RWI2eHl1S2hfeHlKLUxvUlFuSVlsWWt0WEZqX0VyX2JnMXliZmRpZVZscVJpTVVQeFVIQWJZeW4xT0xKc3VJQ0NmVEZpdFpKSmp1V2NLeTh6Y2Ryd2k0aUNMWk9kbFpHRmUzalBMeXpabVlVZW5nZnJuZ3hHVWRUU0JPN1dGbDloYTJZcmJhTGQ3ZFE?oc=5",
@@ -39404,6 +39557,15 @@
           "firstSeen": "2026-12-04T09:31:53.917Z"
         },
         {
+          "title": "Key facts: MSFT cloud $59.3B; Maia 300 multi‑GW 2027; Exits 50MW UK - TradingView",
+          "summary": "Key facts: MSFT cloud $59.3B; Maia 300 multi‑GW 2027; Exits 50MW UK TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFlwTVRjQmhicjUtbEF6Ml9lLWtYSmJ6X1dBRXVLa1NKaXViZk90ZXBhbzNSZ0FHcWduZTVlM1F3UnhCWWh2d0otU0J1YTU4VUkzV3RadzlyeVJHMHFzd0w2TUxEWlhVa3J6cDFjN3lvZGkyU3dhQzhsd0tlakEyYWhIbEJUZTAtaVU3WVItVGdTbFloaHZMQm1ZS1Frc0JheUJFOFdiRXdVM1lCVlJfYUs5MFBxZktMWl9zS2FNMllJclU?oc=5",
+          "date": "2026-10-20T07:00:00.000Z",
+          "src": "TradingView",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Top 8 Rogo Competitors for Finance Teams [2027] - Hebbia",
           "summary": "Top 8 Rogo Competitors for Finance Teams [2027] Hebbia",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSSjZOMUVzNFpCUVdfZGN2VnVEYnNTRUFGVzFvR01QaFJWaUdjb0hadWVscFdwX3RsNnhGeThRaHhVX0U0eFZ1dFoxZjFVQnZSX2pFWXlWLVBZRG9rQ1E?oc=5",
@@ -39422,11 +39584,11 @@
           "firstSeen": "2026-12-03T17:04:47.418Z"
         },
         {
-          "title": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking - polytechnique.edu",
-          "summary": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking polytechnique.edu",
+          "title": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking - www.polytechnique.edu",
+          "summary": "Startups from École Polytechnique Feature Prominently in the 2026 LinkedIn Top 20 Ranking www.polytechnique.edu",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVFyLVNkcDVDMFJBdm1PZDh6aFJLTGh5ZUFfNG5FXzVkS3F5THg3ZVBvbG9OSmlkcmd3S0liWWlYNE81Uk5zNC1Qd0FzbGl0dkQ4Zl91N1lNR0lGSE1UVm9KTGxzaWd2SG1nc09HSV92VDA1YllLcG56c0VkajFKb3RsZ1RuenBvTHdQSjlKOVJpbHlCQUNTX2RJWlc0MHh3ODNvaE1Md2FwdjNGaUExdkVSLUtKUQ?oc=5",
           "date": "2026-10-16T07:00:00.000Z",
-          "src": "polytechnique.edu",
+          "src": "www.polytechnique.edu",
           "via": "googlenews",
           "firstSeen": "2026-11-25T16:56:27.846Z"
         },
@@ -39827,6 +39989,15 @@
           "firstSeen": "2026-12-04T20:29:13.048Z"
         },
         {
+          "title": "Legaltech giant Harvey raises $550m in funding round to hit $15.5bn valuation - The Global Legal Post",
+          "summary": "Legaltech giant Harvey raises $550m in funding round to hit $15.5bn valuation The Global Legal Post",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDg1Uy1EeV9SU0VmQTJyNHBlSEZ4aEh5bVJKMGJVRlJ5cjVfOENZVWtRX24ycmxHZFdLcllXM2ZsZk9qQ0VXVVdESktZVmpuaDJOejdWd1RKMHB1ZVBpQlZWU0s5VVVUMGF6RVUyY0JaZVZYeUZzODdnLTlwLV9ySHZlU3hfd1JhZElyeXdWNUZ5NnFqS3FhcWRYbjczelVyeTN6NENNdlFobzRidjFqVG9ZQ09EclpXa21FNTlJRQ?oc=5",
+          "date": "2026-09-11T07:00:00.000Z",
+          "src": "The Global Legal Post",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "AI Startup Cohere Targets $20 Billion Valuation in Funding Round - PYMNTS.com",
           "summary": "AI Startup Cohere Targets $20 Billion Valuation in Funding Round PYMNTS.com",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVowTmFXM1JYTG83VmkxRUxHWnVyWTlpRThGTTRJOGZzSTIweFRsVkgzRWFfbFRna19sLUtpT19zeG5RcUdYcjB1eHBaQ0NneE5mMXlVcHVYRXF1RlFLWk5xQ0xnZk43aDVPUlFkc2VnNkxPR3lLeG9VTXhWMThBQlBPQUJ5elp3TmsxdXk4djRNNWdzMFFFZ1haU1plMjV4YnRaMHY2aXM?oc=5",
@@ -40023,6 +40194,15 @@
           "src": "SiliconANGLE",
           "via": "googlenews",
           "firstSeen": "2026-11-28T15:14:27.753Z"
+        },
+        {
+          "title": "Memory is Here: Harvey, Personalized - Harvey",
+          "summary": "Memory is Here: Harvey, Personalized Harvey",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12R1Y5Q1Q2RFZHVmhJWVVrMDJTaXhFc2FqU0M3SWc4MnkwX3ppZ1JHY19VSkVyV0F0MjRZaXM4OEJNQVkwZDJSM1JfV255ZkItZUFZbTFHbHg0eFdTUGxiTHpHLUVpUTltTkZ1a0Vn?oc=5",
+          "date": "2026-08-26T07:00:00.000Z",
+          "src": "Harvey",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "ETIH Weekly Roundup: 70% of US teens use AI for schoolwork, GCSE gaps and Lovable’s $400m raise - EdTech Innovation Hub",
@@ -40313,6 +40493,15 @@
           "firstSeen": "2026-11-28T15:14:27.753Z"
         },
         {
+          "title": "Utho to Acquire 10,000 GPUs for India AI Compute Expansion - ET Datacenters",
+          "summary": "Utho to Acquire 10,000 GPUs for India AI Compute Expansion ET Datacenters",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd3pUWTBXcGxHYndMQ2xuYWVUR3pvanRCdkREdVF5eXR4REJtamluQTlVb255cExYLUlUZ0ZXdDA3NkhmMlJfWmxUS0RoYU9zYW1YeEdHOXNhbWdINUtETGtWcWFIbUs4aE01ZnM3Q3ZYOGtOQkNKWGduemtLZmtXaGhPYWljMmJwcVFsblVQWjRKYXBiTEdpMVFucDBtcE5naHFrS2NkNUd1UUxpM1Q4TVpJaTZtZWxpcDNqVVlxQWtfN1pwOHk0bnBvZnp2ZExaQnM5bEVfOVFXTm1wNUpqbNIB5gFBVV95cUxPcTRuVFhGZGhzNWRHOHBTbE5IT3dlLXg3dVVCYkRQNTZWV1dEYlNFMjR3bDhRYlhwM2pjZE9iamVyUTlfX3NjWUFJM1k3TWY1ME83Mm5iN0xINzBJZE9pVXVENW9UUk5YNlBnWGFIcXkzakNZRUtBNGh4VG4tWkczTTR5WDRVZEJOT0xNWENkekt6dU9KaDlKbVNWYUItZEUtejNnYkVGUzIxSklNLTFRR05XdVlYdlVWUW9GTGdpTExoUHR2Z1cweEE0dlpKU0I0dGlCLXBQTURfQXU1UE83SGhvLTNqQQ?oc=5",
+          "date": "2026-08-11T07:00:00.000Z",
+          "src": "ET Datacenters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "River AI Raises $1.1 Billion in Funding - FinSMEs",
           "summary": "River AI Raises $1.1 Billion in Funding FinSMEs",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd29BQk5xejZUTS02R0FIQnM2SDhMN3Zjb2hVTEJJSDkzRkl1amE1SkxRVk5ITzFDQXdBMWtNaC1TUGttWUR2TUNGZGhjVTIxTFFVdDJLVllNYVFXeXdaWmI4NFBhcDdCdW42UTFrMmc1X05yR0ROS3F5NmFwX0ZCRg?oc=5",
@@ -40349,6 +40538,15 @@
           "firstSeen": "2026-12-04T20:29:13.048Z"
         },
         {
+          "title": "Microsoft is ordering 300,000+ Maia 300 AI chips from TSMC as it races to reduce its dependence on Nvidia - The Next Web",
+          "summary": "Microsoft is ordering 300,000+ Maia 300 AI chips from TSMC as it races to reduce its dependence on Nvidia The Next Web",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVkg4RlJoZmJzZklkcmhyZ0J0MWpUWXhjLWNZN0FxNVJ1Nm1yaFpHTG9vWmtkR2FUcTNhOHk5RGc0V3NZQ2lzSmpEWDIxM3NwUURtcXFPcXFlTkxnNVRYMXBCTVd1c0NSZDFIdGtZY0ItMTlJYVU3WENMRWFKLTBlOUZjeFhXOWc?oc=5",
+          "date": "2026-08-10T07:00:00.000Z",
+          "src": "The Next Web",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Microsoft to Unveil Maia 300 AI Chip in September, Eyes TSMC Expansion - Global Banking & Finance Review",
           "summary": "Microsoft to Unveil Maia 300 AI Chip in September, Eyes TSMC Expansion Global Banking & Finance Review",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUhVNEVhU3FoVloyYl84ZTZneXZBZ2pYeU5MMTlreFc2UFRsVUVkOGUxMEpOdzZXdnBna3VnUHJWU21ldWJpdnZtS3V1ejlQbWlGOG40clMtaUs1bnMwVTBlRDNpZGlybDR2VWx2Z09QNzMwUC1fYzBIWmkycjFhTk5TQXlmUGdsMW1ZYnJEV3d2NFZCb2RWTy1EVFF4Tnd3aEI0?oc=5",
@@ -40374,6 +40572,15 @@
           "src": "The Information",
           "via": "googlenews",
           "firstSeen": "2026-12-01T14:59:08.162Z"
+        },
+        {
+          "title": "Legal AI startup Harvey reportedly raising $500M at $15.5B valuation - SiliconANGLE",
+          "summary": "Legal AI startup Harvey reportedly raising $500M at $15.5B valuation SiliconANGLE",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemdSS3lCX0t1RTdsS2M2VjE1RTFhenNnZlVVVnVlUXFSaXpHbWdILUlpV2R2dXZxcDQteFIxUGxKa0QyMDRMb2NmU0NxSGdFYnU2VW4zUWU2QWRNNDVKcXdCTTJnMjdOU2hWb01JSzN1S2FRQlF4QXlwUFluSzhlZHBSc09GNFRKVUZ6dzhtM0NpTWoxSlJBTFNPeG9FNkVhNXc?oc=5",
+          "date": "2026-08-07T07:00:00.000Z",
+          "src": "SiliconANGLE",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "Indosat, Ooredoo Group, Nokia, and NVIDIA launch Zankore by Indosat, ready to serve the region with full stack AI infra platform - Nokia",
@@ -40997,6 +41204,15 @@
           "firstSeen": "2026-11-28T23:27:29.400Z"
         },
         {
+          "title": "The custom AI ASIC state of play (May 2026) — Broadcom deals, Google TPUs, Meta MTIA & beyond - Tom's Hardware",
+          "summary": "The custom AI ASIC state of play (May 2026) — Broadcom deals, Google TPUs, Meta MTIA & beyond Tom's Hardware",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUZxOS1wWjlTTmh3M00tdi1rNFQ3UHRjRmRNaTk1by01dDhlTTVNbFVZX1lEWFdtX2tYSFJzTUdKc0ZpTWNpbWdjdjdqMFpUVzJwX3RuQ2UtM0RjbVlLUUZDTENKVU5GVzViQkJ1OEVFMzEzUU4zM0lEX1NzUEhWcUw4QVhtcmg5SUgwZjB3QkM2MXhMRXVSYnhlUGZMMzZBWnJxdUl4dw?oc=5",
+          "date": "2026-05-21T07:00:00.000Z",
+          "src": "Tom's Hardware",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Best AI Lead Generation Tools in 2026: Tested & Compared by Experts - Cybernews",
           "summary": "Best AI Lead Generation Tools in 2026: Tested & Compared by Experts Cybernews",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5USjJfWXVJRFRncXR5VWZsbzkzNHR1T1B4U1RDY0VlZEdBcWU1Nk1vYzZaMDljbkdYRWVHU0lmT0ZYZ3VWUXJIYzdaZEJnQmxveUlRQk50UjJaT18xRHV6S0xLcHBtYkVMeEQwbXZR?oc=5",
@@ -41204,15 +41420,6 @@
           "firstSeen": "2026-11-30T22:07:17.573Z"
         },
         {
-          "title": "Aalto University, Sitra, and Lovable launch AI summer program pairing students with Finnish public sector - EdTech Innovation Hub",
-          "summary": "Aalto University, Sitra, and Lovable launch AI summer program pairing students with Finnish public sector EdTech Innovation Hub",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHQ3LTBWTEgyQTVnSXB5ZnQtQWwtR1dHMWJrNWxTRWlhT2RIcTM3U3JSanQ0dWlUMjFvVFhVUFp4bEZyNzVXZG1UX2JhR1Zndk1BWW5hZml2YUs0RjQ5V0JCMGp6cU13THJ5SEcteExkb21FMDJ6WkMxdDg2WENZOS00TGd4NEtxYml5aVFHTGdUZ2ZMNENmdDNjV3k2VWlTX2VyVklwcUc5eXZjekpRNE5xM1hPel9XamxFMk44ZzRBUFJvUWFBYlV2eGh4TjVBV0FmMEpiTlljWmJS?oc=5",
-          "date": "2026-05-08T07:00:00.000Z",
-          "src": "EdTech Innovation Hub",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
           "title": "White & Case advises Legora on acquisition of Graceview - White & Case LLP",
           "summary": "White & Case advises Legora on acquisition of Graceview White & Case LLP",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNklod2VqSlQ0Z2pwY0JHTURGNTFtVENYZjdVblNBQkZBMVlicmdxVm85Z2lNOXNqTlRnd1Y3YzJ0Mlp3QnlOYmYtUzgxMjFLdmJxQ2VlTS0xR2d5NG9IX0xZa3lyMmRFVm53ZW9zY0Zmc21QbkQySkFXTHE1cHlVWUU1RGxHd0M2UUdNb3NOWWw4ZzdVdDM4?oc=5",
@@ -41411,15 +41618,6 @@
           "firstSeen": "2026-11-23T11:58:05.365Z"
         },
         {
-          "title": "Google, Cohere launch new audio AI models - SiliconANGLE",
-          "summary": "Google, Cohere launch new audio AI models SiliconANGLE",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KX3hMazFENW5QU3Jwb0RRSjdMdFFSUU5EMDlXODV2bnhzWnB0NmZlc2tDVUpNNDUwdERYMjdVeTN3dWJZWnltYUNVXzFDa2Y5Z283R2gxSS1CTDRMU2U1b0I0SFR2TllPMy1WY3UteURMeXJvLU5kTnNoUGZES2M?oc=5",
-          "date": "2026-03-26T07:00:00.000Z",
-          "src": "SiliconANGLE",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
           "title": "Announcing the Cohere Transcribe model",
           "summary": "This announcement covers the release of Cohere Transcribe, Cohere's first transcription model.",
           "link": "https://docs.cohere.com/changelog/cohere-transcribe-03-2026",
@@ -41582,6 +41780,15 @@
           "firstSeen": "2026-12-04T09:31:53.917Z"
         },
         {
+          "title": "COMMENTARY: Maybe the global economy isn't all about AI - Reuters",
+          "summary": "COMMENTARY: Maybe the global economy isn't all about AI Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUlIdUZfQ2s1T2pVS1lMUGtTenRpUk9neDVGVXNIaHVhRzVxazJRZlhFbS1CVVN1dTZ2Y3FpMFlkMVpITUJldDROdGh3Wkl0NTlYQlpKOWdXcWFJQnBFZkFFeDJnSXhQcUlUZEZvZzRSNVI3N3hSSVQtM3pSR190cXpZWlFMdFNNVUE?oc=5",
+          "date": "2026-02-25T08:00:00.000Z",
+          "src": "Reuters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "The enterprise AI land grab is on — Glean is building the layer beneath the interface - TechCrunch",
           "summary": "The enterprise AI land grab is on — Glean is building the layer beneath the interface TechCrunch",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2xNQkJFRUdrRU1pNzhrMlpwUWFRUWx2cmFENi1fQ04zRzZHYzFwU0EyeTU2NzFvbVlVZ1N2R2lacWI4LUhGTlNPUWV5ejdqLTZfcTlDRFV3cVRiZ3NnRzc2RV9rR081eXRpdnBRQVFsYXV6V2puUDBBX2kxblN1c09aYnVUNWc5ZGF6TjlLT3lEMzJFMlJGd3U2bFhOU0RNYjBDTXJZM0wxZDh6YlBxbGZBOTA0WnpqUmc?oc=5",
@@ -41679,15 +41886,6 @@
           "src": "CFOtech Australia",
           "via": "googlenews",
           "firstSeen": "2026-11-29T23:47:20.775Z"
-        },
-        {
-          "title": "SK hynix emerges as sole HBM supplier for MS next-gen AI chip - 매일경제",
-          "summary": "SK hynix emerges as sole HBM supplier for MS next-gen AI chip 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lT1A5TXd6RFp1NTBUSkowR0JUaE1fLTFqUnNCMXBoX0F0anZ5aS1zNC1iaXRucnVwbzhiX1g1VGRKejY4bzFUQVpyRllLbTNFYzlVaUc2Zw?oc=5",
-          "date": "2026-01-28T08:00:00.000Z",
-          "src": "매일경제",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
         },
         {
           "title": "Microsoft reveals Maia 200 & network architecture pushing scale-up inference efficiency - SDxCentral",
@@ -43442,6 +43640,15 @@
           "firstSeen": "2026-11-23T23:45:31.853Z"
         },
         {
+          "title": "Israeli startup secures €10 million in European backing to stop hackers from harvesting data for future quantum attacks - CTech",
+          "summary": "Israeli startup secures €10 million in European backing to stop hackers from harvesting data for future quantum attacks CTech",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lakJuUXp4UGk1d3RtRTZNdkdkQ3hIZHRSamxvM01zR1MyWHpDLWctSXEwam5Pa1BhSGJDc1VxdUp6cUxxV003ZDJTM0c0NEptQlRsMU92cE9iMzhRZ3c5dlZDV2F0WE9L?oc=5",
+          "date": "2026-11-18T08:00:00.000Z",
+          "src": "CTech",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Former City lawyer raises $2.2m for AI startup to speed up private capital deals - Non-Billable",
           "summary": "Former City lawyer raises $2.2m for AI startup to speed up private capital deals Non-Billable",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeG5wZ04tMXdsdlJKQUVhUEU4eF9KTzJXLUw0U0J3eWtvRm0wOWtXRjc2blZBS0xQY1dfVGliN2VQZ05LVDlLSlM4YlhGRnhRSE16dlZoYzNXb3NUQmF3by1pdVZzS2wtcmJ6OFJXX2RLWGdzZV9KcExpUmtZSkJucnpZVQ?oc=5",
@@ -43478,6 +43685,15 @@
           "firstSeen": "2026-12-04T20:29:13.048Z"
         },
         {
+          "title": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico - Tech.eu",
+          "summary": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico Tech.eu",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWF0TDRLNWFUc3dhdmJYcUROMi0xanpXRjJTU2d6LS1YRE4xUTg5RC1BRFVWSm5KVFBjLU15cDlFdGZueE9iVExSWFhyRGZZWHJkLThKU3RSUmVfU091RGw0R1Y0ZVctSzRZYTEzM1pzRzQxLUdxYlV4YkZHeUxyY01yc2NxaGNZNEFWTXdieUxWZjFjU3ZfWWNRM3ZnT005VkU1Y0lSblN4VmdrRm1Dczg1QkFBN1g2T1FXQ0NkN3B4U2VmanVzX0dQanJkX3phTkhtM3dvQUE?oc=5",
+          "date": "2026-11-18T08:00:00.000Z",
+          "src": "Tech.eu",
+          "via": "googlenews",
+          "firstSeen": "2026-12-04T20:29:13.048Z"
+        },
+        {
           "title": "Start-up-Finanzierung in Deutschland fast verdoppelt - it-daily.net",
           "summary": "Start-up-Finanzierung in Deutschland fast verdoppelt it-daily.net",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WNHdVY09PODgxUWQ0Rnp6NlRyWVRlQ2ZRN0p6QzVMeTdTQVZ5bE1RYTFxeThaajZHY1ZxazJXOUVaQnNjNjJhdlU5eU5SbmRJMGN0STVKTkE4TDF5U2lzQ3NTNWdFcVBCTmNKVk9MSEo4bjUyU2c?oc=5",
@@ -43485,15 +43701,6 @@
           "src": "it-daily.net",
           "via": "googlenews",
           "firstSeen": "2026-12-03T17:04:47.418Z"
-        },
-        {
-          "title": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico - Tech.eu",
-          "summary": "Investment in European startups surges to $81BN, but Europe faces challenges, says Atomico Tech.eu",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWF0TDRLNWFUc3dhdmJYcUROMi0xanpXRjJTU2d6LS1YRE4xUTg5RC1BRFVWSm5KVFBjLU15cDlFdGZueE9iVExSWFhyRGZZWHJkLThKU3RSUmVfU091RGw0R1Y0ZVctSzRZYTEzM1pzRzQxLUdxYlV4YkZHeUxyY01yc2NxaGNZNEFWTXdieUxWZjFjU3ZfWWNRM3ZnT005VkU1Y0lSblN4VmdrRm1Dczg1QkFBN1g2T1FXQ0NkN3B4U2VmanVzX0dQanJkX3phTkhtM3dvQUE?oc=5",
-          "date": "2026-11-18T07:01:36.000Z",
-          "src": "Tech.eu",
-          "via": "googlenews",
-          "firstSeen": "2026-12-04T20:29:13.048Z"
         },
         {
           "title": "CloudBackend raises €6.6M in round led by Carl-Henric Svanberg’s family office",
@@ -44423,6 +44630,15 @@
           "firstSeen": "2026-12-04T20:29:13.048Z"
         },
         {
+          "title": "KI-Start-up Heidi Health sichert sich 340 Millionen Dollar von Investoren - kma Online",
+          "summary": "KI-Start-up Heidi Health sichert sich 340 Millionen Dollar von Investoren kma Online",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUN3UldiYk9rTGJrNUlpV3VGdUY0cnYydTBfZXp1YzdKaEVVYjBaU2M2aFN3NGwyTElmVHNVTEVLUzJOU2R2TXFsM0pEb0lsXzM3MFdtNTZxMDJPMW5aalhobUlmSzRIM2d1OE5pci1halEwOWFWNjRxVWhraVVwY0FBSGdqZTNTUE1lVEpSamI0dzRuMnpRZEtaZEs4ZXc3djB2ODhzVTd5NXo0bmhFdEk2YnpENXdQUGFERHlQQ3ZmUi1nWmJhSTB4aXFjS1pzSklQX1cwaw?oc=5",
+          "date": "2026-09-23T07:00:00.000Z",
+          "src": "kma Online",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Project Ventures launches £5M fund for Imperial-rooted deeptech and AI startups - Tech.eu",
           "summary": "Project Ventures launches £5M fund for Imperial-rooted deeptech and AI startups Tech.eu",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOclU1d0R0TC1GbTYxWElyRTFWYXh3bFFrTlFhR28tclF5M2NjVlAydl9PSExYSVdLeWZ4YldGUVNIci1qRTFJRXVNd1ExZy1LcEJuY3k5RHVPOVg5Xy1KVC1FUkhJUmlnRi15ekJscjlHeWpVTnY0UkcweExvX2NoV2hNWjU0aGtkWk0yMG1aV29pNkFlTERTdlNVRVFWaTNBVzFWWUxTRFNEbWdP?oc=5",
@@ -44702,15 +44918,6 @@
           "firstSeen": "2026-11-30T22:07:17.573Z"
         },
         {
-          "title": "UK startup AI Score raises $5.4M to scale its enterprise AI governance platform - Tech.eu",
-          "summary": "UK startup AI Score raises $5.4M to scale its enterprise AI governance platform Tech.eu",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHUtQ1Y1d2RHU0tXUTgydUp5YUhrUlR4MktQbFBESElmdm1lalNFWXFFNldXSjE4ZUpic3luUWZhR3BNNnhKSE9GdHVzMnBRWUVTUzV2MHh4MTlJeGdZSzVkdEJCRDh0NE5FSWVHU2FTT2RwREdYWXlSdWs3dWs4SVl2MVg1Ujl4YzhnOFBWaW1NX3pZTjFjUzNGMHNMMjFnb3NqZWNnYUU?oc=5",
-          "date": "2026-09-04T07:00:00.000Z",
-          "src": "Tech.eu",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
           "title": "KI-Startups: Warum Millionen-ARR plötzlich weg sein kann - Gründerszene - Business Insider Deutschland",
           "summary": "KI-Startups: Warum Millionen-ARR plötzlich weg sein kann - Gründerszene Business Insider Deutschland",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3lLLUxGY2UxY2t6NnFqNVczRFRXVFNjamhjMTY5Ymw3UUhWakR6bUhQaEhxcTgwa29KYkQzcmwzVkMwRUVmZXU2NG4tQVpMd0JtYzVUYlhKeExnTHo5VWNDaEVwRWVuaFRBUmlURFVwWmxtZi12Y1NIYVRqOG5pbGxXN2VKZVU1ZXFYOUZScjczUXZIQjBsUGxSb1Y2eXR0UFNFWg?oc=5",
@@ -44954,6 +45161,15 @@
           "firstSeen": "2026-11-23T23:45:31.853Z"
         },
         {
+          "title": "Techstars Tokyo Accelerator Announces Class of 2026 - Techstars",
+          "summary": "Techstars Tokyo Accelerator Announces Class of 2026 Techstars",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWE1mdU1HT3NsUGNmM0cycUVhdFZ3dUNDQk9PRFg2U0JscHRpSzNLaXlVSlRtLTNoNmFSVEVsU0Z2SUFVNFRuM1Jja2tHNFBobXppSzA0T05EUmxMTkdwcU5PT05FTS14STVpZEpQZEVvZlJ1QXhVTGRnWFIxTG55RlJXV2pDUmlEVWJDdjZhUQ?oc=5",
+          "date": "2026-08-18T07:00:00.000Z",
+          "src": "Techstars",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Wispr: KI-Diktat-Startup erhält 280 Millionen Dollar - Trending Topics",
           "summary": "Wispr: KI-Diktat-Startup erhält 280 Millionen Dollar Trending Topics",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcy1paU9Cd0VZemFOZ0Z5Nzg1U0M1cUlhTDRSSkFNTW1wY3ptbzFSdVJjRVgtRXR4Q0VRNmZRTWFfYUkxNGZlQVJERzhtNGdfeHA1WERVMXdrSEczazdjVXlFTkNkNU41YzJfd2RDYnJGRjVNMnpjT1o3eDRvV3lObzBEMjdnVTd1Q2FF?oc=5",
@@ -45186,6 +45402,15 @@
           "src": "brutkasten",
           "via": "googlenews",
           "firstSeen": "2026-12-04T09:31:53.917Z"
+        },
+        {
+          "title": "Antler India bets on AI, climate tech, and deeptech with new startup cohort - YourStory.com",
+          "summary": "Antler India bets on AI, climate tech, and deeptech with new startup cohort YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzdYclB4M1loM01nZEQzSkhiNjRZMlNsRUIyVGxla2M1cWZkbTNidmRrX3hBaU42RjBzd0ZUMi1RT2hoTkp5OXNvUzBXS1JjalZRbFE4VV8ycGY5aEtiNlgtRUQ2eldaYjJiNjBoM3V3OXpqck1uWk5pVlhfRlJVLWNKSWpBSjBzZFAxSUV3NTZaR1ZGTm9iYXNn?oc=5",
+          "date": "2026-07-28T07:00:00.000Z",
+          "src": "YourStory.com",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "AI Nation startet neue Bewerbungsrunde - Munich Startup",
@@ -45483,6 +45708,24 @@
           "src": "Business Insider Deutschland",
           "via": "googlenews",
           "firstSeen": "2026-11-30T06:59:48.046Z"
+        },
+        {
+          "title": "Backed by Lakestar, Seedcamp and EWOR, SE3 unveils spatial AI platform for autonomous systems - Tech.eu",
+          "summary": "Backed by Lakestar, Seedcamp and EWOR, SE3 unveils spatial AI platform for autonomous systems Tech.eu",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXzVNbWFlZ2lwRmRXcXVNb1ZBbmFVMk5FQ0Z6aFRTb2QxTWk0c0kxQWtDUnFSTEVBNy1rQ0JvaEU0NHZzbVlRSFVsSzJpbHRJVV9QckFwSHV0RXY1S2FlNEhXaThkc1lXdHc0Zm1OdVpub1ZSemFac1hoZUk2RmdjRHJ0d2liRTNPNTR6TUh3bzJyRDFod3FJVmdQR2p2QmVlMkNVendYUEJLcE9BR0JydmpqTjc4UjRmSnJz?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "src": "Tech.eu",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "KI-Start-up Almetra sichert sich 16,3 Mio. Euro - StartingUp",
+          "summary": "KI-Start-up Almetra sichert sich 16,3 Mio. Euro StartingUp",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXRDZ0c1eUsxQzF6VXN0VHJnT0EzM0FkRXhjTVNKUTJ0X2t2RWZScVp1TnFTODRQOWNwRFFBd3hGcDFCZloteW5UN1JveUFvSVBYai1fVzRzZ05jYzBGT0NBMVE2TTgtXzFqakJZd2lFeEtFV3RTclZEY2tjVXZWNnVrQWNXRDJIbUtNd293Q0Y3Nl83dUIxQ1pRNTBDRi1a?oc=5",
+          "date": "2026-06-25T08:23:19.000Z",
+          "src": "StartingUp",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "15 innovative Kölner Projekte, die jetzt durchstarten können - deutsche-startups.de",
@@ -45980,6 +46223,15 @@
           "firstSeen": "2026-12-05T20:02:43.635Z"
         },
         {
+          "title": "DeepMind alumni start dozens of European startups in last 18 months, new data shows - Tech.eu",
+          "summary": "DeepMind alumni start dozens of European startups in last 18 months, new data shows Tech.eu",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKVkQ4THRQVUVCNHJtN0Q1Tkl3cHB0V3l2LVNRMnREYVJZbjR3S2tFc3pMSFc0aUVBZFBfRlpiRnlKbTVfY2Jn?oc=5",
+          "date": "2026-05-01T07:00:00.000Z",
+          "src": "Tech.eu",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "WIN-Initiative investiert 2,64 Milliarden Euro – Fortschritte bei Startup-Finanzierung, aber Kritik bleibt - Business Insider Deutschland",
           "summary": "WIN-Initiative investiert 2,64 Milliarden Euro – Fortschritte bei Startup-Finanzierung, aber Kritik bleibt Business Insider Deutschland",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzBNSGt0dGd2Y0N0dnA4dXZObk9XLWFIcFVPSENyVHhWaFJkdnVqeklBXzZGQjdlMlZFNHdsN0JhT3d1Rkg3R1pCWkxUMlQ0ZVVJNTFwMWlwb3RYNlpMb3ZhOFRIOFRGUU5zeUxBTnVkN0hBVFR6ZDcyaTZwbWdYS181dUI4OEs1QmlNR2RCVjdkbDdaNWtaX0dBbUNrQ3ZPQnlyWXJjZlBsVS1hRk81RlVDN2prLWh2ZWVlQXFXVHdSdw?oc=5",
@@ -46142,6 +46394,15 @@
           "firstSeen": "2026-11-27T07:24:13.853Z"
         },
         {
+          "title": "Antler India launches 3rd cohort of US market entry programme for startups - YourStory.com",
+          "summary": "Antler India launches 3rd cohort of US market entry programme for startups YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHNDOXVCc1d2Nnk4VnB4a2ZIaWtmbm1rLXlvN0lOY29zZzdTUGQ3a2tpdFE4Y3l1MUotdnJHQ1ptT2NFcjR4Q21ISlB4Zi10ZlFYT18yaGUtd0pRNGFEZV9FNzN3X2puN0pxMU9RSHRacC0zbEdZNWxJSTczVFNyZHpoM1NhYi1pS1Nwdm02dVdZRDBmazVR?oc=5",
+          "date": "2026-03-27T07:00:00.000Z",
+          "src": "YourStory.com",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "AI NATION startet Wachstumsphase mit Dr. Tina Klüwer an der Spitze - Presseportal",
           "summary": "AI NATION startet Wachstumsphase mit Dr. Tina Klüwer an der Spitze Presseportal",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oRkdLeE1KcERIVFZuWjZuOEFRMGgxY0lJVlA4MUVhZlk3d1FYM0JfMmt4bWQwN1BQMkQtYWVBejZQMVdhcnUzbzFSRWVxLWc1dk9oNDNZNDg?oc=5",
@@ -46158,6 +46419,15 @@
           "src": "Handelsblatt Live",
           "via": "googlenews",
           "firstSeen": "2026-11-26T12:00:53.887Z"
+        },
+        {
+          "title": "Techstars Announces the Spring 2026 Founder Catalyst Global Cohort: 30 Founders. 6 Communities. 1 Program. - Techstars",
+          "summary": "Techstars Announces the Spring 2026 Founder Catalyst Global Cohort: 30 Founders. 6 Communities. 1 Program. Techstars",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1NwN0JyTDVpR19oWjRXRk12cXZBcmpwTi04aVp3X3JxRkNHeXp2LXhXSk1iQkhPU2JZMkN2OXFiNlhycEs2eTA4TVlHMUtqekNQSjZyRDM5c1BtTlUtVEZjVWR3S3hWVlAtbHYyb1BLMWc3VmdiSFRSdG95X2NKTko0N2dFcUlkTERaUXNoNGNONklGajdDbWlqOWQ?oc=5",
+          "date": "2026-03-25T07:00:00.000Z",
+          "src": "Techstars",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "Vuelo secures €64 million in Seed funding to build an AI-native travel booking experience - EU-Startups",
@@ -46511,6 +46781,15 @@
           "firstSeen": "2026-11-26T01:40:36.690Z"
         },
         {
+          "title": "Antler is doubling its checks and speed amidst the flurry of AI companies in India - YourStory.com",
+          "summary": "Antler is doubling its checks and speed amidst the flurry of AI companies in India YourStory.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejIxSmlCaGl1YUFja2syZ3FYZ19weDFBdzNhWDZiVmpia1M0NUVmelQzX1dCcnNkbjZNajVOVElpSjJDa2d5VDlsVjh0QnlyWkdNLWRVT1JxREp0Z2M0bmxzWUN1OHhqRUJhU1JOX0hrOTFqZjNGWnByN3cwRjI3eExWSDdLazBwcFJwQlVKdG5rdnBKanc?oc=5",
+          "date": "2026-01-29T08:00:00.000Z",
+          "src": "YourStory.com",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "AI power play: Can Europe catch up with the US and China? - Euronews.com",
           "summary": "AI power play: Can Europe catch up with the US and China? Euronews.com",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQallEeXJrTjNyRm1IR1kzcU9fWmZtbGNZMVNvc1I5cEpYR0tLVXFyelRoQjhZWjJwSWJET2tVcjExVlR1TXhHU21kRUF4TEE4eUQyMW01YTZoSDMyVzhGcndIb0NDYVNNODB6bHo0c0VjYjdTTUZDVEpqdmhLN1dERXJoSF9ZYzZOSU9MNXdmeHo?oc=5",
@@ -46682,6 +46961,15 @@
           "firstSeen": "2026-11-23T23:45:31.853Z"
         },
         {
+          "title": "Antler backs 14 AI startups with early commercial traction - TNGlobal",
+          "summary": "Antler backs 14 AI startups with early commercial traction TNGlobal",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmxOa1RQVTB2R2Z0UGpIT0FVNnpzTUkwSTFoUVZFRlRUQ1dnTWdqMEJDMVc2ajUtVUVZelVpMi1ySUlZSTU5aml3bHFnUi1fc1plXzBYaWp5RHFnVkJXVlVHZ3p6cXZtdFdHTGdfZGtIYkhZS0s1NUJjNjZPWno3aGFjaGNBRVdZd1ZJOFFacVRxa2YtbHc?oc=5",
+          "date": "2025-12-17T08:00:00.000Z",
+          "src": "TNGlobal",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "EU unveils €14bn Horizon Europe work programme to drive AI, decarbonisation and attract global talent - Innovation News Network",
           "summary": "EU unveils €14bn Horizon Europe work programme to drive AI, decarbonisation and attract global talent Innovation News Network",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY0hlVlRkMVJnQW5fYktSbG9qd1FKX244U0lVUlU3R0d1Y0UtUUExemtDenNrLXRoWW92N0Nic1FMWGtDb1dFN3FJMDNxMHRFUURUUG03MnFxakh0Q0drR3NQZVNZVHFTaVpiR2NQN1MzWnRGUHg3UTR6TkJWOHhaZjh2aW1KdU9ETnRDLVJXSTVDcWtJNG9NQk9xTktxSWR5a0tSQk1LdVBqbW1SZUpVNkFxX09wdGs5NzNwb3dLbUFrZ1Y2U3pHUVQ5MmtBR1FHN216c05pOFNJWFJ5Rnc?oc=5",
@@ -46733,6 +47021,132 @@
       "label": "More on AI 🪩",
       "items": [
         {
+          "title": "White House Sets Dec. 31 AI Safety Deadline for 6 Firms - shattered.io",
+          "summary": "White House Sets Dec. 31 AI Safety Deadline for 6 Firms shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnlVdHppQmNNQVNMSTBxekxpVHlkZXNVTlVMc1g1aEUyZFlfZEJzVkoycEE1cVNfUVFUZ2V5S3ZEQ1EySjVJVlR6dW03b3dCU2VnclA0bXY2a3NNWlpzcGxRWnJxZXNGZl9zd2p0NExEallQTnp2Yzd1eFgzbzk0VXVVMjZOQ0E3UEE?oc=5",
+          "date": "2026-12-06T01:48:56.000Z",
+          "src": "shattered.io",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "Chinese companies spend billions to access top AI chips in U.S. data centers, experts say - NBC News",
+          "summary": "Chinese companies spend billions to access top AI chips in U.S. data centers, experts say NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHFvdDFWVC1WNXUwR2hxMzA1MDFJMXQ5MDUyeTk1aHMzMnc5Um1hSDR0RjFPQTZScWpRaEw2Tms0YU9VenZMZzRxcC0yRVdlc1RtVkoxcnVpMV9wMXM3bVZOaVU5Zlp6cWV6ZE0zUUNUdEJiQ1ozSGM3LTNSR3NGblFYNkI2Wjk2QUFjU3F4ZmF1bHR6MVhLY2p6V0N2QnVGM3dYMFU5TTJuYU5XWTFBNy1TYUM4MnVOWWc?oc=5",
+          "date": "2026-12-06T00:43:00.000Z",
+          "src": "NBC News",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "I let an AI agent organise my life and it became weirdly protective of me - Yahoo News Singapore",
+          "summary": "I let an AI agent organise my life and it became weirdly protective of me Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TdzdVQ1BMWXY3bkRHVDUyWE9YR19fWW8wQVcxSzdtdmNXSnQ2VWw5QkxJT1FWT0FZSUJ2dFFfaS1fTW1mVEY4cEluZjR5X05YUjhHNHplTXFCQ1BrTDYxLVRPR19uTUlKaVJzMFVsSWZRSzlyZ1E?oc=5",
+          "date": "2026-12-06T00:28:00.000Z",
+          "src": "Yahoo News Singapore",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "Fortune: Anthropic's $1.5T IPO Reframes Frontier AI as Two-Horse Race Between Anthropic and Google - AI Weekly",
+          "summary": "Fortune: Anthropic's $1.5T IPO Reframes Frontier AI as Two-Horse Race Between Anthropic and Google AI Weekly",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUQxdGxtUEdjLVptQUhZcFNYSUZKRHhjMXpjTjY1NWdWUFMwYVVpNlZHZzNTU19oQ0V3eW16ZE9mdWI0bXd6UWJpUVVLNE0xVXR6RjNPa3hTeTdHQlkxNjFaN19yUmcyQUR4b3NCUnVZS1FnMDVuN2dJanA2bXdSYktUWFpwQ2xBaUdtRWFZSk1aU1pqbm50QXhmZWJXOXAzMXc?oc=5",
+          "date": "2026-12-05T23:03:41.000Z",
+          "src": "AI Weekly",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "date": "2026-12-05T22:46:47.000Z",
+          "src": "The Verge AI",
+          "via": "rss",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "What Is an Insurance AI Policy and Why Does Your Carrier Need One? - Carrier Management",
+          "summary": "What Is an Insurance AI Policy and Why Does Your Carrier Need One? Carrier Management",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tWTFjeFhuN0U4S0ZFc3AwYnR0SjZUWHRHWDItMDlUUk80SEdTVGhLRTRCcDhvbnJrV0F1YnloM3d0NzM3T1gxTjBJc2ZmN2w3Q2JGRkRUQks4UC1pckZGNEFGYkFYbzFaWV95YmdjM2dYQQ?oc=5",
+          "date": "2026-12-05T22:19:38.000Z",
+          "src": "Carrier Management",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? - Council on Foreign Relations",
+          "summary": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? Council on Foreign Relations",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
+          "date": "2026-12-05T22:12:57.000Z",
+          "src": "Council on Foreign Relations",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "KI von Anthropic und OpenAI findet Kryptografie-Schwachstellen - Golem.de",
+          "summary": "KI von Anthropic und OpenAI findet Kryptografie-Schwachstellen Golem.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEhnVDdIa2tsZUZramF6Q1pvTE44TzdoQW5JQmlZUmxXb3JHUmxRZGFpTHJVczl4Q3VqZk5HeDNJcFhkc2RNWGNTT2hCRmNrdzJ1QVN3RndueWJHUF8tUm1kUlA4ZWJWWmI4a0hwSzZRTk1CWkVROTh1RnNmVkVVOHU1enVONUp0V3RNLXdzZWltMmlBR0RIY1lyYnpPbEFWeEhLMEFVR0JCZ0gxTU02SQ?oc=5",
+          "date": "2026-12-05T22:09:01.000Z",
+          "src": "Golem.de",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "The Sorcerer’s Apprentice: A Lesson in AI Safety - The Times of Israel",
+          "summary": "The Sorcerer’s Apprentice: A Lesson in AI Safety The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVEVnZzNPdEZ1NmJiNEFEU0VLbXBqMkJqUHEyLW4xNmVXcHFtVWVkeFkzSlJ5ajloUGl3VXhLQllSb0FCejRya0ZFOWVvZ0p0cEplTlpiWjZVOHktaHF1cTAwNS1SVEVUaWFZTmhITU9nR2xmN2ZWSXFEcjdsUHhpQWNCOXpydw?oc=5",
+          "date": "2026-12-05T22:07:00.000Z",
+          "src": "The Times of Israel",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+          "summary": "My open letter to Congress about AI | Bill Gates Gates Notes",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmJIWHdlMnI2Q29VT2paLW83NC1fWVdSeHhwQlp2MWltcnM1YWZ3U3NqUTJvSjlmTlY5QWRMTXN4SGxqOS1OVi1RVU8yd3pLbWVqLXZKMHJPVURrZWx6dUJzc0EyQmk5TjQxNEJyeGQ3MWt0SkJfZnRKaHp0a0tuS0lOaFVxTzJF?oc=5",
+          "date": "2026-12-05T21:16:49.000Z",
+          "src": "Gates Notes",
+          "via": "googlenews",
+          "firstSeen": "2026-12-04T20:29:13.048Z"
+        },
+        {
+          "title": "Banana chips and AI chips - Inquirer.net",
+          "summary": "Banana chips and AI chips Inquirer.net",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53NnpvcGYwcDh6Sy1hVm9KUzN4amNPQ0ozeFZqM0JuR2lsUnFQUU42U0pkWXpHeGpJTFVNVFRESzllMG9Gbm1PMWJrVjFTZVRlYUZwXzJnbE1xaE5aQ3ZIaUxTYjFIX1NHRHpZN2JR0gFzQVVfeXFMTXZXWUM5LVA5UW9LbE9uZHM0U0pyMU5hME5qcHRxeFh4VkQtdjIwS19HbDNwdTQ3QXkxRHRJbW84Skloa1dpaEtwQTlCMU5hMVB1SHQ5VllFT3draktKOHRBdXhWT2EzV2w5Q0Q2eWs4b3RhZw?oc=5",
+          "date": "2026-12-05T21:13:00.000Z",
+          "src": "Inquirer.net",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "date": "2026-12-05T20:22:40.000Z",
+          "src": "TechCrunch AI",
+          "via": "rss",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "MIOU: Trojanized MCP Servers That Run Before Approval Prompts - Cloud Security Alliance (CSA)",
+          "summary": "MIOU: Trojanized MCP Servers That Run Before Approval Prompts Cloud Security Alliance (CSA)",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWdPa0xpNHFoMmF5MVlFVkZFSXF6b1Z2dllzbjJSV2FfY0FjekhJNEV0TUpJejB3Z2M2TG5CSnFOZS1RWV9SM1BCY1ZLZUtwam1ZMmlYdkJRWUhxQlVMU2FKV25acUYxeDEyb19NREVQWmlYUHdRNGZHRmtJaU1jN0RvSkFKWmFMSTJMT1Ewa0k4SDhBV1BkcjIzWjFzalV5VVNNQXk3UTI3UTZMSVE?oc=5",
+          "date": "2026-12-05T20:15:38.000Z",
+          "src": "Cloud Security Alliance (CSA)",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
+          "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+          "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to…",
+          "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+          "date": "2026-12-05T20:04:56.000Z",
+          "src": "The Decoder",
+          "via": "rss",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
           "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half th…",
           "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
@@ -46749,6 +47163,15 @@
           "src": "The Verge AI",
           "via": "rss",
           "firstSeen": "2026-12-05T20:02:43.635Z"
+        },
+        {
+          "title": "KI lernt Autoblech falten: Wie Mistral das Prinzip der Sprachmodelle in die Fahrzeugentwicklung bringt",
+          "summary": "Bevor ein neues Auto erstmals gegen eine Mauer rollt, durchläuft es auf Großrechnern bereits Tausende Unfälle. Doch die digitale Fehlersuche wird zum Nadelöhr, weil schon ein einziger Durchlauf Hunderte Prozessoren stund…",
+          "link": "https://t3n.de/news/mistral-crashtral-ki-crashtest-simulation-1777141/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "date": "2026-12-05T19:33:16.000Z",
+          "src": "t3n",
+          "via": "rss",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "America’s surveillance system is bad — and it’s about to get much worse - The Hill",
@@ -46774,15 +47197,6 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
           "date": "2026-12-05T18:45:00.000Z",
           "src": "The Guardian",
-          "via": "googlenews",
-          "firstSeen": "2026-12-05T20:02:43.635Z"
-        },
-        {
-          "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-          "summary": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-          "date": "2026-12-05T17:53:31.000Z",
-          "src": "Reuters",
           "via": "googlenews",
           "firstSeen": "2026-12-05T20:02:43.635Z"
         },
@@ -46902,15 +47316,6 @@
           "src": "24/7 Wall St.",
           "via": "googlenews",
           "firstSeen": "2026-12-05T20:02:43.635Z"
-        },
-        {
-          "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
-          "summary": "My open letter to Congress about AI | Bill Gates Gates Notes",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmJIWHdlMnI2Q29VT2paLW83NC1fWVdSeHhwQlp2MWltcnM1YWZ3U3NqUTJvSjlmTlY5QWRMTXN4SGxqOS1OVi1RVU8yd3pLbWVqLXZKMHJPVURrZWx6dUJzc0EyQmk5TjQxNEJyeGQ3MWt0SkJfZnRKaHp0a0tuS0lOaFVxTzJF?oc=5",
-          "date": "2026-12-05T15:11:31.000Z",
-          "src": "Gates Notes",
-          "via": "googlenews",
-          "firstSeen": "2026-12-04T20:29:13.048Z"
         },
         {
           "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -47543,6 +47948,15 @@
           "firstSeen": "2026-12-05T02:47:37.144Z"
         },
         {
+          "title": "Few clients report cost savings from law firms' AI use - Reuters",
+          "summary": "Few clients report cost savings from law firms' AI use Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+          "date": "2026-12-04T20:30:10.000Z",
+          "src": "Reuters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips - Reuters",
           "summary": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips Reuters",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZE92NkhuNmtEY0Ryc0Rjd1lXbmhvTlpGRXRfdmEyWXhPaGVJcWJZUUZtY3JKTTNmcG9jbzNfSG5VcWQ4eXlNR2FwelJjLVR1OVI4SzRhMjZYWHVGTk9MOHdCOFdDY2Z2WXloeUc0YUhWdmNlbVRLam1hSnlldVZ1QmNtSTNpaTl5YkdVSks5S0pBS2UzVHJUTlR2clZlaGVrWklWVFpjc050UWVleGljNXZ3?oc=5",
@@ -47559,6 +47973,15 @@
           "src": "Security Today",
           "via": "googlenews",
           "firstSeen": "2026-12-04T20:29:13.048Z"
+        },
+        {
+          "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+          "summary": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+          "date": "2026-12-04T20:11:00.000Z",
+          "src": "Reuters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-05T20:02:43.635Z"
         },
         {
           "title": "NY RAISE Act Takes Effect Jan. 1: Who It Covers - Best Lawyers",
@@ -47811,6 +48234,15 @@
           "src": "Sebastian Barros Newsletter",
           "via": "googlenews",
           "firstSeen": "2026-12-04T20:29:13.048Z"
+        },
+        {
+          "title": "Chips and AI: EU Backs Eight Projects with Eight Companies - Brief IA",
+          "summary": "Chips and AI: EU Backs Eight Projects with Eight Companies Brief IA",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUllqS2E3cXc1TS1vd1NlXzdzZW9WUVo3OElBaWZwd3ZqUTRxMC1ZYmgzS20xUExJa2k4bnNnYTBDUkNBU2tCcEFFbGxFX29RZmkxOFdwR0VlSkVNMkd0VkpUSjRGYV8wVW1rSjBESGFFQzd2UkRPcER6TGJSTDh6dG9oYW5MUkdwNXRoa2dabmp5RW0zaFE?oc=5",
+          "date": "2026-12-04T18:08:55.000Z",
+          "src": "Brief IA",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "How Perplexity Fought Off An AI Agent Attack With A Defensive Swarm - Forbes",
@@ -48893,15 +49325,6 @@
           "firstSeen": "2026-12-04T09:31:53.917Z"
         },
         {
-          "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters",
-          "summary": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
-          "date": "2026-12-04T07:08:45.000Z",
-          "src": "Reuters",
-          "via": "googlenews",
-          "firstSeen": "2026-12-04T09:31:53.917Z"
-        },
-        {
           "title": "Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck",
           "summary": "Nvidia-Chef Jensen Huang bekommt im US-Senat überaus kritische Fragen gestellt – und macht dabei keine gute Figur. Selbst US-Präsident Donald Trump rückt nun etwas von ihm ab.weiterlesen auf t3n.de",
           "link": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -48988,6 +49411,15 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUI0M0NwMEM0VHZPUVZseU1vX1paaUZ3cUgzdC1yeHlpeV9QbkdhVkJ5Y0lOLWFOYW8wMWlsck5pb0pZOWJpLURYY3pYQWwwN2M3QTlqcjVGQmZTNjIxaVU4NVU4WXJGWTZxZnNrYk5xaUZXOUcyX2pTbnlUWUhHWjNOVk5XZ1gzM3FVOFk4dEVUUWJOMXAyZE5jbWE1UTFSRFM0T3l4VGlkMFQ1UFo5cm44X0w?oc=5",
           "date": "2026-12-04T05:52:00.000Z",
           "src": "heise online",
+          "via": "googlenews",
+          "firstSeen": "2026-12-04T09:31:53.917Z"
+        },
+        {
+          "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters",
+          "summary": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
+          "date": "2026-12-04T05:39:00.000Z",
+          "src": "Reuters",
           "via": "googlenews",
           "firstSeen": "2026-12-04T09:31:53.917Z"
         },
@@ -49107,6 +49539,15 @@
           "src": "CNBC",
           "via": "googlenews",
           "firstSeen": "2026-12-04T09:31:53.917Z"
+        },
+        {
+          "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+          "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+          "date": "2026-12-04T03:33:04.000Z",
+          "src": "Reuters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-05T11:37:32.895Z"
         },
         {
           "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
@@ -50612,6 +51053,15 @@
           "firstSeen": "2026-12-03T17:04:47.418Z"
         },
         {
+          "title": "Port ohne Lizenz: Wie Modder GTA 6 von der Xbox auf den PC holen wollen - heise online",
+          "summary": "Port ohne Lizenz: Wie Modder GTA 6 von der Xbox auf den PC holen wollen heise online",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXhlRU1QRXhGSEpRLWlsejJXUGlxSmIydWlPQi13ZGIxck53U1VYbzB1TjNHMENQNkJ0QVV2d3RHei1QRmc5N1JBUTZpeWpRVjB3M2E1dEtqUV9aMUk4YWkyeGpRNXBweURxOGFvRnFUUFZWOWRJUnRmUWRuWWQ4OU4wMEkzOHVQczhNeE1DUlVHTDlEaG5PbXdFVW00YmRFRjd0VjhTMXZjcDViSHlXVDRiWE5EMTVl?oc=5",
+          "date": "2026-12-03T10:44:00.000Z",
+          "src": "heise online",
+          "via": "googlenews",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
+        },
+        {
           "title": "AI agent that failed to breach Perplexity compromised two other companies - Help Net Security",
           "summary": "AI agent that failed to breach Perplexity compromised two other companies Help Net Security",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVpNlpmcm5XU0l6aDFQdVJYdlUwckhzSWJiZ0ZhN1RkRTRnOTd3TDVUbjVRWmZrMU1lbE1XRWNlYnIyN25XNjJ1SUpWd2tmWTQtNXVrZGRTSXNHRlVldldSZjlZWk9ubGhxczBRTENQTmNZT3IyV3dTa0hLSVhpR0FtbWVoX0xD?oc=5",
@@ -50907,15 +51357,6 @@
           "src": "Broadband Breakfast",
           "via": "googlenews",
           "firstSeen": "2026-12-03T17:04:47.418Z"
-        },
-        {
-          "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-          "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-          "date": "2026-12-03T07:36:00.000Z",
-          "src": "Reuters",
-          "via": "googlenews",
-          "firstSeen": "2026-12-05T11:37:32.895Z"
         },
         {
           "title": "Nvidia-Affäre: Chefjurist widerspricht Firmenchef Huang",
@@ -58838,15 +59279,6 @@
           "firstSeen": "2026-11-27T18:44:36.114Z"
         },
         {
-          "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining - The Register",
-          "summary": "Europe's AI sovereignty push: Lots of cloud, not much silver lining The Register",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWtnSGRuVnZnSjVMc2dHVUI3VE8wM2c4N2RzdzFMcFpyLVlLTk1Cd00xMTNTb1FoaXl6VTY4S1FUVXM4eDZZYnhJSFRyLTVmaVJBdGpTLUFQakUwTS15RV9takJtaHFseUtCLUFYSEo1bGtCY3FwZGZwOEpXUHhvWGhkbURLQkp1UXhxZnhDQkE5S21kbUR1cU04TWRLZW9uaHJXbWhfd1VrQ2JBV0RWbkxQQmVXUmJxZUt1dXlB?oc=5",
-          "date": "2026-11-27T11:32:00.000Z",
-          "src": "The Register",
-          "via": "googlenews",
-          "firstSeen": "2026-11-27T18:44:36.114Z"
-        },
-        {
           "title": "Bewusstseins-Debatte über Anthropics KI: Warum dieser Philosoph einem Trugschluss aufsitzt",
           "summary": "Es ist eigentlich ein Drahtseilakt, den Anthropic vollführt: Das KI-Unternehmen warnt Investoren vor Sprachmodellen mit Bewusstsein, treibt diese Entwicklung abweiterlesen auf t3n.de",
           "link": "https://t3n.de/news/bewusstseins-debatte-ueber-anthropics-ki-warum-dieser-philosoph-einem-trugschluss-aufsitzt-1775582/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -59178,6 +59610,15 @@
           "src": "Dealroom",
           "via": "googlenews",
           "firstSeen": "2026-11-29T23:47:20.775Z"
+        },
+        {
+          "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining - The Register",
+          "summary": "Europe's AI sovereignty push: Lots of cloud, not much silver lining The Register",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWtnSGRuVnZnSjVMc2dHVUI3VE8wM2c4N2RzdzFMcFpyLVlLTk1Cd00xMTNTb1FoaXl6VTY4S1FUVXM4eDZZYnhJSFRyLTVmaVJBdGpTLUFQakUwTS15RV9takJtaHFseUtCLUFYSEo1bGtCY3FwZGZwOEpXUHhvWGhkbURLQkp1UXhxZnhDQkE5S21kbUR1cU04TWRLZW9uaHJXbWhfd1VrQ2JBV0RWbkxQQmVXUmJxZUt1dXlB?oc=5",
+          "date": "2026-11-27T08:00:00.000Z",
+          "src": "The Register",
+          "via": "googlenews",
+          "firstSeen": "2026-11-27T18:44:36.114Z"
         },
         {
           "title": "Sycophancy: Warum schmeichelnde Chatbots ein Problem sind - heise online",
@@ -68027,141 +68468,6 @@
           "firstSeen": "2026-11-22T19:12:33.891Z"
         },
         {
-          "title": "Google employees protest AI in schools policy - NPR",
-          "summary": "Google employees protest AI in schools policy NPR",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGtQWTJuRnF5bjhxcVFiQzJVaE9fSGtFTktHYzVDOTQ4Rkljem5XYklPdlR6cHdOeXMxd1BPNUhBXzlrWm1BcFBJdVFiMl9vYkRIVTNlTjVnTWhQOUwwTWI0X2pUSVRxenpYZUhkV1dobVhwRHJLVGFtVUdISURFNTNycFd0MmZnZllWcXZQNlpQeGlv?oc=5",
-          "date": "2026-11-21T22:01:40.000Z",
-          "src": "NPR",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "Sovereign AI factory in Germany wins startups with no lock-in - SiliconANGLE",
-          "summary": "Sovereign AI factory in Germany wins startups with no lock-in SiliconANGLE",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1FDOUxrN005cXhyWUlIdmxfZk91ZjRPQ3QzQ2hGQ3JKUktmTnRwVmFESVlVLWdDb1QtQ2JvdFJxTFlvWXJpSE9ZQXJOaFNvVGl1bU13Z05keWZIbnhqVWJuRXpLU3E0Wi1Oc3J1Qlo0RGo1MjFORXFfVDBIMVlmMVFUNkdiOUFqQjF2NDZWSmM5dlpJbFFIQkdocWlpX1d3?oc=5",
-          "date": "2026-11-21T21:48:00.000Z",
-          "src": "SiliconANGLE",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-          "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-          "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-          "date": "2026-11-21T21:37:10.000Z",
-          "src": "TechCrunch AI",
-          "via": "rss",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "A tale of two Nvidias",
-          "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-          "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-          "date": "2026-11-21T21:07:42.000Z",
-          "src": "TechCrunch AI",
-          "via": "rss",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "KI-Förderung: Lauterbach fordert mehr Geld für Deutschland - ad-hoc-news.de",
-          "summary": "KI-Förderung: Lauterbach fordert mehr Geld für Deutschland ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmtWaHh3R3pwbDU0b2pKMVNwSmxTbk0yWkpJT2JoeWNaa2Zmc2JIV1ZfTVU5VkpwQUFwS3RhSl9tQWhQalg3SVA3Q2VsVk9MRUJ4V3puRUp6ZGF3NDRrcmJXbVNQaHpfYjdCOHJWR0FNUGVSc1lvMlNQVFdmUzNLNmozMEhJdEpaVjFObUgzTmFsME5rMUtuTUd2NlVNS3dKeE40Y1RR?oc=5",
-          "date": "2026-11-21T20:46:18.000Z",
-          "src": "ad-hoc-news.de",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "The UN fails to agree on rules regulating ‘killer robots’",
-          "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings a…",
-          "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-          "date": "2026-11-21T20:03:37.000Z",
-          "src": "The Verge AI",
-          "via": "rss",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "London protest calls for stricter AI regulation amid growing safety concerns - Anadolu Ajansı",
-          "summary": "London protest calls for stricter AI regulation amid growing safety concerns Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXJGWmlxTm5pOVR0NnJ6QkRqWFdabTR5N2dWQWhMNUFSdEJrOWtPMWtDLWs1bS1LcWNFQVQ5ems5cm5lXzc3RHRua21HZHFQd095LUpvYlQ0U0IxTzNvZ29WMzVoemt0OVNGYUFHSDZwZ2ZOX21WNXoyQl9ReGJHakJZV2VUOWtKRjUtX0d2TERCTktVaElCemVKVVRlc0JkUkhET3U4WTItV1lJQVp6U1hB?oc=5",
-          "date": "2026-11-21T20:00:18.000Z",
-          "src": "Anadolu Ajansı",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "Etsy faces backlash over including AI model training in new policy update - CBC",
-          "summary": "Etsy faces backlash over including AI model training in new policy update CBC",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0RFdlkwMTVtaVJvQ1J2bzBIOUtEWWFYZWsxbnkxaThuM2VKc0Nxd0p4VzA0bHEwZ0QydVF6S2FHaWtKRno1aEYtYXlSdkptWWpZTFU5VmxDVDdRQXhGYkEwQ3RZbTc5SEkwMGNYcFNjLW9lN1M4aURUSWVLZmxzNTJkdVVFS1NNSmUxZm51SVNlUW8?oc=5",
-          "date": "2026-11-21T19:43:13.000Z",
-          "src": "CBC",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "How to Build a Golden Dataset for AI Agent Evaluation From Your Logs - Startup Fortune",
-          "summary": "How to Build a Golden Dataset for AI Agent Evaluation From Your Logs Startup Fortune",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUEg2dnRtcUszcmZiVWc0RXZZb1VlcGtzODNoRVM2VW0yVnV5M0FoclBFWHB0aVVfZHc4YkFEcVBjMnJJQXkyTmVFdWxXaW9teFFtQUdVTWdvX0pjd2czVTI3SXRIZnZSMjEzbjlNeGJSd2hZdU5ESlY0d1hLWkVKRWlTNjhjY2YtbUxzb2RxVWlpSGZvZmJTQ21LMFc?oc=5",
-          "date": "2026-11-21T19:26:58.000Z",
-          "src": "Startup Fortune",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "Microshifting im Homeoffice: Mit diesen 2 Regeln wird der Arbeitstrend auch für Arbeitgeber zum Gewinn",
-          "summary": "Microshifting setzt sich seit einiger Zeit als Arbeitstrend bei Angestellten durch, die im Homeoffice arbeiten können. Dadurch können sie sich ihre Arbeitszeit flexibler einteilen. Wie das funktioniert und welche Nachtei…",
-          "link": "https://t3n.de/news/microshifting-homeoffice-regeln-arbeitgeber-1772835/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "date": "2026-11-21T19:15:00.000Z",
-          "src": "t3n",
-          "via": "rss",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "GEO oder SEO? Was Daten von 1.200 B2B-Unternehmen über den wahren Wert von KI-Traffic verraten",
-          "summary": "Eine neue Studie zeigt: KI-Assistenten wie ChatGPT bringen zwar mehr Besucher als je zuvor – doch Google schickt immer noch 50-mal so viele. Wer sein Budget jetweiterlesen auf t3n.de",
-          "link": "https://t3n.de/news/geo-seo-ki-traffic-studie-b2b-1773367/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "date": "2026-11-21T18:40:00.000Z",
-          "src": "t3n",
-          "via": "rss",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "Inference now drives two-thirds of AI workloads, changing where chips get deployed - SiliconANGLE",
-          "summary": "Inference now drives two-thirds of AI workloads, changing where chips get deployed SiliconANGLE",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWkVRcWdCQzBDME0wd2RVQkxwQzdUa2M5LWVSd0pZYnVqTmlXWU9zUDRSb1NURi1rQ1puWjNVZmRpaUxfbnh4MGhnUVdkZy1nNjBOaFJTWEdvbUE5Vk1KVVdVQjhiOWRFS2RvYUtkWlFUaUxNYWpyVnBCNnh5ZzVvbHlxVFlwckZFNHJNdGIwYXk1ZV9SeTNhTVJGaFFQMmp0WGc?oc=5",
-          "date": "2026-11-21T18:28:00.000Z",
-          "src": "SiliconANGLE",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "Bessent says no further restrictions are needed for Nvidia chip exports to China - PBS",
-          "summary": "Bessent says no further restrictions are needed for Nvidia chip exports to China PBS",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGhFLVdNQVNlbl9tSXFrRmI4LS1VQmhxamhUS0F0WjhFMmoydGtBbG5Lc1AzbklUekQ0NDdvWDM0Q2Nfd2dOUTZEdE9MVnZCUVJtc1p3M0R4M2VjVS1zNUdXWWF1R2ZnNmpQU2lJSXNQQlM5WUk3cF92bDB3c3F5N3d6ZEEySktWeVRmSkE4SXR3R3JUaXhObmhjdmgzSEgxNTV6d3N0M2k5UU9uSDBsRXZiNzIxRWJsQmfSAb8BQVVfeXFMUElMcEVVRXcweUZhTloxWGJFdlN0UWx2ZDBBSm5DRzhiejNJZlgtWWV2eUpiQ0diajZlZ3BrbmZEMTJRZnU2eVBJWkwxdGNzTkprSElzTk05VXhKREVDcnYwN0t4aXl2V2VFbHZ4SWNuWEVvUXA5bEE1dm94UWU3aTBQT0phSEEydHdEMWYzSkNvbWtlbHVlajJRblRfUUc3eFBXTFZmd2VYQWh2RjMwZzM3N2ZYQ0l3OWhqS29mQm8?oc=5",
-          "date": "2026-11-21T16:28:20.000Z",
-          "src": "PBS",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "China's access to American AI chips - CBS News",
-          "summary": "China's access to American AI chips CBS News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jaTJKX1RmZ1EtcWxXdDJ1LUhTUng1ano1LUZwd3pOUGtpSHhBRWdUd2hfRWp3UVBvM1dyN0xQY01LWm5aeXd5aVM0SFVHQzdiNGgyWFJPZ2FLVVd3M2V0TzgxOC1NWWtQOU02TTVrRGhjSEh2YlRlR29ZRVlVdw?oc=5",
-          "date": "2026-11-21T12:13:00.000Z",
-          "src": "CBS News",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
-          "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day - SecurityWeek",
-          "summary": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day SecurityWeek",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0RzYnRJVzA5MjhlSWJfODFMNDRMdDl3Zk81UkxlbklPbE8tQ2xMYWdzSElBdlF6eTJaeWRSdm9aa3JkYU5xbUZIUjUtc3VxZzlYUXhCOWplcHBDb1AzcEMzWXd1eTdndHdIVWlrUnVSMExWQnZaakd4Y3JYRkFZeE9POGNKTE5tRlhwTTJnWUs4QVBjM1l6OFpaYmVqNVZWa0ZIUU5R?oc=5",
-          "date": "2026-11-21T12:08:50.000Z",
-          "src": "SecurityWeek",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
           "title": "Rockstar Games: GTA 6 verkauft 32,5 Millionen Stück und bricht alle Rekorde - Golem",
           "summary": "Rockstar Games: GTA 6 verkauft 32,5 Millionen Stück und bricht alle Rekorde Golem",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc19LTHVLQlFHWFpZMVVxakVUaUFIUGdFSU5GazdMUGpLc0ZFQlpRR1hGSWxXbEd5TFhZaDZFQmZVakNGRmcxZ1hVYzdidUd3LVBwRmxoSVNOS0I5Nml6aFA0RHJocXltaEhjajNIR1hnb0EzVjg1MW5RaHJXcmkwMUxrRnJtR1VZaWF0XzRxRDRGRldOOWxVcTVDRnI1bGl4TEhxNE1yYzVVbkxhdmdIWDQzNGtoNUl0TEE?oc=5",
@@ -68657,15 +68963,6 @@
           "firstSeen": "2026-11-22T10:52:29.627Z"
         },
         {
-          "title": "French frugal AI infrastructure startup MountAIn raises €7.3 million to bring advanced AI to sub-€9 chips - EU-Startups",
-          "summary": "French frugal AI infrastructure startup MountAIn raises €7.3 million to bring advanced AI to sub-€9 chips EU-Startups",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlQxZGNLVkx4b0IwcjRQUEpJNmpMNVQ3ckZBcms0cy1NbkJCRHZUaDhSLTdvWEp3SDlhckZyNzNSVEotanprdmJtcWdUVGRzWUd3eExLLU9FTmRLWUwwTDZmNW1QaXV2VWQ4UV9HeXFPTW1jVGxpX20tVEw5Z3ZPMXJFMlFHdDB5RFdHdDMtTW5UOTkzZG43bktWUTNmNzF4Ym1xeDJlblZzblh3bFJuaHNiV25COGV2andreUtTUkgxVDVXZVB3eUljbVN4VnM3RlRYUTg2clU1UQ?oc=5",
-          "date": "2026-11-18T08:23:07.000Z",
-          "src": "EU-Startups",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
-        },
-        {
           "title": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight - California State Portal | CA.gov",
           "summary": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight California State Portal | CA.gov",
           "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSTExb21JRlBpZTFvNUlRZFhncGQzNzdSYUR5WWdpSmFzbTlYMnp3M25qVGhjUk1nTXJJdThUMmVpMmpLVWdmZ296R2xxckVlYTJoRjY5ZHBRUXNybGxaN2xTWVA4X2FIZGh4cTB6NTlieHBMb3gwbGh6b2xLbHRmamJZcnlDZmxsRGgtcDB0dzJpRGRYdXVRVGhnSzN5Rlg1TU5FRjJFbTJtbTZMTFlpSXE5MjVOSkJhSXE3MHVaOTFtMFV1ZVNaT2hHSjg1ZlIzbF9hbDNlYkpFSDZVOTdnY0pVeXF1OTdRWFItdGdSTUJKTTVudjVRcGtCakxraFJxbWFWRGlqZi0tbjg4TnZmU0EzX0pZQTc1?oc=5",
@@ -68799,15 +69096,6 @@
           "src": "Google Cloud",
           "via": "googlenews",
           "firstSeen": "2026-12-03T17:04:47.418Z"
-        },
-        {
-          "title": "GDC 2027 - Golem.de",
-          "summary": "GDC 2027 Golem.de",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaS3BRWFVrdkVVLWFHVFVtbm83c0ZBX2JIU1ByRG43dEZ5V25MTHVyYUR1R1FXZl91ZHozQ2liZ3hndmQzZWx4WGdUQUVTQzY4?oc=5",
-          "date": "2026-11-16T10:52:01.000Z",
-          "src": "Golem.de",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
         },
         {
           "title": "Uber’s Legal AI Agent Cuts Contract Review Time by 20% with Rules and RAG - infoq.com",
@@ -69267,15 +69555,6 @@
           "src": "Via TT",
           "via": "googlenews",
           "firstSeen": "2026-11-26T23:32:37.624Z"
-        },
-        {
-          "title": "NVIDIA Cloud Partners Scale Across Europe — Sovereign, Open and Built for Safe AI Agents - NVIDIA Blog",
-          "summary": "NVIDIA Cloud Partners Scale Across Europe — Sovereign, Open and Built for Safe AI Agents NVIDIA Blog",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMzc3ZkVrM1VNUndSTEE5NGl6UmRQVGdzUS1yck5nT094Y2ktNW5IZ2J1TjI3S3J6dFNqOXRacUxwR29TY19CeHpmaUFaX1RPaTNVQ0RRY3FoVjFKYVhVbWJ2Smd0TnozRWcyV2hqelBmdFRqeVFYbDBUWGNIcTMyTTQ0TEtvMnJZ?oc=5",
-          "date": "2026-10-21T07:00:00.000Z",
-          "src": "NVIDIA Blog",
-          "via": "googlenews",
-          "firstSeen": "2026-11-22T01:01:03.329Z"
         },
         {
           "title": "The EU is facing Big Tech pressure to revamp its AI law - POLITICO.eu",
@@ -76338,6 +76617,15 @@
           "src": "Anthropic Frontier Red Team",
           "via": "rss",
           "firstSeen": "2026-11-26T01:40:36.690Z"
+        },
+        {
+          "title": "Bringing foundational models to the front lines of TB screening",
+          "summary": "Generative AI",
+          "link": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+          "date": "2026-10-23T18:51:33.000Z",
+          "src": "Google Research",
+          "via": "rss",
+          "firstSeen": "2026-12-06T02:09:01.480Z"
         },
         {
           "title": "An alignment assessment of the UK AISI cybertesting incident",
