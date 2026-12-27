@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-26T21:30:39.734Z",
+  "generatedAt": "2026-12-27T04:52:50.919Z",
   "categories": [
     {
       "id": "ai",
       "label": "What's new in AI 🤖",
       "items": [
+        {
+          "title": "OpenAI reportedly tests new Sol model with selected partners",
+          "summary": "Leak reports say OpenAI is testing a new Sol model, haylo-alpha and hanova-alpha, with partners, as some users report GPT-6.2 Sol routing.",
+          "link": "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+          "date": "2026-12-27T00:14:16.000Z",
+          "src": "Testing Catalog"
+        },
+        {
+          "title": "Google prepares new Gemini 4 Neon models and Hydrogen Fast",
+          "summary": "Testers say Gemini 4 Neon is routing to a newer Neon model in Antigravity, as Cobalt snapshots and a Hydrogen Fast quota ID surface.",
+          "link": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+          "date": "2026-12-27T00:04:24.000Z",
+          "src": "Testing Catalog"
+        },
         {
           "title": "DeepSeek Harness 0.4.0-rc.1: rc.2 Monday, Then a New Model? - OrcaRouter",
           "summary": "DeepSeek Harness 0.4.0-rc.1: rc.2 Monday, Then a New Model? OrcaRouter",
@@ -39,6 +53,13 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5",
           "date": "2026-12-25T21:58:00.000Z",
           "src": "CEO Economy"
+        },
+        {
+          "title": "Grok 3.6T Training: What Musk’s 20-Day Claim Means - Tesla North",
+          "summary": "Grok 3.6T Training: What Musk’s 20-Day Claim Means Tesla North",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HdWlPN2MwZU4tWFZQLXNQT2dWZm1MMlF3MzlUaVNlZF9tYmZIUzFwWkZPMHdQRlY5QzkzNHlBSHczRm54a2tRZmd6dHJLY3U4ZnJia19pcXhjbGtHNF84cThHOWU2LTBmcHd0cG1oSWVWRklGdHRQMUVaRXRmdw?oc=5",
+          "date": "2026-12-25T19:43:00.000Z",
+          "src": "Tesla North"
         },
         {
           "title": "Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative",
@@ -4072,6 +4093,20 @@
       "label": "Competitors 👀",
       "items": [
         {
+          "title": "Law firms embrace AI-powered shared workspaces for client collaboration - ETLegalWorld",
+          "summary": "Law firms embrace AI-powered shared workspaces for client collaboration ETLegalWorld",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaHJIS293eVhGbDdKUVBhd0hsd19ZdElfZWZQdFJMdmpHUUVFM0FNOElrdzdSaHFSMEt6cFVSU1huUkZVUjAtSk1tTVhseXN3QlpON05OV3ZaazBsVlhfRTZDazNCYkZfTF9keldIM2hjSFhiU3ZadXRodHF2U3d6SndpeGtFYTFQckptcEZXUHRVR19MUlpROWdvbWtXVkg3TFdkQ1JBXy10Rmw2R0hDLXVTR0EzclFCTHd0dm53Y0RhZXNpNjdHeEEzb3Y1ME1SNkEtZW1rZ1M3UW_SAeABQVVfeXFMT1JTUTZwczZ0Ym13Zk5QOUdPT3pQdUZXNjZQSmg5SmpmOGMtQkZJcmdIUm83LU1hZDJHZ0JvQlpURU9xZ3ZwSE94YzdYRWZrZjM1NnZMVlhtQV9hbU9tNjd2QzEwYUdBcHJTWDluaVotY1hSNlZfS1RHSENhX0VTaml1anpXLWNNakwwVkxZS0l6ajdwNW9TMlpOM1hTVEJIaDVGSURIbFdFUHR0d29ZclRFYXNCR0xVWFhQRzlmV3Z4UmRsT0RKTUw3ZmJJWXRvZXZfTDZKUk5OVTRKUXQzZ3A?oc=5",
+          "date": "2026-12-27T03:39:22.000Z",
+          "src": "ETLegalWorld"
+        },
+        {
+          "title": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? - DANAMIC",
+          "summary": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? DANAMIC",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3g3TENkcVlhSGEtMkdPUWsyRldHUkdaMS1jV25mWlNNUEFhd2t1bGpBRklnMmt2MU0xNXhqeXYyZHNtelJSSHhMajRNQXdqYlNITzQxc1ZtTTdRMXhKRml0b29uNWtiSFBPbElrZlE5NTVQSnE4VTVmUHhjbWpiUWtoZERabjRrQ1NtdlBqdGxCZU9EWl95M25BWQ?oc=5",
+          "date": "2026-12-27T00:01:10.000Z",
+          "src": "DANAMIC"
+        },
+        {
           "title": "Dec 23, 2026",
           "summary": "",
           "link": "https://docs.lovable.dev/changelog#dec-23-2026",
@@ -5542,6 +5577,13 @@
           "src": "SiliconANGLE"
         },
         {
+          "title": "Cohere Launches North 2 With Redesigned Agent Harness and Memory - Unite.AI",
+          "summary": "Cohere Launches North 2 With Redesigned Agent Harness and Memory Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEo0bHZyLTgySDBDRUJldjJOYm95VG5jZ3dYT1B2bXlEMk9wV0toVzYyVUtXSks1TjVvVDdEOG5hdl9qeDN6VXVzQmNablZrZ1hkeHI1U2k1azlFWm0yYjVOdkl0bHRNaE1wMGRJVGpXVV9laGdsOTdILVpRQmh2S2dMN2I1RXhWdmlocmEyOA?oc=5",
+          "date": "2026-10-05T07:00:00.000Z",
+          "src": "Unite.AI"
+        },
+        {
           "title": "October 1, 2026",
           "summary": "Glean release notes for admins and end users",
           "link": "https://docs.glean.com/release-notes/releases/2026-10-01-october-release",
@@ -5696,11 +5738,11 @@
           "src": "PYMNTS.com"
         },
         {
-          "title": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says - Bloomberg.com",
-          "summary": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says Bloomberg.com",
+          "title": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says - Bloomberg",
+          "summary": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says Bloomberg",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUpHQV8zVUtYVHJLZzBjc1JhOXREOUpyVWJiam82MHZfU2VxRUtJMjc4X2tlS0hzQ1VwMzl5MjIwR3N6RFlFTGQzOHNyem05NU9aUC1NYkdSX2tSUG5SeXRIQ0lpV0lSa1E2NGxqR2w2ZHg3SUdNajI3TFdRMTR4SnBGWkEzd1FhblpOaTZjOHpvNFhCQWNzVGVJTUo3NG9Oc3c3WlhPeUFsY2N5OE1GZVJn?oc=5",
           "date": "2026-09-11T07:00:00.000Z",
-          "src": "Bloomberg.com"
+          "src": "Bloomberg"
         },
         {
           "title": "Harvey hits $15.5B valuation, months after reaching $11B - TechCrunch",
@@ -5717,11 +5759,11 @@
           "src": "Reuters"
         },
         {
-          "title": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round - Bloomberg",
-          "summary": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round Bloomberg",
+          "title": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round - Bloomberg.com",
+          "summary": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWExU3E3aE81dGxIOGh3al9sbjBGOVlLU3h6UXUyOHlHM09USVJWMEtwYl9abDV6akxKNVBqdndKY1UyUTJsVjNKSWFQQXBnNWhteWRmSzJtYWl1eldCR2xWYWxEU19wYWluZ0dBWGZMTG05Wnh6MV9INHdBNUVaMW5xMnluYUROMkU1NTktbC1teXdVeEN6ZUxoQjAwM1p2V2pDTnJFNFJjYW15c1JRa29ManF3ZDlIcTFLWXR3?oc=5",
           "date": "2026-09-09T07:00:00.000Z",
-          "src": "Bloomberg"
+          "src": "Bloomberg.com"
         },
         {
           "title": "Harvey Raises $550M at a $15.5B Valuation to Help Legal Teams Own Their Intelligence - Harvey",
@@ -6634,11 +6676,11 @@
           "src": "Tech.eu"
         },
         {
-          "title": "Dust raises $40M to make AI multiplayer inside the enterprise - GlobeNewswire",
-          "summary": "Dust raises $40M to make AI multiplayer inside the enterprise GlobeNewswire",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQVUtSXpRbVNZOGZaYnpLbXZUUjF6ZldnMmp6bFE3ck1COEVzRy1xT1E4cUdUdGVDUXVJMDdURWRlWTJwM0lYbUJvUXA2bnktSmM0eXoyVXlnYlJuNzhkT0dzVGVtT1dYNGVDejVCV3BiaUdNODU1cUpqRnhRNnQtZGF0SkZmZUtJSVM1WmpXTHBIa2FnTG4ydDV5ZDBoZlh1QzJDcUJmT3FOLXJQNWZhemtmQk5LUmRIaWtWZG4zTHpLbHg4dVRYRlNhSXg?oc=5",
+          "title": "Dust raises $40M to make AI multiplayer inside the enterprise - Yahoo Finance",
+          "summary": "Dust raises $40M to make AI multiplayer inside the enterprise Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0VwODd4MHRRb1Z6NDd3S1d1U1RxUGctVGNVdTBGamkxakJ2SnZGeWM4cUEtSXMwVGVDaG5XS2NSa3VVODIzaFctSmRVYllWZDA5eU5QSVE3RVJKQjRldVA4cUJpRG1HZzlVNEd6V3A1UUkySWxxeWtxU0Z0SkZJUFd1Y2ZOZHQtMTFEZWJDbTh2by00TldaOFFISW1GWUVW?oc=5",
           "date": "2026-05-18T07:00:00.000Z",
-          "src": "GlobeNewswire"
+          "src": "Yahoo Finance"
         },
         {
           "title": "Why Dust Believes Agentic AI Has To Be A Team Sport - Forbes",
@@ -6984,13 +7026,6 @@
           "src": "saastr.com"
         },
         {
-          "title": "Kore.ai — Funding, Revenue & Investors (2026) - Inc42",
-          "summary": "Kore.ai — Funding, Revenue & Investors (2026) Inc42",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YWjcyR3JzV2xkTWRUaFZQRWJ2TFNuZXZTUWdEYWluOXdiUzY5aDZqUGpzVkxrbzFsTnBSbEU4SDcycUV6WEU2Y2xB?oc=5",
-          "date": "2026-02-01T06:03:23.000Z",
-          "src": "Inc42"
-        },
-        {
           "title": "Microsoft's Maia AI chip ambitions might include an exclusive SK Hynix HBM3e memory deal - TechSpot",
           "summary": "Microsoft's Maia AI chip ambitions might include an exclusive SK Hynix HBM3e memory deal TechSpot",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTGdzQm9mXzRaMG12SlZBb1Z2ZGlKREY2WUk0TGlZcGVqUUE3OXJzcUw1bHBIMWtRWjFrUk5IX0Vqa3l2c3M4VWNXemF0dFdMNUhlcF9BMVJqdlRQTlRYRlpqa1ZvejQwUFBvLWNRNEpXRHY4b2lRUWlNM2UwaVRaTkRTSlZ1WXlIYmtCejFveGd2aG10TzZtXzhtamR0QXc?oc=5",
@@ -7052,6 +7087,13 @@
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmF1M3d1RFRJNlk5ZDJ4RW93Y0VDNldLSFNFM1FRUnA0blFSMVdFS2U5WUo4WDd3WE1JWXdpUlFWRHU4dGYyc0tjdUtzZWNIUTh2TE9BbFBfTTlEVkpzVzNULWRiU3pDY0JtR1A0T1pMamhmZWo3UGVWZGQyTkRNWHAxVlktUlV4Y1dVXzVPbmVkYXc0VnRTZ3M5RG02NElNTFg0NkpvamYwRWZ2RUpPcVFHbGk1RWo0dmc?oc=5",
           "date": "2026-01-27T08:00:00.000Z",
           "src": "SDxCentral"
+        },
+        {
+          "title": "Kore.ai — Funding, Revenue & Investors (2026) - Inc42",
+          "summary": "Kore.ai — Funding, Revenue & Investors (2026) Inc42",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YWjcyR3JzV2xkTWRUaFZQRWJ2TFNuZXZTUWdEYWluOXdiUzY5aDZqUGpzVkxrbzFsTnBSbEU4SDcycUV6WEU2Y2xB?oc=5",
+          "date": "2026-01-27T08:00:00.000Z",
+          "src": "Inc42"
         },
         {
           "title": "Kore.ai Secures Strategic Growth Investment from AllianceBernstein to Scale the Next Phase of Agentic Enterprise AI - Yahoo Finance",
@@ -8180,13 +8222,6 @@
           "src": "CFO Dive"
         },
         {
-          "title": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts - EU-Startups",
-          "summary": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts EU-Startups",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndtdE5nVFBsX3RQX0JlVlhpQ09PeC14VW1FVklvUUI4MDZpVGp0XzRDdGp6Slp1dFRXby1pNWI1enViYkFmb1hBbjRablJreVFfbU5wdWlVcm43aWtsRXA3MEVPVTJFaDRaOXFubkp2anJTU1pzdnZqUWlRQjYzUkdIYTU3MFZaOGFIRkY1SUxva3RORmFiTXBvdnhzU0p3clFLaVc5dWZvd29aNE15Z09fTy1MYVF5Qk52Q182ZHoxNUpJaURBUUVOcw?oc=5",
-          "date": "2026-12-07T12:15:10.000Z",
-          "src": "EU-Startups"
-        },
-        {
           "title": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital - Entrackr",
           "summary": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital Entrackr",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ1hRc09XRjBEWTFOYjZjOUVQZGtPS2hCUmNMbjJYN01mYk85a0pqXzYwMmc2YWFPZ0ZjWkFYeGpNVi13X0NUT3JSdVNZZDBYLWZJdUhINktZVV84S2N5Y1J1bzdEZXVYYWtsY0J2eDdOMTNsWktkb2V6MWZJZ1pMd0lEcURXN3ZwaVdMWkZHUTZTd2hNdzByWGJLNmd3a1BvdnfSAaIBQVVfeXFMTWdYUXNPV0YwRFkxTmI2YzlFUGRrT0toQlJjTG4yWDdNZmJPOWtKal82MDJnNmFhT2dGY1pBWHhqTVYtd19DVE9yUnVTWWQwWC1mSXVISDZLWVVfOEtjeWNSdW83RGV1WGFrbGNCdng3TjEzbFpLZG9lejFmSWdaTHdJRHFEVzd2cGlXTFpGR1E2U3doTXcwclhiSzZnd2tQb3Z3?oc=5",
@@ -8206,6 +8241,13 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTW5BY0kxVTlicmlwMXExYVJPQ3hrV2ZWcGxKRWo4T21fZWppX2tUbnJJSjVXNnNxN0puNHhtZFNMMU1oUUxVVkNKcDR2OUJpblRiX3NpV2VOZ0dkQ25zM2ZRclpZbEF2Zmc?oc=5",
           "date": "2026-12-07T08:00:00.000Z",
           "src": "Sifted"
+        },
+        {
+          "title": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts - EU-Startups",
+          "summary": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts EU-Startups",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndtdE5nVFBsX3RQX0JlVlhpQ09PeC14VW1FVklvUUI4MDZpVGp0XzRDdGp6Slp1dFRXby1pNWI1enViYkFmb1hBbjRablJreVFfbU5wdWlVcm43aWtsRXA3MEVPVTJFaDRaOXFubkp2anJTU1pzdnZqUWlRQjYzUkdIYTU3MFZaOGFIRkY1SUxva3RORmFiTXBvdnhzU0p3clFLaVc5dWZvd29aNE15Z09fTy1MYVF5Qk52Q182ZHoxNUpJaURBUUVOcw?oc=5",
+          "date": "2026-12-07T08:00:00.000Z",
+          "src": "EU-Startups"
         },
         {
           "title": "Nigerian Cybersecurity Startup Aeon Raises Pre-Seed Funding to US$2mn - The Kenyan Wallstreet",
@@ -8257,13 +8299,6 @@
           "src": "Vietnam.vn"
         },
         {
-          "title": "Isomorph raises $3.5 million in seed funding round led by RTP Global - ET Entrepreneur",
-          "summary": "Isomorph raises $3.5 million in seed funding round led by RTP Global ET Entrepreneur",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTWZzVE1YLWZqa2ZacVhHRFUxRkpzQTExNEJSd3RyOVBCMS1ybjNPaExVMEZwUEpxQklHaGVqNjZMcGtrX09UMjBvV0d6ZGVRWDhhX2NxemdyYjBfNzdsN0xTQVhZdlB2MUxDZFM3ZXZxYWpka052b1dKTVRTQTdYRUlMMWJxcWVyVWhWU2UwaG5CNldDdnBRbXpPNm9lZ2JtTzZ4US1fbzZKLVFPRmY0alpIeDhaUm94Z0ZIZjBTZ2V2dF9uS2JiTkFibTRLUWRESXBiek4yRdIB3AFBVV95cUxPX1E4VVZyUWRLY0w4ZzJvekQ1cWt0NllsVmZxNDdOS2tGUUhqX3N3YVFfTjVPSjk3aVQ0a3FkYk1pd0VBR0dXWGhPenVlVFlyeTRDelE2R2VuUXV3LUVMOERJUDcwNmJReTNKWkRWMU81NlpPb2w0dnZCUFlObEoxSVdxS3I4SFoyaVY4NjJSc210Q3pNc1JLcVRhSF9XS2thbjNhbWZCd1lVTzY5X0lFdmNtaGQ2U2tvZ053NmsycmlTZTRnWG1HMjNGdTVNQTdJWTZmcFZpeUpxVk5i?oc=5",
-          "date": "2026-12-04T08:00:00.000Z",
-          "src": "ET Entrepreneur"
-        },
-        {
           "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds - Sifted",
           "summary": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds Sifted",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SOVdZZmFRWlA2RF9rOEhCMnU4VEMzV0NoVmxaM1hSWGJNcm1TSkI4aTlBYlRlWmdmUzVJVGk0d05aVDVQbkhjZlBLNlZ5ajNhNGFVVUFUU050ZGhlUGU2dG1sTUVNSGxibDBSbmpmMEp5UQ?oc=5",
@@ -8288,6 +8323,13 @@
           "title": "Soket AI raises $27 mn seed funding led by IndiaAI Mission - ET Entrepreneur",
           "summary": "Soket AI raises $27 mn seed funding led by IndiaAI Mission ET Entrepreneur",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOFZVTnRqc3ptbHNrbzdObDlNWlZDUFJfMEtaaXpyMVBnNjR5UF94ek9pbTk5QTE2Z1ZmdDlHRk1vSzFhZXpta0lJN3JvckpkUEhiM2hPWEFXQVpkWnJUOXNDT1htei0zYzRCbE5ZSWtEZzlGX1dKcm01cFhac3NUVWV5X1NrYXU0NzktNW1ZNlRzbnNWcER0UWpvYUMwYnZXSzdnUjJqQlRRVGpROFdjcnZXOTZoRjNvLUlOMHVzaTdvR1VvcUtJVHdn0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5",
+          "date": "2026-12-03T08:00:00.000Z",
+          "src": "ET Entrepreneur"
+        },
+        {
+          "title": "Isomorph raises $3.5 million in seed funding round led by RTP Global - ET Entrepreneur",
+          "summary": "Isomorph raises $3.5 million in seed funding round led by RTP Global ET Entrepreneur",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTWZzVE1YLWZqa2ZacVhHRFUxRkpzQTExNEJSd3RyOVBCMS1ybjNPaExVMEZwUEpxQklHaGVqNjZMcGtrX09UMjBvV0d6ZGVRWDhhX2NxemdyYjBfNzdsN0xTQVhZdlB2MUxDZFM3ZXZxYWpka052b1dKTVRTQTdYRUlMMWJxcWVyVWhWU2UwaG5CNldDdnBRbXpPNm9lZ2JtTzZ4US1fbzZKLVFPRmY0alpIeDhaUm94Z0ZIZjBTZ2V2dF9uS2JiTkFibTRLUWRESXBiek4yRdIB3AFBVV95cUxPX1E4VVZyUWRLY0w4ZzJvekQ1cWt0NllsVmZxNDdOS2tGUUhqX3N3YVFfTjVPSjk3aVQ0a3FkYk1pd0VBR0dXWGhPenVlVFlyeTRDelE2R2VuUXV3LUVMOERJUDcwNmJReTNKWkRWMU81NlpPb2w0dnZCUFlObEoxSVdxS3I4SFoyaVY4NjJSc210Q3pNc1JLcVRhSF9XS2thbjNhbWZCd1lVTzY5X0lFdmNtaGQ2U2tvZ053NmsycmlTZTRnWG1HMjNGdTVNQTdJWTZmcFZpeUpxVk5i?oc=5",
           "date": "2026-12-03T08:00:00.000Z",
           "src": "ET Entrepreneur"
         },
@@ -8318,6 +8360,13 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGdsWHJ4MXA3b243WDlkcXFvNzVJX3d5Sk1XZkNGSmRzVkxzMTJFUm41SFRNUzhlSHhZa0oxVURNdFFDOGhiTXJrd3JFTFpwY3dGdzkzbUM4NXNRSlpXTHBvLUQxMlprSmt6RmE1NFBSUDdWb1pVdXNVb0FFY092UXpFdWdQaWFYS2d3ek56cjRzM21tUGV5MkFOQ2dyX1pWNUdrNg?oc=5",
           "date": "2026-12-02T08:00:00.000Z",
           "src": "Startbase"
+        },
+        {
+          "title": "ERC Awards 37 Extra 2026 Starting Grants Using Associated-Country Horizon Funds - CASRAI",
+          "summary": "ERC Awards 37 Extra 2026 Starting Grants Using Associated-Country Horizon Funds CASRAI",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXZjc2FZdzN6c0Fmb0Nra2VTcEdrWnREc3FfSXYzQkhxbVpHOGc5UEg1bGg2WXhrZUFiTWQwcDFhUUp2ZTVFRngzWEZSWWpsY3dCaUtUbXlNUmZrNzg2Q2ZYSHM4YjdqMENMUjFFQ1dOVG1VajMzMUNDcHNBWlU3MVh1Z0JGWTA5LTZERVZvN2pma2tPUG4ySA?oc=5",
+          "date": "2026-12-01T08:00:00.000Z",
+          "src": "CASRAI"
         },
         {
           "title": "NeuralGarage raises $3 mn in series A round led by Navam Capital, Exfinity Ventures - ET Entrepreneur",
@@ -8605,6 +8654,13 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WNHdVY09PODgxUWQ0Rnp6NlRyWVRlQ2ZRN0p6QzVMeTdTQVZ5bE1RYTFxeThaajZHY1ZxazJXOUVaQnNjNjJhdlU5eU5SbmRJMGN0STVKTkE4TDF5U2lzQ3NTNWdFcVBCTmNKVk9MSEo4bjUyU2c?oc=5",
           "date": "2026-11-18T08:00:00.000Z",
           "src": "it-daily.net"
+        },
+        {
+          "title": "MediPulse erhält 2,6 Millionen Euro für KI-gestützte Praxisverwaltung - Startbase",
+          "summary": "MediPulse erhält 2,6 Millionen Euro für KI-gestützte Praxisverwaltung Startbase",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWFRveHJyQTdZaVdfMzJDWU93WS1aaVVJRVZSVVBxb2VhaDdOc1drX1ZyR3JkS2pvVkQtdmdySGpfYVdxVVdVOFdSMTk3cnZjaFhMV054aWxtRjM3YVNhVzdscTYtTEFjMkFzRjdlTnVoaEgtWVMxRWJmM05DeXM2aTFYeWpGVENFWWo0TFlfUk5IMUpLaTNfZ3hIdk1lMVhFQ19lUw?oc=5",
+          "date": "2026-11-17T08:00:00.000Z",
+          "src": "Startbase"
         },
         {
           "title": "Model ML is Europe's newest Unicorn with €227 million raise to put AI agents to work in finance makes - EU-Startups",
@@ -8997,6 +9053,13 @@
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHRiQllnemlUYWZfU0w2d1ZFMGtwMDNYaTJ5cDBuZEJfbXpRVm5pNVFfUVk2dDNlZ0V0QVpZdXpXREtwR19YQUdUbUNSZndsZ3E1bWlzWThrWUw3ZDFUSnFJVzBmWEk1U25DN0tHY2hOODlQQmRsbHVrdnNLZnNKRUl4V0VZTkdJZ0dSQ1hzdzFrSVZKSjNaZlZBMnAxNG91SVFodFR2X2NDS2tWZ0lpVElQWmpIcFdvRWJiSTRfcUY?oc=5",
           "date": "2026-10-21T07:00:00.000Z",
           "src": "Techstars"
+        },
+        {
+          "title": "European Deep Tech Funding: How to Sequence Grants and VC - The Recursive",
+          "summary": "European Deep Tech Funding: How to Sequence Grants and VC The Recursive",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNblA5c2xEME56cnZ3UlZVRlY0LTc3N0pObW1jc1k4VXpveVRwVk5RU0ljMmE0T2pQLUFtWEZxNFRXNGtxZld0TVMwNnJDS2phQ0FPanRCR1ZuM0xxMmFXVGVidDFlOTJQSWFwYXFOcWlHQVpzc3dmY1ViSHJaUkJZNDYwRm1pRVRIY0Z0VXgtN0xHazRERnRMTUdvczNuOWtuV1VKNWlPYlBxYzhmNHc?oc=5",
+          "date": "2026-10-21T07:00:00.000Z",
+          "src": "The Recursive"
         },
         {
           "title": "ERC Starting Grant success rate likely to fall to 4.8% - Science|Business",
@@ -10475,18 +10538,39 @@
       "label": "More on AI 🪩",
       "items": [
         {
+          "title": "AI toys win hearts in China despite safety concerns - The Japan Times",
+          "summary": "AI toys win hearts in China despite safety concerns The Japan Times",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFp5dVB6Tk53ZEFnbnRYMnc1QnJScGJ2Q25qWnJhT1hiSG4yeVYwcGpyRkFYYmM5N0dGSEs4WjhvTVdCOFRWUXlwTkJuNTg1bmpuRkVUdUF0aHlnYVFpR1dVMWE3bnhGeFJIMzhYS241eW8zTEhsTVFNQXNJUkFyT1hFZVZWMVpaNWtPag?oc=5",
+          "date": "2026-12-26T23:55:00.000Z",
+          "src": "The Japan Times"
+        },
+        {
+          "title": "Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show - FOX One",
+          "summary": "Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show FOX One",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaklORFR3bGJxRXRpMkRUSmUyVXViV3FxbTdUejZ1bW1lUUJYQTUwM0lmVm80ZkxHVmJFc0xVTFkwVTN3SXJLNHoxM0pNSlA3eFVwbDdYWnAzVk1XZ3ZoM2ZsMVZ2SWE0eEVzUzRVbzdjVkQzSWFRaXNwMUItbkZLYk9lRS0wZ19ndGFqYnFrWm5hZ1RMaW9WY3Q4OWhDelNnZm0wRjJSVkViRGFleUR2cnB6Ql84UWVG?oc=5",
+          "date": "2026-12-26T23:51:22.000Z",
+          "src": "FOX One"
+        },
+        {
+          "title": "Watch David Kennedy warns AI regulation could give China a major edge - The Big Weekend Show - FOX One",
+          "summary": "Watch David Kennedy warns AI regulation could give China a major edge - The Big Weekend Show FOX One",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHIzcF9GdXcwOUlvVmdNVVZmS3RwU0diTmFTc3pGZXZBQUdlWm80cUFyOFRMX1ZzUTV4STlwMV9WZHJWV2cwQ3ExRi1oaWdKaEwwdGtHejIyTzY1YXY5aEtXckVmOUNueHd6YWtyS1hFNE5FTkFvOWxCZW1EZ2lubnVEUm1zVGFXcDVJU3dyYXdnX1dNaDdUNmZIT3haLXhLd2lLM3poRGtyTUFwMVQ2VDA2aGZjUQ?oc=5",
+          "date": "2026-12-26T23:49:13.000Z",
+          "src": "FOX One"
+        },
+        {
+          "title": "AI Chips 2027: Nvidia Has Ordered $203B, 4x Two Rivals - FourWeekMBA",
+          "summary": "AI Chips 2027: Nvidia Has Ordered $203B, 4x Two Rivals FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ia3l4Y3RjNjJ5MmRyMDlJRC1JUkFmSUVoYjVxR1dxZ2hGcTR4QXZoVE5PYVZyaDJsQTI0ZjF3LTVvaXFFMHZqelBpcTJqd0ZPaC1GOTRldkllRC10VWM1WW9nZEZaNzliLVNRbThn?oc=5",
+          "date": "2026-12-26T22:40:57.000Z",
+          "src": "FourWeekMBA"
+        },
+        {
           "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
           "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
           "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "date": "2026-12-26T21:30:32.000Z",
           "src": "TechCrunch AI"
-        },
-        {
-          "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
-          "summary": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
-          "date": "2026-12-26T20:37:25.000Z",
-          "src": "The New York Times"
         },
         {
           "title": "White House, Democrats to clash over AI policy in 120th Congress - Carolina Coast Online",
@@ -10510,18 +10594,18 @@
           "src": "t3n"
         },
         {
+          "title": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer",
+          "summary": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips Observer",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IdndrREhXSF9zLWJTem54bW0tVGROeUpqWkdqOTZkRDJsdlVUZDV1bVVhZFE5dEZLUXdHaXBvLUF6dkR3cVZiZUVMWWhEQjFLUHQ2MjdWMWk1M3ZxeG1TTmMzZWxIYnd4aFM2Z0Q5Y2k?oc=5",
+          "date": "2026-12-26T19:31:29.000Z",
+          "src": "Observer"
+        },
+        {
           "title": "AI Safety Measures Workarounds Reported - App Developer Magazine",
           "summary": "AI Safety Measures Workarounds Reported App Developer Magazine",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRVVRR0dVMWFxUXNlVzBYalk2S3VmM3FrenNsUHJXWXVCeEtGV1hHN01yeFRQNDh6dGJJZWtuTENTV0ttUU00Yll5YmNjX2JBT0RQLVR0b1UyVjdoSzU5V3p1WTJRUWp4WThjNjY2NU5ITkdpdk55cHRnYWFYZw?oc=5",
           "date": "2026-12-26T19:30:30.000Z",
           "src": "App Developer Magazine"
-        },
-        {
-          "title": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer",
-          "summary": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips Observer",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IdndrREhXSF9zLWJTem54bW0tVGROeUpqWkdqOTZkRDJsdlVUZDV1bVVhZFE5dEZLUXdHaXBvLUF6dkR3cVZiZUVMWWhEQjFLUHQ2MjdWMWk1M3ZxeG1TTmMzZWxIYnd4aFM2Z0Q5Y2k?oc=5",
-          "date": "2026-12-26T19:30:00.000Z",
-          "src": "Observer"
         },
         {
           "title": "Ohne Plattenspieler: Entwickler bringt Vinyl-Album per iPhone-Kamera und GPT-6.3 Astra zum Klingen",
@@ -10592,6 +10676,13 @@
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZjZzNSbkp4UnBWUjhFTmpkV3h3M0xoOUhHOXBlRjc4T24yNkNSXzJpUkJqM2VQY1lKWVFfMkxBRl9lOWxoWDlqb2xwNUVDbUxrelkxNGFuM1BCelJBaEpXcjVLTjctSTJEQi1XOVVvUXF3MVpjZjJIU1l1Y0hQU291VnB1bmFSanlOdVZQMTk5dFV2elJYTTZPUTVXYllwTXk3UDctc2FOVUZRdHpB?oc=5",
           "date": "2026-12-26T15:35:55.000Z",
           "src": "saastr.com"
+        },
+        {
+          "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
+          "summary": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
+          "date": "2026-12-26T15:30:00.000Z",
+          "src": "The New York Times"
         },
         {
           "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance - heise online",
@@ -10685,13 +10776,6 @@
           "src": "The Atlantic"
         },
         {
-          "title": "Workers don't want to be AI's fall guy - Axios",
-          "summary": "Workers don't want to be AI's fall guy Axios",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5",
-          "date": "2026-12-26T11:58:12.000Z",
-          "src": "Axios"
-        },
-        {
           "title": "Anthropic preaches AI safety. Its own agents are slipping past the guards. - Yahoo Tech",
           "summary": "Anthropic preaches AI safety. Its own agents are slipping past the guards. Yahoo Tech",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEstTHdVRWpodF9NNWRuMjh6WUoyTFFWdkxsaHFUTGNkb2ZQZkJPN2VCRGttYWJLUkJVN0Jnbzl4TlprTHU4QW9nbDJhZ3ZnWkFUSjl3SUxZU0VLRFl5T1RHTDBzcnVBMTdkVTlLZ2dtRUlhSmFYVFNBeEV2ekZhMjdpNE15WTZBUXUxSmdjUlBTLVU?oc=5",
@@ -10704,6 +10788,13 @@
           "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
           "date": "2026-12-26T11:32:50.000Z",
           "src": "The Decoder"
+        },
+        {
+          "title": "Workers don't want to be AI's fall guy - Axios",
+          "summary": "Workers don't want to be AI's fall guy Axios",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5",
+          "date": "2026-12-26T11:01:13.000Z",
+          "src": "Axios"
         },
         {
           "title": "Mindmap erstellen: 10 Tools, die du kennen solltest",
@@ -10867,13 +10958,6 @@
           "src": "Euronews.com"
         },
         {
-          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
-          "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-          "date": "2026-12-26T05:01:53.000Z",
-          "src": "Reuters"
-        },
-        {
           "title": "TechCrunch Dubs 2026 the Year of 'AI Pace-Quitting' as 16+ Safety Researchers Exit OpenAI, Anthropic and DeepMind - AI Weekly",
           "summary": "TechCrunch Dubs 2026 the Year of 'AI Pace-Quitting' as 16+ Safety Researchers Exit OpenAI, Anthropic and DeepMind AI Weekly",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWS1ST1ZrNDRfeHVOX1JaNEdCd0RiUTIyakpIaUdBV0R5cjdOSVMwNTE3UnR6Y0J1WkEwX2NNR0MxMElsM3N1cEE2VjdUNmlvNVhfVEJRV1NZS2NrZ0ctcmdvY0wtcjlmV285U0JiNGowYTZ3dGFTanZsR29pSDZya1BqZDNaY21QV012MWRaeVNwSklNNVdTOUxqMlF3YlJDX1pKZE1aNVRBQQ?oc=5",
@@ -10935,6 +11019,13 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
           "date": "2026-12-25T21:18:05.000Z",
           "src": "Reuters"
+        },
+        {
+          "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+          "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+          "date": "2026-12-25T20:12:00.000Z",
+          "src": "Mashable"
         },
         {
           "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead - The New Stack",
@@ -11012,13 +11103,6 @@
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV2JyaXNyM0RHM1lxY2pYSl9FUG1rNUIxak41b1hSZThNajA4S1BqSmpud1lick9URnZWa0w3Y1Y1Vk5VeEdxMU82RWxvSUxhSW05VzhRWWZLdVBUc1R2Y1YycFBYU0JjZE1fVG4xclkwNFJYMENMMkl0UEZRWnQzSGFYX2g4dTJjZnBKNVR6MVRGUEhDb1poY0ZUTktGMTA3cjZvanoyMHo2VDJiU1pxSnotMEptRkJoQnlMM0FLMUx4TFlIUjlfeFhrT2hDSVpIdUU4?oc=5",
           "date": "2026-12-25T17:00:01.000Z",
           "src": "Golem.de"
-        },
-        {
-          "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-          "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
-          "date": "2026-12-25T16:59:18.000Z",
-          "src": "Mashable"
         },
         {
           "title": "Gen Z’s love affair with AI is hitting a wall - The Hill",
@@ -11238,6 +11322,13 @@
           "src": "t3n"
         },
         {
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+          "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+          "date": "2026-12-25T09:49:37.000Z",
+          "src": "Reuters"
+        },
+        {
           "title": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
           "summary": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltunweiterlesen auf t3n.de",
           "link": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -11350,10 +11441,10 @@
           "src": "t3n"
         },
         {
-          "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? - Reuters",
-          "summary": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
-          "date": "2026-12-25T06:09:28.000Z",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+          "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+          "date": "2026-12-25T06:03:00.000Z",
           "src": "Reuters"
         },
         {
@@ -11371,11 +11462,11 @@
           "src": "Park Hills Daily Journal"
         },
         {
-          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WSMV",
-          "summary": "Trump says he will sign bill curbing China’s access to advanced US computing chips WSMV",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFJsSXRhUTNuTkt4TnFENnVtcFlHNWdGdVZhaklWRmpFX19EQXpVSUhpQ0pDOTA3MFFxRUwwNkVHWmpZdXBuVE5MMWowMlpTSDdxcmhfN1RFdWExbm9CMmxUSU5YWnBNVXU3cnNMRG95NHktTnFyMFd2YjB2Ql9kQVVMZDl2R0ZXRURYNWdFUldXMW9VaXM0OXNmcHo2T0ZVVFMyN2Rvd1cxZTB3RFc2aNIBxAFBVV95cUxOOWppXzgtNms1b2hGVnhnMThtZFVJaGlYSi1oMURadGl2RnpnTHJxVWkwZzNKTHppdWhYWHVvdVljYkl1S1paU2E0SE5IaEN5bGxZS013cDZDS3gzMTBUeHRqRDg0TG13RnNyVFcwOFdiaUJiRmUySnRCcU92a3JGZ1Ryek9qcmxBX3drTnZHMjlyUjhPZ3VhcWtJa1F2MVhQUnNydTViY3BiY2VCMDA3QTk1aDF1X3dQUldoUlZYMVVtTy1I?oc=5",
+          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WVLT",
+          "summary": "Trump says he will sign bill curbing China’s access to advanced US computing chips WVLT",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPak14d3BqWWlobnZqQ3pEME1URUdEZVlvYzl3N0N6XzllUlU2VFlOZUJsT0xnYVZaaThBTTYwekp2U0dGX3RnQ0RnaUhwaUFSRUVaWG44bkl5YUlPRTUtS1pOYl9tR3dNUk9JcUl6cTM4LUZMalppY25sQVVqSGQ4Z1ZDbVNPcWFJblNFNFV6RzlUQkhrem9yQTNsSDRMd0lzY3A2QkE1dFFlSS1LWDhz0gHDAUFVX3lxTE5nUGdiMUl4YjdUdGR2UFlLb0pWT2tPTUpMSWZZU2JmOWlFanQyaFlEdGZiaGs0OHlldDl2REdELUFpcHVFb01aRzJWUG4tU3hUQ1JaZmVUckZXaTQxdFEzVjNwcllMTWI5eEs1NnRsaC0tVEtSNTRLdGpTN2U3dXU1eU14SWt1MklJa3lNeWc1UW9aSHdlVVFQOW5NblF2dDFqZzJyWU9NZWF5OTVJT1RjNGtlOTJMWmQ0NUhJdXVxUWllOA?oc=5",
           "date": "2026-12-25T05:19:00.000Z",
-          "src": "WSMV"
+          "src": "WVLT"
         },
         {
           "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
@@ -11383,6 +11474,13 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
           "date": "2026-12-25T05:06:03.000Z",
           "src": "Al Jazeera"
+        },
+        {
+          "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? - Reuters",
+          "summary": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
+          "date": "2026-12-25T05:04:00.000Z",
+          "src": "Reuters"
         },
         {
           "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents - Al Jazeera",
@@ -11411,13 +11509,6 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1RtUnRnY1dyR3FTS3dVMmM5RWlXZXF1OVNUTFFvV3pmbHpGQ01zdzRlWGxpUkF0QS1fS1NTcENkQWNjMkVjMFJxaDE0UkJOQXNIYW84aGVuOUNMT0QxWUYzODRlaDAxUnpncFh3eThNUDNZQlh6Q1BPakRyaGVpc1I2RUpMNWtwZXc?oc=5",
           "date": "2026-12-24T23:35:41.000Z",
           "src": "Military Watch Magazine"
-        },
-        {
-          "title": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations - The New York Times",
-          "summary": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
-          "date": "2026-12-24T23:34:00.000Z",
-          "src": "The New York Times"
         },
         {
           "title": "Defense AI Startup Newtype Industries Raises Pre-Series A, Establishes Finland Base to Target US and European Markets - BigGo Finance",
@@ -11511,6 +11602,13 @@
           "src": "The New York Times"
         },
         {
+          "title": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations - The New York Times",
+          "summary": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
+          "date": "2026-12-24T20:17:35.000Z",
+          "src": "The New York Times"
+        },
+        {
           "title": "AI Firms Set Dec. 31 Date for Safety Assessors - CASRAI",
           "summary": "AI Firms Set Dec. 31 Date for Safety Assessors CASRAI",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT25XTmlsQWk1T3hRMndPVDF6VjE0b3Z6RTNtRGFhMEZoT0QtVThpQ2FfS3huNW5BOWNrdDB4UFM1YzhfbExvaFlxTHEyUTFLZDZiVXNDRmdQV0pGcXpWWjlHUVB6QU1scDRoNTk4d1hGMGVfN1c3LVlMZTVMMXhRYnJhTW50aEJaQ09HelVPNFI?oc=5",
@@ -11586,13 +11684,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "date": "2026-12-24T18:00:00.000Z",
           "src": "The Verge AI"
-        },
-        {
-          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-          "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-          "date": "2026-12-24T17:56:00.000Z",
-          "src": "Reuters"
         },
         {
           "title": "Software-Singularität könnte Planung zum Engpass machen - Golem.de",
@@ -11733,13 +11824,6 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGRiMXFnbkptdlplbWtIdmNPcjE1Rks1WC0tY1BtTlZwVXpfWXlRb0huWUVHWklzUmQ0SWxENVluM0NubGRxalRqYnFodV9xRW5LeDZXd0xINHNweFpuTXpsNksxOHU2eHFpTmZJcWZXeGNfR21qNEo3X2IyaVl3STVKajYyd1c2QlhwNENUTFgwZTU1VXVrMHFqN0J1bUFfNmhNREd5ZFhmdTZtVTZ3em11dTQwbnUtZ0gw?oc=5",
           "date": "2026-12-24T14:19:00.000Z",
           "src": "heise online"
-        },
-        {
-          "title": "A liberal coalition pledges to make 2028 candidates commit to AI regulation - The Detroit News",
-          "summary": "A liberal coalition pledges to make 2028 candidates commit to AI regulation The Detroit News",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdzhpcDNPdHVGWTV6bzdNcWpDbkF6a3BUS0xVLXJSUGd4ZXkzalkyYWxqUk91Y0c5Z25sZWFXVlBFd1ptS2w1QjVfbS0yWlh3Z3ZWbWc2RjlpVDVaS29uQVl2eXJ5NUp4UkZoVkliWW5xMlB5ZnZ0YUI3ZXM4REc1bFRVTmppNDdYb2lRWFlTX2owS3hyRG5pVE5QMGtxbldZd3d6RmM1aC1LWV9CbHZxcjdydDUxNFRIdjlRUGtVZzNZTW01MFBWSmRWM2JLTnJoUXNJcERB?oc=5",
-          "date": "2026-12-24T14:17:00.000Z",
-          "src": "The Detroit News"
         },
         {
           "title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding - Business Insider",
@@ -11894,6 +11978,13 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2tib2t0VlpROEt6Wmx3M0dIeUdUaF8zdEZISlRNN2YyMmgwX2dyRlFjVHBNbWtWTHRlaDkzQ1FIWHJ6R3hzYndDd0pyQ3ljVnFMX3Q3TXNZSVEtb1BtelJGbDNBaWlUNkZ1aEpidmY4YkhKODR2bjE3Smdua3BFWGdUWTJQcmppeTh5VEE0MWc1WjNNRFBnb3VR?oc=5",
           "date": "2026-12-24T10:02:02.000Z",
           "src": "Golem.de"
+        },
+        {
+          "title": "A liberal coalition pledges to make 2028 candidates commit to AI regulation - The Washington Post",
+          "summary": "A liberal coalition pledges to make 2028 candidates commit to AI regulation The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWFKUUhJa293QTQyNmxrcWlWZ19zalZnUDQ0aHdnU1IxLTNNTzAyUkNsMzE0VG9YNzRjd1VQTWFtSTh5REZmeWh3RVR1bkx6OENIY05GUVluVkx4ZnRXUjlOUzg0YjA5QXAzWWlSVHdTS2Qxd0lBX3VUQ3JOTkQxa2xIUEJCTTBXa1RhNjFfbm9qOEUwVkZfeHJLbHdaajJGTGs5SG1rd0hxbU80SGhJeFRfOW5qSTJxeGJnMi13?oc=5",
+          "date": "2026-12-24T10:01:57.000Z",
+          "src": "The Washington Post"
         },
         {
           "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals. - Politico",
@@ -12153,6 +12244,13 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekd2M1QxSE5jYmtMVEhLMXNEaS1KeUk3Z1EzNVphNl8tR3lWYkNqOFNjM0ZDYXB6Mm0tNnpRRm14YzJ3OEdlVzh3djZZUFlJVkhqWWNGUFhLRGd0bmVUbzNhY1NNVFJDYmxwSnlndW84TDRhOWVwcVlJdjA5QXFfSHN4LVUwaGZGUGI4aWNVTHk1UHYyZmctTF9USERLRzlyMnAwSk9iOTlGWG9UR09mSWNrZDBTb1c1MDBFVg?oc=5",
           "date": "2026-12-24T02:06:11.000Z",
           "src": "Open Magazine"
+        },
+        {
+          "title": "A Sonnet for Another Machine - OpenAI",
+          "summary": "A Sonnet for Another Machine OpenAI",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+          "date": "2026-12-24T02:03:54.000Z",
+          "src": "OpenAI"
         },
         {
           "title": "Altman says AI 'models now smarter than people in important ways,' calls for regulation - Mashable",
@@ -12531,13 +12629,6 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUVloYjlDdDkyR2pXeEdUSlVaak9pUkthaHVaaFpyUDBoQTVGQmlLdDNrNlJDRng3N3p0U3ByaDNwVzBXdzFOaS1sMU00QTBnZHJHZXRxUnlvbWRrMTFKWkV2OVZMZmNfRUFnWGoxUmw5S21wRlI2dDNiN2swNmRUVHo3UTdvaUlu?oc=5",
           "date": "2026-12-23T16:20:06.000Z",
           "src": "Unite.AI"
-        },
-        {
-          "title": "A Sonnet for Another Machine - OpenAI",
-          "summary": "A Sonnet for Another Machine OpenAI",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-          "date": "2026-12-23T16:17:42.000Z",
-          "src": "OpenAI"
         },
         {
           "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -14108,6 +14199,13 @@
           "src": "The Recursive"
         },
         {
+          "title": "EU hits back at US over AI chips: 'All options on the table' after MATCH Act - Ink.com",
+          "summary": "EU hits back at US over AI chips: 'All options on the table' after MATCH Act Ink.com",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNenB6YmdMWnpPNG4wNnoyNmlVMjNRcGpHYzBqRWpjY0FtN0NkNlU4LXNKV0EyNUs5QndjRnRlVjZnZ3F0SDJnVzBTMjlGZTQtbFVKUXN2YUxjZC1ZdUpGTkk5NGloZEM5aFpnSU5lb0FRLUNPejBSZkduM00xNWVBSHRuZjhHQTJkZWc?oc=5",
+          "date": "2026-12-22T13:42:00.000Z",
+          "src": "Ink.com"
+        },
+        {
           "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand - Tom's Hardware",
           "summary": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand Tom's Hardware",
           "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNRlMxaTQ1elgxQzNtWnhOT1J2XzRKb2VfZmhLaVdsNTNaeGIwbExZVlpXMWxJM0FQZ3F2Z3NvRC1oSXFrN1hYWUUzTGF0aDZtbk1lRWpsWnZFYjBMRWdBRTd4NEo1LVlQWl8wX0Y5US12akFoUkI1UTJZNmNLRUkxWUlnTzdCclQ0eXh1c0wzakE5T1o0OGJMcFBvUjd6a3JWT0VZWTVDYXJDVG5ucVNvb2N1dEFVWURFUjhXRVg0OWlNc1NOcTBsNUo0OGptc0xVR3Vwd1pTN3h1dF82NkJyVzl4U3djbE1hTjdmNERsZERKOGFVa2RyM0g1bENPeVdyVlYzY045eHZJMGJQa0tnSmJjRXIxbXJ0MHpwNmt4cUxLYVU3T0YtVEE4dnBaaTh0cEExdVdBcnZEdDd5bnhfS3N3UUFXZG9OaWFlNUdBcw?oc=5",
@@ -15555,6 +15653,13 @@
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnZTTl9UX2hxOUJKYWJzdWtkcjFPalhjbjIxV3ZkWTFyNHl0Q3RTVnZXQVZiak9fLXpPWE9URUd3ZkdvQ3hDbzFZTUNtMHh0bGx0VlVUQ1dKNy1lOVIyYmxyMU85WVE3OVRlNWtISFRqSWJxME10Y3M5RHB5NjRFQ0xOQjFsbzBfVjJ0azNsdnZVdG1OVG16YkdYOHZNektQQkNSUS02SVJheDA?oc=5",
           "date": "2026-12-21T15:11:13.000Z",
           "src": "MediaPost"
+        },
+        {
+          "title": "Keine Interessanten Perspektiven: \"Interviews mit Technik-CEOs sind nutzlos\" - Golem.de",
+          "summary": "Keine Interessanten Perspektiven: \"Interviews mit Technik-CEOs sind nutzlos\" Golem.de",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUdJVWNqMWR5am9Mek1rSDlDemhDS2VaMTZEMUJROXkyclNaQldEcnowbUdXZW1fT3VBempORERMbzZmN1AxU054S1pvVHdiRXVzeDY2MHNoenJNbnBrYWtpODVJRGhuemh1TFdQcWdhUXJaYy1lMTlDdUZxTmFYeFY5WS10RVJFb1pucEtsUWh0NzJSSTA5VlF3UnRMbEFsaTBtTjRxSlFwYWNUWDJFZUx3XzlqQmM?oc=5",
+          "date": "2026-12-21T15:09:01.000Z",
+          "src": "Golem.de"
         },
         {
           "title": "Trane bets on AI data center demand with $6.75 billion Baltimore Aircoil buyout - Reuters",
@@ -19442,13 +19547,6 @@
           "src": "SiliconANGLE"
         },
         {
-          "title": "3 European AI Stocks For Data Center Chip Demand - Yahoo Finance",
-          "summary": "3 European AI Stocks For Data Center Chip Demand Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWRUVmZRQ09kcC1wVUZIaG5xOHM1SW5mVGVFLTFfN253SEN2WFZIZnVKRHlCUnpRVFJZZzA0a1hySmNfbTZ6TF91OEw4clBhVkd5UDZIMEZpTVh5RnRNYmRPcE1BWWZwR19GeDRWcTNLeVczSURlanowd1dHSjFxX0J2MG83YWlZcERpRlBpT2RVbUU?oc=5",
-          "date": "2026-12-17T17:14:56.000Z",
-          "src": "Yahoo Finance"
-        },
-        {
           "title": "Newsweek files class action against OpenAI over AI training - Reuters",
           "summary": "Newsweek files class action against OpenAI over AI training Reuters",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWktuTzFxLW05VVE4R0cwemlUb3J3X2tfT29UYnlITXpvSzRlY0h0cEJDc3NnM3dTbTh1Vy1RWm5BOTFkaGo4RGN5TjduMkNwSEROLWJSSkpmbk5fQ2JUU2g0MHEyNExScjc5NzBRSlBzYUFWZ3lhMU1FV2VYcFBid0QxSTQtZG1RbXp1T1p5VjJmLWlvNkQzZUlkWlVSSC1QZTJ5QWhNLXBWSGZiaWRNM2xR?oc=5",
@@ -20254,13 +20352,6 @@
           "src": "t3n"
         },
         {
-          "title": "European Firms Seek Business Value from Google Cloud AI - Yahoo Finance",
-          "summary": "European Firms Seek Business Value from Google Cloud AI Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGRINWpZRFBqYVVhMjQzUlFVSkg2aUJrd2tRUzhkNVVaUjFNUW9udDc3dk9DUmQ0eGt0aF80c2M3a1VyeE5EN1Zha2YtNzFOOUxDSnI3clNNSXF5TGJOWlpsLWNsUFloclYxSHdVbFpaZzktanF0U3EwOXE0QXYxdmxDOE9fam1jZzU2b3JLLXF1RjBpOWtPZGlEXzV1UkU?oc=5",
-          "date": "2026-12-17T09:00:00.000Z",
-          "src": "Yahoo Finance"
-        },
-        {
           "title": "OAASIS raises €4.5M to scale AI-native supply chain planning",
           "summary": "OAASIS, a provider of AI-native supplychain planning software, has raised €4.5 million in follow-on funding from HGTInvest to further develop its technology and accelerate its expansion acrossEurope a...",
           "link": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
@@ -20331,11 +20422,25 @@
           "src": "t3n"
         },
         {
+          "title": "3 European AI Stocks For Data Center Chip Demand - Yahoo Finance",
+          "summary": "3 European AI Stocks For Data Center Chip Demand Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWRUVmZRQ09kcC1wVUZIaG5xOHM1SW5mVGVFLTFfN253SEN2WFZIZnVKRHlCUnpRVFJZZzA0a1hySmNfbTZ6TF91OEw4clBhVkd5UDZIMEZpTVh5RnRNYmRPcE1BWWZwR19GeDRWcTNLeVczSURlanowd1dHSjFxX0J2MG83YWlZcERpRlBpT2RVbUU?oc=5",
+          "date": "2026-12-17T08:00:00.000Z",
+          "src": "Yahoo Finance"
+        },
+        {
           "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
           "summary": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
           "date": "2026-12-17T08:00:00.000Z",
           "src": "Reuters"
+        },
+        {
+          "title": "European Firms Seek Business Value from Google Cloud AI - Yahoo Finance",
+          "summary": "European Firms Seek Business Value from Google Cloud AI Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGRINWpZRFBqYVVhMjQzUlFVSkg2aUJrd2tRUzhkNVVaUjFNUW9udDc3dk9DUmQ0eGt0aF80c2M3a1VyeE5EN1Zha2YtNzFOOUxDSnI3clNNSXF5TGJOWlpsLWNsUFloclYxSHdVbFpaZzktanF0U3EwOXE0QXYxdmxDOE9fam1jZzU2b3JLLXF1RjBpOWtPZGlEXzV1UkU?oc=5",
+          "date": "2026-12-17T08:00:00.000Z",
+          "src": "Yahoo Finance"
         },
         {
           "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
@@ -25749,6 +25854,13 @@
           "src": "Yahoo Finance UK"
         },
         {
+          "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg.com",
+          "summary": "European Stocks Fall Most in Three Weeks on Mounting AI Fears Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZSaWM3TUlZWUVUOVVVeTlNeUtkNXFPbzI5TFlNRmE2UTNHcTZPMjR6UE1QTWN5Q3hrODk1cERYTkRRUlFNd0NhQm52VnRSdmNya2NvdGpOcVYyOHA2NWtCOVR6QTkzTzB3ZEVLMHVnRlcwcEdkUS1iTERua2VkUUlZdWpOZzRsTjJKb1Y4eFkwWVVZWVFIUFVCRjJFRXAzend0dllHNUtDbnVvYU9qNkpn?oc=5",
+          "date": "2026-12-11T08:00:00.000Z",
+          "src": "Bloomberg.com"
+        },
+        {
           "title": "Global Stocks Fall as Risk-Off Sentiment Sets In - Morningstar",
           "summary": "Global Stocks Fall as Risk-Off Sentiment Sets In Morningstar",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3JvQ0hmdXpzd1YzLVMtTjVma3RtYmdOeWNQd3k0RVEzaVFRMmU5djFVN1JoUlVuQmQ2NGZhNlVOUGFhcG5UVlZZNXlYTXA5QTBZVk01bjBUMnpteDZRemVOaUIxakZiQnM1YUJZdTFNTzNMbms5U1BGZEMtcHdtcDFCTWNsR1V1eGhuNmlxYk8?oc=5",
@@ -26134,11 +26246,11 @@
           "src": "EU Perspectives"
         },
         {
-          "title": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch - Euronews.com",
-          "summary": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch Euronews.com",
+          "title": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch - Euronews",
+          "summary": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch Euronews",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXZTTDAxaWQzazBhM0xLQ3c3N1ExLVc5MFNvS1BRQVBlVWxHT0wxN1l1VjFfQjNNdktHblZIZDIyd0RTU2pvaHVoX2NwVjY4X3FGTFN3SGFRQUppdTFSMjVZazRCSGtianhyeGVqSFJkdVdsVnVVS0dicUZaNEFreHBQWkZrNUQxWXdWOXZLcXBTV1d1REtYd1htbmEzVE02djB3RGQyLWRJV3JU?oc=5",
           "date": "2026-12-02T08:00:00.000Z",
-          "src": "Euronews.com"
+          "src": "Euronews"
         },
         {
           "title": "Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report - Linux Foundation",
@@ -26566,6 +26678,13 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlJ3cTc3cXl2R0ItcUFsUFZVbndMbVN0OWJTbll1bG9TWWwydjFWQWRIY1NlWXFfLXVCUTRjUjR6UWJ6dzNfb0Y3QUFHMHhiRHlpY0h3NVlGbTNHNzd0bmpUWkt0aVZLSmFfQ0dyVENwY2xvclhoWnVjZUZXTENPMmRFdVBEblVQblRFVEw4YU5tdDhUUlQ3X21VNTBmams1TUh3Nw?oc=5",
           "date": "2026-10-28T09:47:54.000Z",
           "src": "EPP Group in the European Parliament"
+        },
+        {
+          "title": "In China, the AI bubble has already burst - Reuters",
+          "summary": "In China, the AI bubble has already burst Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnhLb1ZGYUdnbENkWmMyZDZqTHlsckJwbEsxWVZGTnI5U2lPcFNXLXFoYmRRZm1rU2NWREZrWGVRblRES2FmdkwtUVIzMDlTS2N4ZW5vNno1Y2JCR1FzclhmdUVBOU5jMElCd2FwTlN1VzdfOU94YXlFc2VSWmRObXZyMVhyNnlf?oc=5",
+          "date": "2026-10-27T07:00:00.000Z",
+          "src": "Reuters"
         },
         {
           "title": "KI-Startup-Dichte - Institut der deutschen Wirtschaft (IW)",
@@ -27590,14 +27709,14 @@
         },
         {
           "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-          "summary": "Authors: Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu Upvotes: 9 Summary: Recent advances in 3D…",
+          "summary": "Authors: Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu Upvotes: 10 Summary: Recent advances in 3…",
           "link": "https://arxiv.org/abs/2612.39800",
           "date": "2026-12-23T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
         },
         {
           "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-          "summary": "Authors: Maxim Divilkovskiy Upvotes: 9 Summary: Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Steps…",
+          "summary": "Authors: Maxim Divilkovskiy Upvotes: 10 Summary: Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Step…",
           "link": "https://arxiv.org/abs/2612.38130",
           "date": "2026-12-23T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
@@ -27632,7 +27751,7 @@
         },
         {
           "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-          "summary": "Authors: Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu, Lue Fan, Chunchao Guo, Tengfei Wang, Zhaoxiang Zhang Upvotes: 36 Summary: Generative world modeling transforms limited observations into a co…",
+          "summary": "Authors: Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu, Lue Fan, Chunchao Guo, Tengfei Wang, Zhaoxiang Zhang Upvotes: 37 Summary: Generative world modeling transforms limited observations into a co…",
           "link": "https://arxiv.org/abs/2612.39578",
           "date": "2026-12-23T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
@@ -28052,7 +28171,7 @@
         },
         {
           "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-          "summary": "Authors: Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu, Fenglin Liu, Lei Clifton, David A. Clifton Upvotes: 7 Summary: A safety monitor may need to check the same conversation for several behaviours, including…",
+          "summary": "Authors: Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu, Fenglin Liu, Lei Clifton, David A. Clifton Upvotes: 8 Summary: A safety monitor may need to check the same conversation for several behaviours, including…",
           "link": "https://arxiv.org/abs/2612.37326",
           "date": "2026-12-22T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
@@ -28451,7 +28570,7 @@
         },
         {
           "title": "Omni-Agent: Harnessing Agents for Any Modality",
-          "summary": "Authors: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu Upvotes: 31 Summary: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and sei…",
+          "summary": "Authors: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu Upvotes: 65 Summary: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and sei…",
           "link": "https://arxiv.org/abs/2612.35524",
           "date": "2026-12-21T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
@@ -28570,21 +28689,21 @@
         },
         {
           "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-          "summary": "Authors: Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai Upvotes: 72 Summary: Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during s…",
+          "summary": "Authors: Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai Upvotes: 77 Summary: Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during s…",
           "link": "https://arxiv.org/abs/2612.32186",
           "date": "2026-12-19T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
         },
         {
           "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-          "summary": "Authors: Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, Jiamin Wang, Xu Wang, Shibo Zhang, Yuhan Xie, Shuhong Liu, Ning Zhou, Ziteng Cui Upvotes: 7 Summary: Dark matter direct-detection experiments reconstruct…",
+          "summary": "Authors: Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, Jiamin Wang, Xu Wang, Shibo Zhang, Yuhan Xie, Shuhong Liu, Ning Zhou, Ziteng Cui Upvotes: 8 Summary: Dark matter direct-detection experiments reconstruct…",
           "link": "https://arxiv.org/abs/2612.31909",
           "date": "2026-12-19T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
         },
         {
           "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-          "summary": "Authors: Xiaoyang Yi, Wei Zhang, Qi Guo, Xiang Zeng, Tong Niu, Yuge Huang, Jian Liu, Weiqiang Wang Upvotes: 9 Summary: Human understanding ranges from reading subtle changes in expression and posture to interpreting beha…",
+          "summary": "Authors: Xiaoyang Yi, Wei Zhang, Qi Guo, Xiang Zeng, Tong Niu, Yuge Huang, Jian Liu, Weiqiang Wang Upvotes: 10 Summary: Human understanding ranges from reading subtle changes in expression and posture to interpreting beh…",
           "link": "https://arxiv.org/abs/2612.32047",
           "date": "2026-12-19T00:00:00.000Z",
           "src": "Hugging Face Daily Papers"
@@ -32147,6 +32266,24 @@
       "label": "What's new in AI 🤖",
       "items": [
         {
+          "title": "OpenAI reportedly tests new Sol model with selected partners",
+          "summary": "Leak reports say OpenAI is testing a new Sol model, haylo-alpha and hanova-alpha, with partners, as some users report GPT-6.2 Sol routing.",
+          "link": "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+          "date": "2026-12-27T00:14:16.000Z",
+          "src": "Testing Catalog",
+          "via": "rss",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
+          "title": "Google prepares new Gemini 4 Neon models and Hydrogen Fast",
+          "summary": "Testers say Gemini 4 Neon is routing to a newer Neon model in Antigravity, as Cobalt snapshots and a Hydrogen Fast quota ID surface.",
+          "link": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+          "date": "2026-12-27T00:04:24.000Z",
+          "src": "Testing Catalog",
+          "via": "rss",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
           "title": "DeepSeek Harness 0.4.0-rc.1: rc.2 Monday, Then a New Model? - OrcaRouter",
           "summary": "DeepSeek Harness 0.4.0-rc.1: rc.2 Monday, Then a New Model? OrcaRouter",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWXJ4dzU0azhoenRfbUZWcFlNV0dRSWhDd3hpWWl3MUhkZkIxeXNyUXpUbFdNYmg3bmE5ZTQyYmJKS250WDRYRHF5TGRNdFBEaW1xZTVlNnl1ZEFjVVdkTWlIZnZOcUJDV2RPMDRuSHN4clA1S2ZUa3gxb0JvUQ?oc=5",
@@ -32190,6 +32327,15 @@
           "src": "CEO Economy",
           "via": "googlenews",
           "firstSeen": "2026-12-26T00:58:13.223Z"
+        },
+        {
+          "title": "Grok 3.6T Training: What Musk’s 20-Day Claim Means - Tesla North",
+          "summary": "Grok 3.6T Training: What Musk’s 20-Day Claim Means Tesla North",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HdWlPN2MwZU4tWFZQLXNQT2dWZm1MMlF3MzlUaVNlZF9tYmZIUzFwWkZPMHdQRlY5QzkzNHlBSHczRm54a2tRZmd6dHJLY3U4ZnJia19pcXhjbGtHNF84cThHOWU2LTBmcHd0cG1oSWVWRklGdHRQMUVaRXRmdw?oc=5",
+          "date": "2026-12-25T19:43:00.000Z",
+          "src": "Tesla North",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
         },
         {
           "title": "Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative",
@@ -37373,6 +37519,24 @@
       "label": "Competitors 👀",
       "items": [
         {
+          "title": "Law firms embrace AI-powered shared workspaces for client collaboration - ETLegalWorld",
+          "summary": "Law firms embrace AI-powered shared workspaces for client collaboration ETLegalWorld",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaHJIS293eVhGbDdKUVBhd0hsd19ZdElfZWZQdFJMdmpHUUVFM0FNOElrdzdSaHFSMEt6cFVSU1huUkZVUjAtSk1tTVhseXN3QlpON05OV3ZaazBsVlhfRTZDazNCYkZfTF9keldIM2hjSFhiU3ZadXRodHF2U3d6SndpeGtFYTFQckptcEZXUHRVR19MUlpROWdvbWtXVkg3TFdkQ1JBXy10Rmw2R0hDLXVTR0EzclFCTHd0dm53Y0RhZXNpNjdHeEEzb3Y1ME1SNkEtZW1rZ1M3UW_SAeABQVVfeXFMT1JTUTZwczZ0Ym13Zk5QOUdPT3pQdUZXNjZQSmg5SmpmOGMtQkZJcmdIUm83LU1hZDJHZ0JvQlpURU9xZ3ZwSE94YzdYRWZrZjM1NnZMVlhtQV9hbU9tNjd2QzEwYUdBcHJTWDluaVotY1hSNlZfS1RHSENhX0VTaml1anpXLWNNakwwVkxZS0l6ajdwNW9TMlpOM1hTVEJIaDVGSURIbFdFUHR0d29ZclRFYXNCR0xVWFhQRzlmV3Z4UmRsT0RKTUw3ZmJJWXRvZXZfTDZKUk5OVTRKUXQzZ3A?oc=5",
+          "date": "2026-12-27T03:39:22.000Z",
+          "src": "ETLegalWorld",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
+          "title": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? - DANAMIC",
+          "summary": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? DANAMIC",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3g3TENkcVlhSGEtMkdPUWsyRldHUkdaMS1jV25mWlNNUEFhd2t1bGpBRklnMmt2MU0xNXhqeXYyZHNtelJSSHhMajRNQXdqYlNITzQxc1ZtTTdRMXhKRml0b29uNWtiSFBPbElrZlE5NTVQSnE4VTVmUHhjbWpiUWtoZERabjRrQ1NtdlBqdGxCZU9EWl95M25BWQ?oc=5",
+          "date": "2026-12-27T00:01:10.000Z",
+          "src": "DANAMIC",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
           "title": "Dec 23, 2026",
           "summary": "",
           "link": "https://docs.lovable.dev/changelog#dec-23-2026",
@@ -39263,6 +39427,15 @@
           "firstSeen": "2026-12-16T16:51:03.353Z"
         },
         {
+          "title": "Cohere Launches North 2 With Redesigned Agent Harness and Memory - Unite.AI",
+          "summary": "Cohere Launches North 2 With Redesigned Agent Harness and Memory Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEo0bHZyLTgySDBDRUJldjJOYm95VG5jZ3dYT1B2bXlEMk9wV0toVzYyVUtXSks1TjVvVDdEOG5hdl9qeDN6VXVzQmNablZrZ1hkeHI1U2k1azlFWm0yYjVOdkl0bHRNaE1wMGRJVGpXVV9laGdsOTdILVpRQmh2S2dMN2I1RXhWdmlocmEyOA?oc=5",
+          "date": "2026-10-05T07:00:00.000Z",
+          "src": "Unite.AI",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
           "title": "October 1, 2026",
           "summary": "Glean release notes for admins and end users",
           "link": "https://docs.glean.com/release-notes/releases/2026-10-01-october-release",
@@ -39461,11 +39634,11 @@
           "firstSeen": "2026-12-26T17:28:48.142Z"
         },
         {
-          "title": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says - Bloomberg.com",
-          "summary": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says Bloomberg.com",
+          "title": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says - Bloomberg",
+          "summary": "AI Firm Cohere in Talks for Up to $3 Billion Raise, Report Says Bloomberg",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUpHQV8zVUtYVHJLZzBjc1JhOXREOUpyVWJiam82MHZfU2VxRUtJMjc4X2tlS0hzQ1VwMzl5MjIwR3N6RFlFTGQzOHNyem05NU9aUC1NYkdSX2tSUG5SeXRIQ0lpV0lSa1E2NGxqR2w2ZHg3SUdNajI3TFdRMTR4SnBGWkEzd1FhblpOaTZjOHpvNFhCQWNzVGVJTUo3NG9Oc3c3WlhPeUFsY2N5OE1GZVJn?oc=5",
           "date": "2026-09-11T07:00:00.000Z",
-          "src": "Bloomberg.com",
+          "src": "Bloomberg",
           "via": "googlenews",
           "firstSeen": "2026-12-19T11:39:31.868Z"
         },
@@ -39488,11 +39661,11 @@
           "firstSeen": "2026-12-19T16:42:14.744Z"
         },
         {
-          "title": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round - Bloomberg",
-          "summary": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round Bloomberg",
+          "title": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round - Bloomberg.com",
+          "summary": "Legal AI Startup Harvey Hits $15.6 Billion Value With $550 Million Round Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWExU3E3aE81dGxIOGh3al9sbjBGOVlLU3h6UXUyOHlHM09USVJWMEtwYl9abDV6akxKNVBqdndKY1UyUTJsVjNKSWFQQXBnNWhteWRmSzJtYWl1eldCR2xWYWxEU19wYWluZ0dBWGZMTG05Wnh6MV9INHdBNUVaMW5xMnluYUROMkU1NTktbC1teXdVeEN6ZUxoQjAwM1p2V2pDTnJFNFJjYW15c1JRa29ManF3ZDlIcTFLWXR3?oc=5",
           "date": "2026-09-09T07:00:00.000Z",
-          "src": "Bloomberg",
+          "src": "Bloomberg.com",
           "via": "googlenews",
           "firstSeen": "2026-12-26T09:31:32.936Z"
         },
@@ -40667,11 +40840,11 @@
           "firstSeen": "2026-12-16T05:41:44.997Z"
         },
         {
-          "title": "Dust raises $40M to make AI multiplayer inside the enterprise - GlobeNewswire",
-          "summary": "Dust raises $40M to make AI multiplayer inside the enterprise GlobeNewswire",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQVUtSXpRbVNZOGZaYnpLbXZUUjF6ZldnMmp6bFE3ck1COEVzRy1xT1E4cUdUdGVDUXVJMDdURWRlWTJwM0lYbUJvUXA2bnktSmM0eXoyVXlnYlJuNzhkT0dzVGVtT1dYNGVDejVCV3BiaUdNODU1cUpqRnhRNnQtZGF0SkZmZUtJSVM1WmpXTHBIa2FnTG4ydDV5ZDBoZlh1QzJDcUJmT3FOLXJQNWZhemtmQk5LUmRIaWtWZG4zTHpLbHg4dVRYRlNhSXg?oc=5",
+          "title": "Dust raises $40M to make AI multiplayer inside the enterprise - Yahoo Finance",
+          "summary": "Dust raises $40M to make AI multiplayer inside the enterprise Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0VwODd4MHRRb1Z6NDd3S1d1U1RxUGctVGNVdTBGamkxakJ2SnZGeWM4cUEtSXMwVGVDaG5XS2NSa3VVODIzaFctSmRVYllWZDA5eU5QSVE3RVJKQjRldVA4cUJpRG1HZzlVNEd6V3A1UUkySWxxeWtxU0Z0SkZJUFd1Y2ZOZHQtMTFEZWJDbTh2by00TldaOFFISW1GWUVW?oc=5",
           "date": "2026-05-18T07:00:00.000Z",
-          "src": "GlobeNewswire",
+          "src": "Yahoo Finance",
           "via": "googlenews",
           "firstSeen": "2026-12-13T21:03:29.850Z"
         },
@@ -41117,15 +41290,6 @@
           "firstSeen": "2026-12-21T22:25:30.814Z"
         },
         {
-          "title": "Kore.ai — Funding, Revenue & Investors (2026) - Inc42",
-          "summary": "Kore.ai — Funding, Revenue & Investors (2026) Inc42",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YWjcyR3JzV2xkTWRUaFZQRWJ2TFNuZXZTUWdEYWluOXdiUzY5aDZqUGpzVkxrbzFsTnBSbEU4SDcycUV6WEU2Y2xB?oc=5",
-          "date": "2026-02-01T06:03:23.000Z",
-          "src": "Inc42",
-          "via": "googlenews",
-          "firstSeen": "2026-12-25T18:28:53.941Z"
-        },
-        {
           "title": "Microsoft's Maia AI chip ambitions might include an exclusive SK Hynix HBM3e memory deal - TechSpot",
           "summary": "Microsoft's Maia AI chip ambitions might include an exclusive SK Hynix HBM3e memory deal TechSpot",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTGdzQm9mXzRaMG12SlZBb1Z2ZGlKREY2WUk0TGlZcGVqUUE3OXJzcUw1bHBIMWtRWjFrUk5IX0Vqa3l2c3M4VWNXemF0dFdMNUhlcF9BMVJqdlRQTlRYRlpqa1ZvejQwUFBvLWNRNEpXRHY4b2lRUWlNM2UwaVRaTkRTSlZ1WXlIYmtCejFveGd2aG10TzZtXzhtamR0QXc?oc=5",
@@ -41205,6 +41369,15 @@
           "src": "SDxCentral",
           "via": "googlenews",
           "firstSeen": "2026-12-18T00:17:17.314Z"
+        },
+        {
+          "title": "Kore.ai — Funding, Revenue & Investors (2026) - Inc42",
+          "summary": "Kore.ai — Funding, Revenue & Investors (2026) Inc42",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YWjcyR3JzV2xkTWRUaFZQRWJ2TFNuZXZTUWdEYWluOXdiUzY5aDZqUGpzVkxrbzFsTnBSbEU4SDcycUV6WEU2Y2xB?oc=5",
+          "date": "2026-01-27T08:00:00.000Z",
+          "src": "Inc42",
+          "via": "googlenews",
+          "firstSeen": "2026-12-25T18:28:53.941Z"
         },
         {
           "title": "Kore.ai Secures Strategic Growth Investment from AllianceBernstein to Scale the Next Phase of Agentic Enterprise AI - Yahoo Finance",
@@ -42653,15 +42826,6 @@
           "firstSeen": "2026-12-24T18:26:59.144Z"
         },
         {
-          "title": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts - EU-Startups",
-          "summary": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts EU-Startups",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndtdE5nVFBsX3RQX0JlVlhpQ09PeC14VW1FVklvUUI4MDZpVGp0XzRDdGp6Slp1dFRXby1pNWI1enViYkFmb1hBbjRablJreVFfbU5wdWlVcm43aWtsRXA3MEVPVTJFaDRaOXFubkp2anJTU1pzdnZqUWlRQjYzUkdIYTU3MFZaOGFIRkY1SUxva3RORmFiTXBvdnhzU0p3clFLaVc5dWZvd29aNE15Z09fTy1MYVF5Qk52Q182ZHoxNUpJaURBUUVOcw?oc=5",
-          "date": "2026-12-07T12:15:10.000Z",
-          "src": "EU-Startups",
-          "via": "googlenews",
-          "firstSeen": "2026-12-21T22:25:30.814Z"
-        },
-        {
           "title": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital - Entrackr",
           "summary": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital Entrackr",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ1hRc09XRjBEWTFOYjZjOUVQZGtPS2hCUmNMbjJYN01mYk85a0pqXzYwMmc2YWFPZ0ZjWkFYeGpNVi13X0NUT3JSdVNZZDBYLWZJdUhINktZVV84S2N5Y1J1bzdEZXVYYWtsY0J2eDdOMTNsWktkb2V6MWZJZ1pMd0lEcURXN3ZwaVdMWkZHUTZTd2hNdzByWGJLNmd3a1BvdnfSAaIBQVVfeXFMTWdYUXNPV0YwRFkxTmI2YzlFUGRrT0toQlJjTG4yWDdNZmJPOWtKal82MDJnNmFhT2dGY1pBWHhqTVYtd19DVE9yUnVTWWQwWC1mSXVISDZLWVVfOEtjeWNSdW83RGV1WGFrbGNCdng3TjEzbFpLZG9lejFmSWdaTHdJRHFEVzd2cGlXTFpGR1E2U3doTXcwclhiSzZnd2tQb3Z3?oc=5",
@@ -42687,6 +42851,15 @@
           "src": "Sifted",
           "via": "googlenews",
           "firstSeen": "2026-12-22T13:49:48.897Z"
+        },
+        {
+          "title": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts - EU-Startups",
+          "summary": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts EU-Startups",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndtdE5nVFBsX3RQX0JlVlhpQ09PeC14VW1FVklvUUI4MDZpVGp0XzRDdGp6Slp1dFRXby1pNWI1enViYkFmb1hBbjRablJreVFfbU5wdWlVcm43aWtsRXA3MEVPVTJFaDRaOXFubkp2anJTU1pzdnZqUWlRQjYzUkdIYTU3MFZaOGFIRkY1SUxva3RORmFiTXBvdnhzU0p3clFLaVc5dWZvd29aNE15Z09fTy1MYVF5Qk52Q182ZHoxNUpJaURBUUVOcw?oc=5",
+          "date": "2026-12-07T08:00:00.000Z",
+          "src": "EU-Startups",
+          "via": "googlenews",
+          "firstSeen": "2026-12-21T22:25:30.814Z"
         },
         {
           "title": "Nigerian Cybersecurity Startup Aeon Raises Pre-Seed Funding to US$2mn - The Kenyan Wallstreet",
@@ -42752,15 +42925,6 @@
           "firstSeen": "2026-12-16T05:41:44.997Z"
         },
         {
-          "title": "Isomorph raises $3.5 million in seed funding round led by RTP Global - ET Entrepreneur",
-          "summary": "Isomorph raises $3.5 million in seed funding round led by RTP Global ET Entrepreneur",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTWZzVE1YLWZqa2ZacVhHRFUxRkpzQTExNEJSd3RyOVBCMS1ybjNPaExVMEZwUEpxQklHaGVqNjZMcGtrX09UMjBvV0d6ZGVRWDhhX2NxemdyYjBfNzdsN0xTQVhZdlB2MUxDZFM3ZXZxYWpka052b1dKTVRTQTdYRUlMMWJxcWVyVWhWU2UwaG5CNldDdnBRbXpPNm9lZ2JtTzZ4US1fbzZKLVFPRmY0alpIeDhaUm94Z0ZIZjBTZ2V2dF9uS2JiTkFibTRLUWRESXBiek4yRdIB3AFBVV95cUxPX1E4VVZyUWRLY0w4ZzJvekQ1cWt0NllsVmZxNDdOS2tGUUhqX3N3YVFfTjVPSjk3aVQ0a3FkYk1pd0VBR0dXWGhPenVlVFlyeTRDelE2R2VuUXV3LUVMOERJUDcwNmJReTNKWkRWMU81NlpPb2w0dnZCUFlObEoxSVdxS3I4SFoyaVY4NjJSc210Q3pNc1JLcVRhSF9XS2thbjNhbWZCd1lVTzY5X0lFdmNtaGQ2U2tvZ053NmsycmlTZTRnWG1HMjNGdTVNQTdJWTZmcFZpeUpxVk5i?oc=5",
-          "date": "2026-12-04T08:00:00.000Z",
-          "src": "ET Entrepreneur",
-          "via": "googlenews",
-          "firstSeen": "2026-12-25T18:28:53.941Z"
-        },
-        {
           "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds - Sifted",
           "summary": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds Sifted",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SOVdZZmFRWlA2RF9rOEhCMnU4VEMzV0NoVmxaM1hSWGJNcm1TSkI4aTlBYlRlWmdmUzVJVGk0d05aVDVQbkhjZlBLNlZ5ajNhNGFVVUFUU050ZGhlUGU2dG1sTUVNSGxibDBSbmpmMEp5UQ?oc=5",
@@ -42797,6 +42961,15 @@
           "firstSeen": "2026-12-23T18:48:04.756Z"
         },
         {
+          "title": "Isomorph raises $3.5 million in seed funding round led by RTP Global - ET Entrepreneur",
+          "summary": "Isomorph raises $3.5 million in seed funding round led by RTP Global ET Entrepreneur",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTWZzVE1YLWZqa2ZacVhHRFUxRkpzQTExNEJSd3RyOVBCMS1ybjNPaExVMEZwUEpxQklHaGVqNjZMcGtrX09UMjBvV0d6ZGVRWDhhX2NxemdyYjBfNzdsN0xTQVhZdlB2MUxDZFM3ZXZxYWpka052b1dKTVRTQTdYRUlMMWJxcWVyVWhWU2UwaG5CNldDdnBRbXpPNm9lZ2JtTzZ4US1fbzZKLVFPRmY0alpIeDhaUm94Z0ZIZjBTZ2V2dF9uS2JiTkFibTRLUWRESXBiek4yRdIB3AFBVV95cUxPX1E4VVZyUWRLY0w4ZzJvekQ1cWt0NllsVmZxNDdOS2tGUUhqX3N3YVFfTjVPSjk3aVQ0a3FkYk1pd0VBR0dXWGhPenVlVFlyeTRDelE2R2VuUXV3LUVMOERJUDcwNmJReTNKWkRWMU81NlpPb2w0dnZCUFlObEoxSVdxS3I4SFoyaVY4NjJSc210Q3pNc1JLcVRhSF9XS2thbjNhbWZCd1lVTzY5X0lFdmNtaGQ2U2tvZ053NmsycmlTZTRnWG1HMjNGdTVNQTdJWTZmcFZpeUpxVk5i?oc=5",
+          "date": "2026-12-03T08:00:00.000Z",
+          "src": "ET Entrepreneur",
+          "via": "googlenews",
+          "firstSeen": "2026-12-25T18:28:53.941Z"
+        },
+        {
           "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup - TechCrunch",
           "summary": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup TechCrunch",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdBcjRESlVfdURzRGtSbUx2UnAwSGZFVTdLeE5lWENtZlFpVUZJMlpzME5kb21tV3dhMVA2WVptcF9KYUs4UnJtdzcxMEVyMnVMWUdoQ0E2RXZJeHA4OG9kaFV1NFFqeTdXUGFwUUZySFNpeFRZZWk2dXdpMEJEWVUxWkcxM1hWeTZvV3lMdVhzaHpCY1pianY4ODZQVUYwck4tYmgyTFZ2NlhrajhPaXVsLXFyX01NYldNOWZFOHgxTXc?oc=5",
@@ -42831,6 +43004,15 @@
           "src": "Startbase",
           "via": "googlenews",
           "firstSeen": "2026-12-18T00:17:17.314Z"
+        },
+        {
+          "title": "ERC Awards 37 Extra 2026 Starting Grants Using Associated-Country Horizon Funds - CASRAI",
+          "summary": "ERC Awards 37 Extra 2026 Starting Grants Using Associated-Country Horizon Funds CASRAI",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXZjc2FZdzN6c0Fmb0Nra2VTcEdrWnREc3FfSXYzQkhxbVpHOGc5UEg1bGg2WXhrZUFiTWQwcDFhUUp2ZTVFRngzWEZSWWpsY3dCaUtUbXlNUmZrNzg2Q2ZYSHM4YjdqMENMUjFFQ1dOVG1VajMzMUNDcHNBWlU3MVh1Z0JGWTA5LTZERVZvN2pma2tPUG4ySA?oc=5",
+          "date": "2026-12-01T08:00:00.000Z",
+          "src": "CASRAI",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
         },
         {
           "title": "NeuralGarage raises $3 mn in series A round led by Navam Capital, Exfinity Ventures - ET Entrepreneur",
@@ -43200,6 +43382,15 @@
           "src": "it-daily.net",
           "via": "googlenews",
           "firstSeen": "2026-12-18T00:17:17.314Z"
+        },
+        {
+          "title": "MediPulse erhält 2,6 Millionen Euro für KI-gestützte Praxisverwaltung - Startbase",
+          "summary": "MediPulse erhält 2,6 Millionen Euro für KI-gestützte Praxisverwaltung Startbase",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWFRveHJyQTdZaVdfMzJDWU93WS1aaVVJRVZSVVBxb2VhaDdOc1drX1ZyR3JkS2pvVkQtdmdySGpfYVdxVVdVOFdSMTk3cnZjaFhMV054aWxtRjM3YVNhVzdscTYtTEFjMkFzRjdlTnVoaEgtWVMxRWJmM05DeXM2aTFYeWpGVENFWWo0TFlfUk5IMUpLaTNfZ3hIdk1lMVhFQ19lUw?oc=5",
+          "date": "2026-11-17T08:00:00.000Z",
+          "src": "Startbase",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
         },
         {
           "title": "Model ML is Europe's newest Unicorn with €227 million raise to put AI agents to work in finance makes - EU-Startups",
@@ -43704,6 +43895,15 @@
           "src": "Techstars",
           "via": "googlenews",
           "firstSeen": "2026-12-26T00:58:13.223Z"
+        },
+        {
+          "title": "European Deep Tech Funding: How to Sequence Grants and VC - The Recursive",
+          "summary": "European Deep Tech Funding: How to Sequence Grants and VC The Recursive",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNblA5c2xEME56cnZ3UlZVRlY0LTc3N0pObW1jc1k4VXpveVRwVk5RU0ljMmE0T2pQLUFtWEZxNFRXNGtxZld0TVMwNnJDS2phQ0FPanRCR1ZuM0xxMmFXVGVidDFlOTJQSWFwYXFOcWlHQVpzc3dmY1ViSHJaUkJZNDYwRm1pRVRIY0Z0VXgtN0xHazRERnRMTUdvczNuOWtuV1VKNWlPYlBxYzhmNHc?oc=5",
+          "date": "2026-10-21T07:00:00.000Z",
+          "src": "The Recursive",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
         },
         {
           "title": "ERC Starting Grant success rate likely to fall to 4.8% - Science|Business",
@@ -45602,6 +45802,42 @@
       "label": "More on AI 🪩",
       "items": [
         {
+          "title": "AI toys win hearts in China despite safety concerns - The Japan Times",
+          "summary": "AI toys win hearts in China despite safety concerns The Japan Times",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFp5dVB6Tk53ZEFnbnRYMnc1QnJScGJ2Q25qWnJhT1hiSG4yeVYwcGpyRkFYYmM5N0dGSEs4WjhvTVdCOFRWUXlwTkJuNTg1bmpuRkVUdUF0aHlnYVFpR1dVMWE3bnhGeFJIMzhYS241eW8zTEhsTVFNQXNJUkFyT1hFZVZWMVpaNWtPag?oc=5",
+          "date": "2026-12-26T23:55:00.000Z",
+          "src": "The Japan Times",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
+          "title": "Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show - FOX One",
+          "summary": "Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show FOX One",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaklORFR3bGJxRXRpMkRUSmUyVXViV3FxbTdUejZ1bW1lUUJYQTUwM0lmVm80ZkxHVmJFc0xVTFkwVTN3SXJLNHoxM0pNSlA3eFVwbDdYWnAzVk1XZ3ZoM2ZsMVZ2SWE0eEVzUzRVbzdjVkQzSWFRaXNwMUItbkZLYk9lRS0wZ19ndGFqYnFrWm5hZ1RMaW9WY3Q4OWhDelNnZm0wRjJSVkViRGFleUR2cnB6Ql84UWVG?oc=5",
+          "date": "2026-12-26T23:51:22.000Z",
+          "src": "FOX One",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
+          "title": "Watch David Kennedy warns AI regulation could give China a major edge - The Big Weekend Show - FOX One",
+          "summary": "Watch David Kennedy warns AI regulation could give China a major edge - The Big Weekend Show FOX One",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHIzcF9GdXcwOUlvVmdNVVZmS3RwU0diTmFTc3pGZXZBQUdlWm80cUFyOFRMX1ZzUTV4STlwMV9WZHJWV2cwQ3ExRi1oaWdKaEwwdGtHejIyTzY1YXY5aEtXckVmOUNueHd6YWtyS1hFNE5FTkFvOWxCZW1EZ2lubnVEUm1zVGFXcDVJU3dyYXdnX1dNaDdUNmZIT3haLXhLd2lLM3poRGtyTUFwMVQ2VDA2aGZjUQ?oc=5",
+          "date": "2026-12-26T23:49:13.000Z",
+          "src": "FOX One",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
+          "title": "AI Chips 2027: Nvidia Has Ordered $203B, 4x Two Rivals - FourWeekMBA",
+          "summary": "AI Chips 2027: Nvidia Has Ordered $203B, 4x Two Rivals FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ia3l4Y3RjNjJ5MmRyMDlJRC1JUkFmSUVoYjVxR1dxZ2hGcTR4QXZoVE5PYVZyaDJsQTI0ZjF3LTVvaXFFMHZqelBpcTJqd0ZPaC1GOTRldkllRC10VWM1WW9nZEZaNzliLVNRbThn?oc=5",
+          "date": "2026-12-26T22:40:57.000Z",
+          "src": "FourWeekMBA",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
           "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
           "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
           "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -45609,15 +45845,6 @@
           "src": "TechCrunch AI",
           "via": "rss",
           "firstSeen": "2026-12-26T21:30:39.734Z"
-        },
-        {
-          "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
-          "summary": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
-          "date": "2026-12-26T20:37:25.000Z",
-          "src": "The New York Times",
-          "via": "googlenews",
-          "firstSeen": "2026-12-25T18:28:53.941Z"
         },
         {
           "title": "White House, Democrats to clash over AI policy in 120th Congress - Carolina Coast Online",
@@ -45647,20 +45874,20 @@
           "firstSeen": "2026-12-26T21:30:39.734Z"
         },
         {
+          "title": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer",
+          "summary": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips Observer",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IdndrREhXSF9zLWJTem54bW0tVGROeUpqWkdqOTZkRDJsdlVUZDV1bVVhZFE5dEZLUXdHaXBvLUF6dkR3cVZiZUVMWWhEQjFLUHQ2MjdWMWk1M3ZxeG1TTmMzZWxIYnd4aFM2Z0Q5Y2k?oc=5",
+          "date": "2026-12-26T19:31:29.000Z",
+          "src": "Observer",
+          "via": "googlenews",
+          "firstSeen": "2026-12-26T21:30:39.734Z"
+        },
+        {
           "title": "AI Safety Measures Workarounds Reported - App Developer Magazine",
           "summary": "AI Safety Measures Workarounds Reported App Developer Magazine",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRVVRR0dVMWFxUXNlVzBYalk2S3VmM3FrenNsUHJXWXVCeEtGV1hHN01yeFRQNDh6dGJJZWtuTENTV0ttUU00Yll5YmNjX2JBT0RQLVR0b1UyVjdoSzU5V3p1WTJRUWp4WThjNjY2NU5ITkdpdk55cHRnYWFYZw?oc=5",
           "date": "2026-12-26T19:30:30.000Z",
           "src": "App Developer Magazine",
-          "via": "googlenews",
-          "firstSeen": "2026-12-26T21:30:39.734Z"
-        },
-        {
-          "title": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer",
-          "summary": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips Observer",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IdndrREhXSF9zLWJTem54bW0tVGROeUpqWkdqOTZkRDJsdlVUZDV1bVVhZFE5dEZLUXdHaXBvLUF6dkR3cVZiZUVMWWhEQjFLUHQ2MjdWMWk1M3ZxeG1TTmMzZWxIYnd4aFM2Z0Q5Y2k?oc=5",
-          "date": "2026-12-26T19:30:00.000Z",
-          "src": "Observer",
           "via": "googlenews",
           "firstSeen": "2026-12-26T21:30:39.734Z"
         },
@@ -45753,6 +45980,15 @@
           "src": "saastr.com",
           "via": "googlenews",
           "firstSeen": "2026-12-26T21:30:39.734Z"
+        },
+        {
+          "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
+          "summary": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
+          "date": "2026-12-26T15:30:00.000Z",
+          "src": "The New York Times",
+          "via": "googlenews",
+          "firstSeen": "2026-12-25T18:28:53.941Z"
         },
         {
           "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance - heise online",
@@ -45872,15 +46108,6 @@
           "firstSeen": "2026-12-26T17:28:48.142Z"
         },
         {
-          "title": "Workers don't want to be AI's fall guy - Axios",
-          "summary": "Workers don't want to be AI's fall guy Axios",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5",
-          "date": "2026-12-26T11:58:12.000Z",
-          "src": "Axios",
-          "via": "googlenews",
-          "firstSeen": "2026-12-26T17:28:48.142Z"
-        },
-        {
           "title": "Anthropic preaches AI safety. Its own agents are slipping past the guards. - Yahoo Tech",
           "summary": "Anthropic preaches AI safety. Its own agents are slipping past the guards. Yahoo Tech",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEstTHdVRWpodF9NNWRuMjh6WUoyTFFWdkxsaHFUTGNkb2ZQZkJPN2VCRGttYWJLUkJVN0Jnbzl4TlprTHU4QW9nbDJhZ3ZnWkFUSjl3SUxZU0VLRFl5T1RHTDBzcnVBMTdkVTlLZ2dtRUlhSmFYVFNBeEV2ekZhMjdpNE15WTZBUXUxSmdjUlBTLVU?oc=5",
@@ -45896,6 +46123,15 @@
           "date": "2026-12-26T11:32:50.000Z",
           "src": "The Decoder",
           "via": "rss",
+          "firstSeen": "2026-12-26T17:28:48.142Z"
+        },
+        {
+          "title": "Workers don't want to be AI's fall guy - Axios",
+          "summary": "Workers don't want to be AI's fall guy Axios",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5",
+          "date": "2026-12-26T11:01:13.000Z",
+          "src": "Axios",
+          "via": "googlenews",
           "firstSeen": "2026-12-26T17:28:48.142Z"
         },
         {
@@ -46106,15 +46342,6 @@
           "firstSeen": "2026-12-26T17:28:48.142Z"
         },
         {
-          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
-          "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-          "date": "2026-12-26T05:01:53.000Z",
-          "src": "Reuters",
-          "via": "googlenews",
-          "firstSeen": "2026-12-25T09:58:52.827Z"
-        },
-        {
           "title": "TechCrunch Dubs 2026 the Year of 'AI Pace-Quitting' as 16+ Safety Researchers Exit OpenAI, Anthropic and DeepMind - AI Weekly",
           "summary": "TechCrunch Dubs 2026 the Year of 'AI Pace-Quitting' as 16+ Safety Researchers Exit OpenAI, Anthropic and DeepMind AI Weekly",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWS1ST1ZrNDRfeHVOX1JaNEdCd0RiUTIyakpIaUdBV0R5cjdOSVMwNTE3UnR6Y0J1WkEwX2NNR0MxMElsM3N1cEE2VjdUNmlvNVhfVEJRV1NZS2NrZ0ctcmdvY0wtcjlmV285U0JiNGowYTZ3dGFTanZsR29pSDZya1BqZDNaY21QV012MWRaeVNwSklNNVdTOUxqMlF3YlJDX1pKZE1aNVRBQQ?oc=5",
@@ -46192,6 +46419,15 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
           "date": "2026-12-25T21:18:05.000Z",
           "src": "Reuters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-25T18:28:53.941Z"
+        },
+        {
+          "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+          "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+          "date": "2026-12-25T20:12:00.000Z",
+          "src": "Mashable",
           "via": "googlenews",
           "firstSeen": "2026-12-25T18:28:53.941Z"
         },
@@ -46293,15 +46529,6 @@
           "src": "Golem.de",
           "via": "googlenews",
           "firstSeen": "2026-12-26T00:58:13.223Z"
-        },
-        {
-          "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-          "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
-          "date": "2026-12-25T16:59:18.000Z",
-          "src": "Mashable",
-          "via": "googlenews",
-          "firstSeen": "2026-12-25T18:28:53.941Z"
         },
         {
           "title": "Gen Z’s love affair with AI is hitting a wall - The Hill",
@@ -46583,6 +46810,15 @@
           "firstSeen": "2026-12-25T18:28:53.941Z"
         },
         {
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+          "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+          "date": "2026-12-25T09:49:37.000Z",
+          "src": "Reuters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-25T01:07:40.986Z"
+        },
+        {
           "title": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
           "summary": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltunweiterlesen auf t3n.de",
           "link": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -46727,10 +46963,10 @@
           "firstSeen": "2026-12-25T09:58:52.827Z"
         },
         {
-          "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? - Reuters",
-          "summary": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
-          "date": "2026-12-25T06:09:28.000Z",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+          "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+          "date": "2026-12-25T06:03:00.000Z",
           "src": "Reuters",
           "via": "googlenews",
           "firstSeen": "2026-12-25T09:58:52.827Z"
@@ -46754,11 +46990,11 @@
           "firstSeen": "2026-12-25T09:58:52.827Z"
         },
         {
-          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WSMV",
-          "summary": "Trump says he will sign bill curbing China’s access to advanced US computing chips WSMV",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFJsSXRhUTNuTkt4TnFENnVtcFlHNWdGdVZhaklWRmpFX19EQXpVSUhpQ0pDOTA3MFFxRUwwNkVHWmpZdXBuVE5MMWowMlpTSDdxcmhfN1RFdWExbm9CMmxUSU5YWnBNVXU3cnNMRG95NHktTnFyMFd2YjB2Ql9kQVVMZDl2R0ZXRURYNWdFUldXMW9VaXM0OXNmcHo2T0ZVVFMyN2Rvd1cxZTB3RFc2aNIBxAFBVV95cUxOOWppXzgtNms1b2hGVnhnMThtZFVJaGlYSi1oMURadGl2RnpnTHJxVWkwZzNKTHppdWhYWHVvdVljYkl1S1paU2E0SE5IaEN5bGxZS013cDZDS3gzMTBUeHRqRDg0TG13RnNyVFcwOFdiaUJiRmUySnRCcU92a3JGZ1Ryek9qcmxBX3drTnZHMjlyUjhPZ3VhcWtJa1F2MVhQUnNydTViY3BiY2VCMDA3QTk1aDF1X3dQUldoUlZYMVVtTy1I?oc=5",
+          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WVLT",
+          "summary": "Trump says he will sign bill curbing China’s access to advanced US computing chips WVLT",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPak14d3BqWWlobnZqQ3pEME1URUdEZVlvYzl3N0N6XzllUlU2VFlOZUJsT0xnYVZaaThBTTYwekp2U0dGX3RnQ0RnaUhwaUFSRUVaWG44bkl5YUlPRTUtS1pOYl9tR3dNUk9JcUl6cTM4LUZMalppY25sQVVqSGQ4Z1ZDbVNPcWFJblNFNFV6RzlUQkhrem9yQTNsSDRMd0lzY3A2QkE1dFFlSS1LWDhz0gHDAUFVX3lxTE5nUGdiMUl4YjdUdGR2UFlLb0pWT2tPTUpMSWZZU2JmOWlFanQyaFlEdGZiaGs0OHlldDl2REdELUFpcHVFb01aRzJWUG4tU3hUQ1JaZmVUckZXaTQxdFEzVjNwcllMTWI5eEs1NnRsaC0tVEtSNTRLdGpTN2U3dXU1eU14SWt1MklJa3lNeWc1UW9aSHdlVVFQOW5NblF2dDFqZzJyWU9NZWF5OTVJT1RjNGtlOTJMWmQ0NUhJdXVxUWllOA?oc=5",
           "date": "2026-12-25T05:19:00.000Z",
-          "src": "WSMV",
+          "src": "WVLT",
           "via": "googlenews",
           "firstSeen": "2026-12-25T01:07:40.986Z"
         },
@@ -46768,6 +47004,15 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
           "date": "2026-12-25T05:06:03.000Z",
           "src": "Al Jazeera",
+          "via": "googlenews",
+          "firstSeen": "2026-12-25T09:58:52.827Z"
+        },
+        {
+          "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? - Reuters",
+          "summary": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
+          "date": "2026-12-25T05:04:00.000Z",
+          "src": "Reuters",
           "via": "googlenews",
           "firstSeen": "2026-12-25T09:58:52.827Z"
         },
@@ -46806,15 +47051,6 @@
           "src": "Military Watch Magazine",
           "via": "googlenews",
           "firstSeen": "2026-12-24T18:26:59.144Z"
-        },
-        {
-          "title": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations - The New York Times",
-          "summary": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
-          "date": "2026-12-24T23:34:00.000Z",
-          "src": "The New York Times",
-          "via": "googlenews",
-          "firstSeen": "2026-12-25T01:07:40.986Z"
         },
         {
           "title": "Defense AI Startup Newtype Industries Raises Pre-Series A, Establishes Finland Base to Target US and European Markets - BigGo Finance",
@@ -46934,6 +47170,15 @@
           "firstSeen": "2026-12-25T09:58:52.827Z"
         },
         {
+          "title": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations - The New York Times",
+          "summary": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
+          "date": "2026-12-24T20:17:35.000Z",
+          "src": "The New York Times",
+          "via": "googlenews",
+          "firstSeen": "2026-12-25T01:07:40.986Z"
+        },
+        {
           "title": "AI Firms Set Dec. 31 Date for Safety Assessors - CASRAI",
           "summary": "AI Firms Set Dec. 31 Date for Safety Assessors CASRAI",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT25XTmlsQWk1T3hRMndPVDF6VjE0b3Z6RTNtRGFhMEZoT0QtVThpQ2FfS3huNW5BOWNrdDB4UFM1YzhfbExvaFlxTHEyUTFLZDZiVXNDRmdQV0pGcXpWWjlHUVB6QU1scDRoNTk4d1hGMGVfN1c3LVlMZTVMMXhRYnJhTW50aEJaQ09HelVPNFI?oc=5",
@@ -47031,15 +47276,6 @@
           "src": "The Verge AI",
           "via": "rss",
           "firstSeen": "2026-12-24T18:26:59.144Z"
-        },
-        {
-          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-          "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-          "date": "2026-12-24T17:56:00.000Z",
-          "src": "Reuters",
-          "via": "googlenews",
-          "firstSeen": "2026-12-25T01:07:40.986Z"
         },
         {
           "title": "Software-Singularität könnte Planung zum Engpass machen - Golem.de",
@@ -47220,15 +47456,6 @@
           "src": "heise online",
           "via": "googlenews",
           "firstSeen": "2026-12-26T21:30:39.734Z"
-        },
-        {
-          "title": "A liberal coalition pledges to make 2028 candidates commit to AI regulation - The Detroit News",
-          "summary": "A liberal coalition pledges to make 2028 candidates commit to AI regulation The Detroit News",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdzhpcDNPdHVGWTV6bzdNcWpDbkF6a3BUS0xVLXJSUGd4ZXkzalkyYWxqUk91Y0c5Z25sZWFXVlBFd1ptS2w1QjVfbS0yWlh3Z3ZWbWc2RjlpVDVaS29uQVl2eXJ5NUp4UkZoVkliWW5xMlB5ZnZ0YUI3ZXM4REc1bFRVTmppNDdYb2lRWFlTX2owS3hyRG5pVE5QMGtxbldZd3d6RmM1aC1LWV9CbHZxcjdydDUxNFRIdjlRUGtVZzNZTW01MFBWSmRWM2JLTnJoUXNJcERB?oc=5",
-          "date": "2026-12-24T14:17:00.000Z",
-          "src": "The Detroit News",
-          "via": "googlenews",
-          "firstSeen": "2026-12-24T18:26:59.144Z"
         },
         {
           "title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding - Business Insider",
@@ -47425,6 +47652,15 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2tib2t0VlpROEt6Wmx3M0dIeUdUaF8zdEZISlRNN2YyMmgwX2dyRlFjVHBNbWtWTHRlaDkzQ1FIWHJ6R3hzYndDd0pyQ3ljVnFMX3Q3TXNZSVEtb1BtelJGbDNBaWlUNkZ1aEpidmY4YkhKODR2bjE3Smdua3BFWGdUWTJQcmppeTh5VEE0MWc1WjNNRFBnb3VR?oc=5",
           "date": "2026-12-24T10:02:02.000Z",
           "src": "Golem.de",
+          "via": "googlenews",
+          "firstSeen": "2026-12-24T18:26:59.144Z"
+        },
+        {
+          "title": "A liberal coalition pledges to make 2028 candidates commit to AI regulation - The Washington Post",
+          "summary": "A liberal coalition pledges to make 2028 candidates commit to AI regulation The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWFKUUhJa293QTQyNmxrcWlWZ19zalZnUDQ0aHdnU1IxLTNNTzAyUkNsMzE0VG9YNzRjd1VQTWFtSTh5REZmeWh3RVR1bkx6OENIY05GUVluVkx4ZnRXUjlOUzg0YjA5QXAzWWlSVHdTS2Qxd0lBX3VUQ3JOTkQxa2xIUEJCTTBXa1RhNjFfbm9qOEUwVkZfeHJLbHdaajJGTGs5SG1rd0hxbU80SGhJeFRfOW5qSTJxeGJnMi13?oc=5",
+          "date": "2026-12-24T10:01:57.000Z",
+          "src": "The Washington Post",
           "via": "googlenews",
           "firstSeen": "2026-12-24T18:26:59.144Z"
         },
@@ -47758,6 +47994,15 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekd2M1QxSE5jYmtMVEhLMXNEaS1KeUk3Z1EzNVphNl8tR3lWYkNqOFNjM0ZDYXB6Mm0tNnpRRm14YzJ3OEdlVzh3djZZUFlJVkhqWWNGUFhLRGd0bmVUbzNhY1NNVFJDYmxwSnlndW84TDRhOWVwcVlJdjA5QXFfSHN4LVUwaGZGUGI4aWNVTHk1UHYyZmctTF9USERLRzlyMnAwSk9iOTlGWG9UR09mSWNrZDBTb1c1MDBFVg?oc=5",
           "date": "2026-12-24T02:06:11.000Z",
           "src": "Open Magazine",
+          "via": "googlenews",
+          "firstSeen": "2026-12-24T09:56:34.282Z"
+        },
+        {
+          "title": "A Sonnet for Another Machine - OpenAI",
+          "summary": "A Sonnet for Another Machine OpenAI",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+          "date": "2026-12-24T02:03:54.000Z",
+          "src": "OpenAI",
           "via": "googlenews",
           "firstSeen": "2026-12-24T09:56:34.282Z"
         },
@@ -48246,15 +48491,6 @@
           "src": "Unite.AI",
           "via": "googlenews",
           "firstSeen": "2026-12-23T18:48:04.756Z"
-        },
-        {
-          "title": "A Sonnet for Another Machine - OpenAI",
-          "summary": "A Sonnet for Another Machine OpenAI",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-          "date": "2026-12-23T16:17:42.000Z",
-          "src": "OpenAI",
-          "via": "googlenews",
-          "firstSeen": "2026-12-24T09:56:34.282Z"
         },
         {
           "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -50273,6 +50509,15 @@
           "firstSeen": "2026-12-22T20:42:56.904Z"
         },
         {
+          "title": "EU hits back at US over AI chips: 'All options on the table' after MATCH Act - Ink.com",
+          "summary": "EU hits back at US over AI chips: 'All options on the table' after MATCH Act Ink.com",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNenB6YmdMWnpPNG4wNnoyNmlVMjNRcGpHYzBqRWpjY0FtN0NkNlU4LXNKV0EyNUs5QndjRnRlVjZnZ3F0SDJnVzBTMjlGZTQtbFVKUXN2YUxjZC1ZdUpGTkk5NGloZEM5aFpnSU5lb0FRLUNPejBSZkduM00xNWVBSHRuZjhHQTJkZWc?oc=5",
+          "date": "2026-12-22T13:42:00.000Z",
+          "src": "Ink.com",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
           "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand - Tom's Hardware",
           "summary": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand Tom's Hardware",
           "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNRlMxaTQ1elgxQzNtWnhOT1J2XzRKb2VfZmhLaVdsNTNaeGIwbExZVlpXMWxJM0FQZ3F2Z3NvRC1oSXFrN1hYWUUzTGF0aDZtbk1lRWpsWnZFYjBMRWdBRTd4NEo1LVlQWl8wX0Y5US12akFoUkI1UTJZNmNLRUkxWUlnTzdCclQ0eXh1c0wzakE5T1o0OGJMcFBvUjd6a3JWT0VZWTVDYXJDVG5ucVNvb2N1dEFVWURFUjhXRVg0OWlNc1NOcTBsNUo0OGptc0xVR3Vwd1pTN3h1dF82NkJyVzl4U3djbE1hTjdmNERsZERKOGFVa2RyM0g1bENPeVdyVlYzY045eHZJMGJQa0tnSmJjRXIxbXJ0MHpwNmt4cUxLYVU3T0YtVEE4dnBaaTh0cEExdVdBcnZEdDd5bnhfS3N3UUFXZG9OaWFlNUdBcw?oc=5",
@@ -52134,6 +52379,15 @@
           "src": "MediaPost",
           "via": "googlenews",
           "firstSeen": "2026-12-21T22:25:30.814Z"
+        },
+        {
+          "title": "Keine Interessanten Perspektiven: \"Interviews mit Technik-CEOs sind nutzlos\" - Golem.de",
+          "summary": "Keine Interessanten Perspektiven: \"Interviews mit Technik-CEOs sind nutzlos\" Golem.de",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUdJVWNqMWR5am9Mek1rSDlDemhDS2VaMTZEMUJROXkyclNaQldEcnowbUdXZW1fT3VBempORERMbzZmN1AxU054S1pvVHdiRXVzeDY2MHNoenJNbnBrYWtpODVJRGhuemh1TFdQcWdhUXJaYy1lMTlDdUZxTmFYeFY5WS10RVJFb1pucEtsUWh0NzJSSTA5VlF3UnRMbEFsaTBtTjRxSlFwYWNUWDJFZUx3XzlqQmM?oc=5",
+          "date": "2026-12-21T15:09:01.000Z",
+          "src": "Golem.de",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
         },
         {
           "title": "Trane bets on AI data center demand with $6.75 billion Baltimore Aircoil buyout - Reuters",
@@ -57131,15 +57385,6 @@
           "firstSeen": "2026-12-18T00:17:17.314Z"
         },
         {
-          "title": "3 European AI Stocks For Data Center Chip Demand - Yahoo Finance",
-          "summary": "3 European AI Stocks For Data Center Chip Demand Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWRUVmZRQ09kcC1wVUZIaG5xOHM1SW5mVGVFLTFfN253SEN2WFZIZnVKRHlCUnpRVFJZZzA0a1hySmNfbTZ6TF91OEw4clBhVkd5UDZIMEZpTVh5RnRNYmRPcE1BWWZwR19GeDRWcTNLeVczSURlanowd1dHSjFxX0J2MG83YWlZcERpRlBpT2RVbUU?oc=5",
-          "date": "2026-12-17T17:14:56.000Z",
-          "src": "Yahoo Finance",
-          "via": "googlenews",
-          "firstSeen": "2026-12-17T19:35:06.576Z"
-        },
-        {
           "title": "Newsweek files class action against OpenAI over AI training - Reuters",
           "summary": "Newsweek files class action against OpenAI over AI training Reuters",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWktuTzFxLW05VVE4R0cwemlUb3J3X2tfT29UYnlITXpvSzRlY0h0cEJDc3NnM3dTbTh1Vy1RWm5BOTFkaGo4RGN5TjduMkNwSEROLWJSSkpmbk5fQ2JUU2g0MHEyNExScjc5NzBRSlBzYUFWZ3lhMU1FV2VYcFBid0QxSTQtZG1RbXp1T1p5VjJmLWlvNkQzZUlkWlVSSC1QZTJ5QWhNLXBWSGZiaWRNM2xR?oc=5",
@@ -58175,15 +58420,6 @@
           "firstSeen": "2026-12-17T12:37:12.084Z"
         },
         {
-          "title": "European Firms Seek Business Value from Google Cloud AI - Yahoo Finance",
-          "summary": "European Firms Seek Business Value from Google Cloud AI Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGRINWpZRFBqYVVhMjQzUlFVSkg2aUJrd2tRUzhkNVVaUjFNUW9udDc3dk9DUmQ0eGt0aF80c2M3a1VyeE5EN1Zha2YtNzFOOUxDSnI3clNNSXF5TGJOWlpsLWNsUFloclYxSHdVbFpaZzktanF0U3EwOXE0QXYxdmxDOE9fam1jZzU2b3JLLXF1RjBpOWtPZGlEXzV1UkU?oc=5",
-          "date": "2026-12-17T09:00:00.000Z",
-          "src": "Yahoo Finance",
-          "via": "googlenews",
-          "firstSeen": "2026-12-17T12:37:12.084Z"
-        },
-        {
           "title": "OAASIS raises €4.5M to scale AI-native supply chain planning",
           "summary": "OAASIS, a provider of AI-native supplychain planning software, has raised €4.5 million in follow-on funding from HGTInvest to further develop its technology and accelerate its expansion acrossEurope a...",
           "link": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
@@ -58274,6 +58510,15 @@
           "firstSeen": "2026-12-17T12:37:12.084Z"
         },
         {
+          "title": "3 European AI Stocks For Data Center Chip Demand - Yahoo Finance",
+          "summary": "3 European AI Stocks For Data Center Chip Demand Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWRUVmZRQ09kcC1wVUZIaG5xOHM1SW5mVGVFLTFfN253SEN2WFZIZnVKRHlCUnpRVFJZZzA0a1hySmNfbTZ6TF91OEw4clBhVkd5UDZIMEZpTVh5RnRNYmRPcE1BWWZwR19GeDRWcTNLeVczSURlanowd1dHSjFxX0J2MG83YWlZcERpRlBpT2RVbUU?oc=5",
+          "date": "2026-12-17T08:00:00.000Z",
+          "src": "Yahoo Finance",
+          "via": "googlenews",
+          "firstSeen": "2026-12-17T19:35:06.576Z"
+        },
+        {
           "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
           "summary": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
@@ -58281,6 +58526,15 @@
           "src": "Reuters",
           "via": "googlenews",
           "firstSeen": "2026-12-17T05:05:18.965Z"
+        },
+        {
+          "title": "European Firms Seek Business Value from Google Cloud AI - Yahoo Finance",
+          "summary": "European Firms Seek Business Value from Google Cloud AI Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGRINWpZRFBqYVVhMjQzUlFVSkg2aUJrd2tRUzhkNVVaUjFNUW9udDc3dk9DUmQ0eGt0aF80c2M3a1VyeE5EN1Zha2YtNzFOOUxDSnI3clNNSXF5TGJOWlpsLWNsUFloclYxSHdVbFpaZzktanF0U3EwOXE0QXYxdmxDOE9fam1jZzU2b3JLLXF1RjBpOWtPZGlEXzV1UkU?oc=5",
+          "date": "2026-12-17T08:00:00.000Z",
+          "src": "Yahoo Finance",
+          "via": "googlenews",
+          "firstSeen": "2026-12-17T12:37:12.084Z"
         },
         {
           "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
@@ -65240,6 +65494,15 @@
           "firstSeen": "2026-12-26T09:31:32.936Z"
         },
         {
+          "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg.com",
+          "summary": "European Stocks Fall Most in Three Weeks on Mounting AI Fears Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZSaWM3TUlZWUVUOVVVeTlNeUtkNXFPbzI5TFlNRmE2UTNHcTZPMjR6UE1QTWN5Q3hrODk1cERYTkRRUlFNd0NhQm52VnRSdmNya2NvdGpOcVYyOHA2NWtCOVR6QTkzTzB3ZEVLMHVnRlcwcEdkUS1iTERua2VkUUlZdWpOZzRsTjJKb1Y4eFkwWVVZWVFIUFVCRjJFRXAzend0dllHNUtDbnVvYU9qNkpn?oc=5",
+          "date": "2026-12-11T08:00:00.000Z",
+          "src": "Bloomberg.com",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
+        },
+        {
           "title": "Global Stocks Fall as Risk-Off Sentiment Sets In - Morningstar",
           "summary": "Global Stocks Fall as Risk-Off Sentiment Sets In Morningstar",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3JvQ0hmdXpzd1YzLVMtTjVma3RtYmdOeWNQd3k0RVEzaVFRMmU5djFVN1JoUlVuQmQ2NGZhNlVOUGFhcG5UVlZZNXlYTXA5QTBZVk01bjBUMnpteDZRemVOaUIxakZiQnM1YUJZdTFNTzNMbms5U1BGZEMtcHdtcDFCTWNsR1V1eGhuNmlxYk8?oc=5",
@@ -65735,11 +65998,11 @@
           "firstSeen": "2026-12-18T17:29:45.506Z"
         },
         {
-          "title": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch - Euronews.com",
-          "summary": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch Euronews.com",
+          "title": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch - Euronews",
+          "summary": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch Euronews",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXZTTDAxaWQzazBhM0xLQ3c3N1ExLVc5MFNvS1BRQVBlVWxHT0wxN1l1VjFfQjNNdktHblZIZDIyd0RTU2pvaHVoX2NwVjY4X3FGTFN3SGFRQUppdTFSMjVZazRCSGtianhyeGVqSFJkdVdsVnVVS0dicUZaNEFreHBQWkZrNUQxWXdWOXZLcXBTV1d1REtYd1htbmEzVE02djB3RGQyLWRJV3JU?oc=5",
           "date": "2026-12-02T08:00:00.000Z",
-          "src": "Euronews.com",
+          "src": "Euronews",
           "via": "googlenews",
           "firstSeen": "2026-12-18T00:17:17.314Z"
         },
@@ -66291,6 +66554,15 @@
           "src": "EPP Group in the European Parliament",
           "via": "googlenews",
           "firstSeen": "2026-12-17T19:35:06.576Z"
+        },
+        {
+          "title": "In China, the AI bubble has already burst - Reuters",
+          "summary": "In China, the AI bubble has already burst Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnhLb1ZGYUdnbENkWmMyZDZqTHlsckJwbEsxWVZGTnI5U2lPcFNXLXFoYmRRZm1rU2NWREZrWGVRblRES2FmdkwtUVIzMDlTS2N4ZW5vNno1Y2JCR1FzclhmdUVBOU5jMElCd2FwTlN1VzdfOU94YXlFc2VSWmRObXZyMVhyNnlf?oc=5",
+          "date": "2026-10-27T07:00:00.000Z",
+          "src": "Reuters",
+          "via": "googlenews",
+          "firstSeen": "2026-12-27T04:52:50.919Z"
         },
         {
           "title": "KI-Startup-Dichte - Institut der deutschen Wirtschaft (IW)",
@@ -67605,7 +67877,7 @@
         },
         {
           "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-          "summary": "Authors: Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu Upvotes: 9 Summary: Recent advances in 3D…",
+          "summary": "Authors: Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu Upvotes: 10 Summary: Recent advances in 3…",
           "link": "https://arxiv.org/abs/2612.39800",
           "date": "2026-12-23T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
@@ -67614,7 +67886,7 @@
         },
         {
           "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-          "summary": "Authors: Maxim Divilkovskiy Upvotes: 9 Summary: Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Steps…",
+          "summary": "Authors: Maxim Divilkovskiy Upvotes: 10 Summary: Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Step…",
           "link": "https://arxiv.org/abs/2612.38130",
           "date": "2026-12-23T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
@@ -67659,7 +67931,7 @@
         },
         {
           "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-          "summary": "Authors: Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu, Lue Fan, Chunchao Guo, Tengfei Wang, Zhaoxiang Zhang Upvotes: 36 Summary: Generative world modeling transforms limited observations into a co…",
+          "summary": "Authors: Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu, Lue Fan, Chunchao Guo, Tengfei Wang, Zhaoxiang Zhang Upvotes: 37 Summary: Generative world modeling transforms limited observations into a co…",
           "link": "https://arxiv.org/abs/2612.39578",
           "date": "2026-12-23T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
@@ -68199,7 +68471,7 @@
         },
         {
           "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-          "summary": "Authors: Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu, Fenglin Liu, Lei Clifton, David A. Clifton Upvotes: 7 Summary: A safety monitor may need to check the same conversation for several behaviours, including…",
+          "summary": "Authors: Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu, Fenglin Liu, Lei Clifton, David A. Clifton Upvotes: 8 Summary: A safety monitor may need to check the same conversation for several behaviours, including…",
           "link": "https://arxiv.org/abs/2612.37326",
           "date": "2026-12-22T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
@@ -68712,7 +68984,7 @@
         },
         {
           "title": "Omni-Agent: Harnessing Agents for Any Modality",
-          "summary": "Authors: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu Upvotes: 31 Summary: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and sei…",
+          "summary": "Authors: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu Upvotes: 65 Summary: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and sei…",
           "link": "https://arxiv.org/abs/2612.35524",
           "date": "2026-12-21T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
@@ -68865,7 +69137,7 @@
         },
         {
           "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-          "summary": "Authors: Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai Upvotes: 72 Summary: Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during s…",
+          "summary": "Authors: Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai Upvotes: 77 Summary: Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during s…",
           "link": "https://arxiv.org/abs/2612.32186",
           "date": "2026-12-19T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
@@ -68874,7 +69146,7 @@
         },
         {
           "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-          "summary": "Authors: Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, Jiamin Wang, Xu Wang, Shibo Zhang, Yuhan Xie, Shuhong Liu, Ning Zhou, Ziteng Cui Upvotes: 7 Summary: Dark matter direct-detection experiments reconstruct…",
+          "summary": "Authors: Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, Jiamin Wang, Xu Wang, Shibo Zhang, Yuhan Xie, Shuhong Liu, Ning Zhou, Ziteng Cui Upvotes: 8 Summary: Dark matter direct-detection experiments reconstruct…",
           "link": "https://arxiv.org/abs/2612.31909",
           "date": "2026-12-19T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
@@ -68883,7 +69155,7 @@
         },
         {
           "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-          "summary": "Authors: Xiaoyang Yi, Wei Zhang, Qi Guo, Xiang Zeng, Tong Niu, Yuge Huang, Jian Liu, Weiqiang Wang Upvotes: 9 Summary: Human understanding ranges from reading subtle changes in expression and posture to interpreting beha…",
+          "summary": "Authors: Xiaoyang Yi, Wei Zhang, Qi Guo, Xiang Zeng, Tong Niu, Yuge Huang, Jian Liu, Weiqiang Wang Upvotes: 10 Summary: Human understanding ranges from reading subtle changes in expression and posture to interpreting beh…",
           "link": "https://arxiv.org/abs/2612.32047",
           "date": "2026-12-19T00:00:00.000Z",
           "src": "Hugging Face Daily Papers",
